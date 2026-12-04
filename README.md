@@ -33,6 +33,10 @@ Campus skill exchange platform · ক্যাম্পাসভিত্তি�
 
 [Visit Zero Days Code on YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
+[![Istiaque Ahmed Rohit | LinkedIn — AI, projects, research and professional networking](assets/linkedin.svg)](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
+
+[Connect on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
+
 ![GitHub engineering activity and repository language distribution](assets/analytics.svg)
 
 ![GitHub contribution calendar, snake and activity graph](assets/matrix.svg)
