@@ -6,7 +6,17 @@
 
 ![Languages: C, C++, Python, Java and RISC-V. Tools: Git, GitHub, Linux and Vercel.](assets/stack.svg)
 
-![Campus Connect • Ghorer Hisab • Low-Light Face Detection • Smart Waste Collection & Recycling Tracking System](assets/projects.svg)
+[![Featured projects — Ideas Turned Into Reality](assets/projects-heading.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026)
+
+[![Ghorer Hisab — View project](assets/project-ghorer-hisab.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Ghorer-Hisab)
+
+[Live Demo](https://ghorer-hisab-demo.vercel.app)
+
+**Other projects** · Repository links not yet available
+
+- Campus Connect
+- Low-Light Face Detection
+- Smart Waste Collection & Recycling Tracking System
 
 ![Research interests: machine learning, computer vision, deep learning, sustainability, environmental AI and applied AI.](assets/research.svg)
 
