@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="288" viewBox="0 0 840 288" role="img" aria-labelledby="title desc">
+<title id="title">Zero Days Code | Instagram</title><desc id="desc">Follow Zero Days Code on Instagram at zero_days_code.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101E31"/><stop offset=".55" stop-color="#081524"/><stop offset="1" stop-color="#19172D"/></linearGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#33213D"/><stop offset="1" stop-color="#101725"/></linearGradient>
+<linearGradient id="insta" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#FFB344"/><stop offset=".32" stop-color="#EF4967"/><stop offset=".67" stop-color="#C331AB"/><stop offset="1" stop-color="#7048E8"/></linearGradient>
+<linearGradient id="cta" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#B32670"/><stop offset="1" stop-color="#7540BF"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8FB5EE" opacity=".06"/></pattern>
+</defs>
+<rect x="1" y="1" width="838" height="286" rx="16" fill="url(#bg)" stroke="#38506C"/>
+<rect x="1" y="1" width="838" height="286" rx="16" fill="url(#grid)"/>
+<text x="32" y="34" fill="#39E5FF" font-size="14" font-family="DejaVu Sans Mono, monospace">06  /  SOCIAL.MEDIA</text>
+<rect x="625" y="17" width="183" height="28" rx="14" fill="#34213B" stroke="#A25A97"/>
+<rect x="637" y="23" width="16" height="16" rx="4" fill="url(#insta)"/><rect x="640.5" y="26.5" width="9" height="9" rx="2.7" fill="none" stroke="white" stroke-width="1.1"/><circle cx="645" cy="31" r="2.1" fill="none" stroke="white" stroke-width="1"/><circle cx="648.2" cy="27.9" r=".7" fill="white"/>
+<text x="663" y="35.5" fill="#FCE2F4" font-size="12" font-family="DejaVu Sans,sans-serif" font-weight="bold">INSTAGRAM PROFILE</text>
+<path d="M32 54H808" stroke="#A1B1D0" opacity=".24"/>
+<rect x="32" y="71" width="222" height="185" rx="12" fill="url(#tile)" stroke="#38506C"/>
+<g fill="none" stroke="#ED8AC7" opacity=".25"><rect x="57" y="87" width="72" height="98" rx="10" transform="rotate(-9 93 136)"/><rect x="162" y="87" width="72" height="98" rx="10" transform="rotate(9 198 136)"/></g>
+<rect x="100" y="91" width="86" height="86" rx="22" fill="url(#insta)"/>
+<rect x="119" y="110" width="48" height="48" rx="14" fill="none" stroke="#FFFFFF" stroke-width="4.5"/><circle cx="143" cy="134" r="12" fill="none" stroke="#FFFFFF" stroke-width="4.5"/><circle cx="156" cy="120" r="3.4" fill="#FFFFFF"/>
+<text x="143" y="207" fill="#F0F5FF" font-size="21" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="bold">Instagram</text>
+<text x="143" y="228" fill="#F5A5D8" font-size="11" font-family="DejaVu Sans Mono,monospace" text-anchor="middle">ZERO DAYS CODE</text>
+<text x="279" y="105" fill="#F0F5FF" font-size="38" font-family="DejaVu Sans,sans-serif" font-weight="bold">Zero Days Code</text>
+<text x="280" y="133" fill="#F5A5D8" font-size="17" font-family="DejaVu Sans,sans-serif">@zero_days_code</text>
+<text x="280" y="161" fill="#F0F5FF" font-size="16" font-family="DejaVu Sans,sans-serif">Find Zero Days Code on Instagram.</text>
+<g font-family="DejaVu Sans,sans-serif" font-size="13" fill="#FCE2F4">
+<rect x="280" y="176" width="128" height="28" rx="6" fill="#30213D" stroke="#67426A"/><text x="344" y="194" text-anchor="middle">Content Creator</text>
+<rect x="416" y="176" width="112" height="28" rx="6" fill="#30213D" stroke="#67426A"/><text x="472" y="194" text-anchor="middle">Zero Days Code</text>
+<rect x="536" y="176" width="96" height="28" rx="6" fill="#30213D" stroke="#67426A"/><text x="584" y="194" text-anchor="middle">Instagram</text>
+</g>
+<rect x="280" y="220" width="260" height="36" rx="8" fill="url(#cta)"/>
+<text x="297" y="243" fill="#FFFFFF" font-size="15" font-family="DejaVu Sans,sans-serif" font-weight="bold">Follow on Instagram</text>
+<path d="M519 242L527 234M520 234H527V241" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
