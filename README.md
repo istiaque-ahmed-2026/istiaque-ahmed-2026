@@ -18,4 +18,4 @@
 
 ![GitHub contribution calendar, snake and activity graph](assets/matrix.svg)
 
-![The Future Is Being Built. Thanks for visiting.](./assets/footer.svg)
+![The Future Is Being Built. Thanks for visiting.](./assets/footer.png)
