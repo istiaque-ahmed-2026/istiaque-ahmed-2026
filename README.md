@@ -37,7 +37,7 @@ Campus skill exchange platform · ক্যাম্পাসভিত্তি�
 
 [Follow on Instagram](https://www.instagram.com/zero_days_code/)
 
-[![Istiaque Ahmed Rohit | LinkedIn — AI, projects, research and professional networking](assets/linkedin.svg)](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
+[![Istiaque Ahmed Rohit | LinkedIn — AI, projects, research and professional networking](assets/linkedin-profile-v2.svg)](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
 
 [Connect on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
 
