@@ -8,9 +8,9 @@
 <rect x="1" y="1" width="838" height="286" rx="16" fill="url(#bg)" stroke="#38506C"/>
 <rect x="1" y="1" width="838" height="286" rx="16" fill="url(#grid)"/>
 <text x="32" y="34" fill="#39E5FF" font-size="14" font-family="DejaVu Sans Mono, monospace">06  /  KNOWLEDGE.SHARING</text>
-<rect x="647" y="17" width="161" height="28" rx="14" fill="#34202B" stroke="#A2444C"/>
-<rect x="659" y="24" width="23" height="15" rx="4" fill="#FF0033"/><path d="M668 27.5 L668 35.5 L675 31.5Z" fill="#FFFFFF"/>
-<text x="692" y="35.5" fill="#FFE4E8" font-size="12" font-family="DejaVu Sans, sans-serif" font-weight="bold">YOUTUBE CHANNEL</text>
+<rect x="625" y="17" width="183" height="28" rx="14" fill="#34202B" stroke="#A2444C"/>
+<rect x="637" y="24" width="23" height="15" rx="4" fill="#FF0033"/><path d="M646 27.5 L646 35.5 L653 31.5Z" fill="#FFFFFF"/>
+<text x="670" y="35.5" fill="#FFE4E8" font-size="12" font-family="DejaVu Sans, sans-serif" font-weight="bold">YOUTUBE CHANNEL</text>
 <path d="M32 54H808" stroke="#A1B1D0" opacity=".24"/>
 <rect x="32" y="71" width="222" height="185" rx="12" fill="url(#thumb)" stroke="#38506C"/>
 <path d="M48 89H238 M48 238H238" stroke="#8FB5EE" opacity=".13"/>
@@ -27,8 +27,8 @@
 <rect x="504" y="176" width="117" height="28" rx="6" fill="#152C40" stroke="#36516A"/><text x="562.5" y="194" text-anchor="middle">CSE Education</text>
 <rect x="629" y="176" width="106" height="28" rx="6" fill="#152C40" stroke="#36516A"/><text x="682" y="194" text-anchor="middle">Technology</text>
 </g>
-<rect x="280" y="220" width="231" height="36" rx="8" fill="#FF0033"/>
+<rect x="280" y="220" width="260" height="36" rx="8" fill="#FF0033"/>
 <path d="M295 230L295 246L308 238Z" fill="#FFFFFF"/>
 <text x="319" y="243" fill="#FFFFFF" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="bold">Visit YouTube Channel</text>
-<path d="M484 242L492 234M485 234H492V241" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M519 242L527 234M520 234H527V241" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
