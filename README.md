@@ -1,6 +1,6 @@
 ![Istiaque Ahmed Rohit | CSE Student | Aspiring AI Engineer](assets/hero.svg)
 
-[LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) · [YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Facebook](https://www.facebook.com/istiaquerohit713) · [GitHub](https://github.com/istiaque-ahmed-2026) · Portfolio coming soon
+[LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) · [YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Facebook](https://www.facebook.com/istiaquerohit713) · [GitHub](https://github.com/istiaque-ahmed-2026) · Portfolio coming soon
 
 ![ULAB CSE student exploring machine learning, computer vision and research.](assets/intro.svg)
 
@@ -32,6 +32,10 @@ Campus skill exchange platform · ক্যাম্পাসভিত্তি�
 [![Zero Days Code: Bangla videos on AI, technology, programming and computer science.](assets/channel.svg)](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
 [Visit Zero Days Code on YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
+
+[![Zero Days Code | Instagram @zero_days_code](assets/instagram.svg)](https://www.instagram.com/zero_days_code/)
+
+[Follow on Instagram](https://www.instagram.com/zero_days_code/)
 
 [![Istiaque Ahmed Rohit | LinkedIn — AI, projects, research and professional networking](assets/linkedin.svg)](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
 
