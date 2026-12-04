@@ -41,8 +41,10 @@ Campus skill exchange platform · ক্যাম্পাসভিত্তি�
 
 [Connect on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
 
-![GitHub engineering activity and repository language distribution](assets/analytics.svg)
+![Repository language mix by code bytes, not coding time](assets/analytics.svg?v=2)
 
-![GitHub contribution calendar, snake and activity graph](assets/matrix.svg)
+![365-day GitHub activity: active days, contribution count, longest streak and daily calendar](assets/matrix.svg?v=2)
+
+[View GitHub contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview)
 
 ![The Future Is Being Built. Thanks for visiting.](./assets/footer.png)
