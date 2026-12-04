@@ -16,9 +16,12 @@ Shared household expenses · বাসার যৌথ খরচের হিস
 
 Event & deadline tracker · ইভেন্ট ও কাজের বাকি সময়ের হিসাব · [Live Demo](https://countdown-demo-kappa.vercel.app)
 
+[![Campus Connect — View project](assets/project-campus-connect.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Campus-Connect)
+
+Campus skill exchange platform · ক্যাম্পাসভিত্তিক দক্ষতা বিনিময় প্ল্যাটফর্ম · [Live Demo](https://campus-connect-demo-orcin.vercel.app)
+
 **Other projects** · Repository links not yet available
 
-- Campus Connect
 - Low-Light Face Detection
 - Smart Waste Collection & Recycling Tracking System
 
