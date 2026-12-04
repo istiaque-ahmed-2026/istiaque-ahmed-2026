@@ -1,4 +1,4 @@
-![Istiaque Ahmed Rohit | CSE Student | Aspiring AI Engineer](assets/hero.svg)
+![Istiaque Ahmed | CSE Undergraduate at University of Liberal Arts Bangladesh | Major in Data Science | 10th semester of 12 | Aspiring AI/ML Engineer and Researcher](assets/hero-profile-v2.svg)
 
 [LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) · [YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Facebook](https://www.facebook.com/istiaquerohit713) · [GitHub](https://github.com/istiaque-ahmed-2026) · Portfolio coming soon
 
