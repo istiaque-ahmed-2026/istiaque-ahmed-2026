@@ -27,7 +27,7 @@ Campus skill exchange platform · ক্যাম্পাসভিত্তি�
 
 ![Research interests: machine learning, computer vision, deep learning, sustainability, environmental AI and applied AI.](assets/research.svg)
 
-![B.Sc. in CSE (Computer Science and Engineering), Major in Data Science, University of Liberal Arts Bangladesh, 10th semester of 12. Phitron AI/ML Program, Thesis Track.](assets/academic.svg)
+![B.Sc. in CSE (Computer Science and Engineering), Major in Data Science, University of Liberal Arts Bangladesh, 10th semester of 12. Phitron AI/ML Program, Thesis Track.](assets/academic-journey-v2.svg)
 
 [![Zero Days Code: Bangla videos on AI, technology, programming and computer science.](assets/channel.svg)](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
