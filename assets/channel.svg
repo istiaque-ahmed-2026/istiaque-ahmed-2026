@@ -1,4 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img"><title>Zero Days Code on YouTube</title>
-<defs><linearGradient id="bg" x2="1" y2=".55"><stop stop-color="#101E31"/><stop offset=".55" stop-color="#081524"/><stop offset="1" stop-color="#19172d"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8fb5ee" opacity=".06"/></pattern></defs>
-<style>@media(prefers-reduced-motion:no-preference){.pulse{animation:p 4s ease-in-out infinite alternate}.orbit{stroke-dasharray:8 17;animation:o 18s linear infinite}@keyframes p{to{opacity:.48}}@keyframes o{to{stroke-dashoffset:-100}}}</style>
-<rect x="1" y="1" width="838" height="218" rx="16" fill="url(#bg)" stroke="#38506c"/><rect width="840" height="220" rx="16" fill="url(#grid)"/><text x="32" y="36" fill="#39E5FF" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal">06  /  KNOWLEDGE.SHARING</text><text x="32" y="81" fill="#F0F5FF" font-size="32" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="bold">Zero Days Code</text><path d="M32 102 L808 102" stroke="#A1B1D0" opacity="0.24" fill="none"/><text x="33" y="145" fill="#F0F5FF" font-size="22" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="normal">I share what I learn as a CSE student, in Bangla.</text><text x="33" y="187" fill="#dfbbf5" font-size="17" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="normal">Programming tutorials   /   AI explained   /   CSE education   /   Technology</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="288" viewBox="0 0 840 288" role="img" aria-labelledby="title desc">
+<title id="title">Zero Days Code | YouTube Channel</title><desc id="desc">Bangla videos about artificial intelligence, programming, technology and computer science. Click to visit the YouTube channel.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101E31"/><stop offset=".55" stop-color="#081524"/><stop offset="1" stop-color="#19172D"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8FB5EE" opacity=".06"/></pattern>
+<linearGradient id="thumb" x2="1" y2="1"><stop stop-color="#19283C"/><stop offset="1" stop-color="#101725"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="838" height="286" rx="16" fill="url(#bg)" stroke="#38506C"/>
+<rect x="1" y="1" width="838" height="286" rx="16" fill="url(#grid)"/>
+<text x="32" y="34" fill="#39E5FF" font-size="14" font-family="DejaVu Sans Mono, monospace">06  /  KNOWLEDGE.SHARING</text>
+<rect x="647" y="17" width="161" height="28" rx="14" fill="#34202B" stroke="#A2444C"/>
+<rect x="659" y="24" width="23" height="15" rx="4" fill="#FF0033"/><path d="M668 27.5 L668 35.5 L675 31.5Z" fill="#FFFFFF"/>
+<text x="692" y="35.5" fill="#FFE4E8" font-size="12" font-family="DejaVu Sans, sans-serif" font-weight="bold">YOUTUBE CHANNEL</text>
+<path d="M32 54H808" stroke="#A1B1D0" opacity=".24"/>
+<rect x="32" y="71" width="222" height="185" rx="12" fill="url(#thumb)" stroke="#38506C"/>
+<path d="M48 89H238 M48 238H238" stroke="#8FB5EE" opacity=".13"/>
+<rect x="97" y="91" width="92" height="62" rx="16" fill="#FF0033"/>
+<path d="M135 106L135 138L161 122Z" fill="#FFFFFF"/>
+<text x="143" y="185" fill="#F0F5FF" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold">ZERO DAYS</text>
+<text x="143" y="213" fill="#39E5FF" font-size="24" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold">CODE</text>
+<text x="279" y="105" fill="#F0F5FF" font-size="38" font-family="DejaVu Sans, sans-serif" font-weight="bold">Zero Days Code</text>
+<text x="280" y="133" fill="#B8C9E2" font-size="17" font-family="DejaVu Sans, sans-serif">My educational YouTube channel</text>
+<text x="280" y="161" fill="#F0F5FF" font-size="17" font-family="DejaVu Sans, sans-serif">Sharing what I learn as a CSE student, in Bangla.</text>
+<g font-family="DejaVu Sans, sans-serif" font-size="13" fill="#C9E9FF">
+<rect x="280" y="176" width="111" height="28" rx="6" fill="#152C40" stroke="#36516A"/><text x="335.5" y="194" text-anchor="middle">Programming</text>
+<rect x="399" y="176" width="97" height="28" rx="6" fill="#152C40" stroke="#36516A"/><text x="447.5" y="194" text-anchor="middle">AI &amp; ML</text>
+<rect x="504" y="176" width="117" height="28" rx="6" fill="#152C40" stroke="#36516A"/><text x="562.5" y="194" text-anchor="middle">CSE Education</text>
+<rect x="629" y="176" width="106" height="28" rx="6" fill="#152C40" stroke="#36516A"/><text x="682" y="194" text-anchor="middle">Technology</text>
+</g>
+<rect x="280" y="220" width="231" height="36" rx="8" fill="#FF0033"/>
+<path d="M295 230L295 246L308 238Z" fill="#FFFFFF"/>
+<text x="319" y="243" fill="#FFFFFF" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="bold">Visit YouTube Channel</text>
+<path d="M484 242L492 234M485 234H492V241" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
