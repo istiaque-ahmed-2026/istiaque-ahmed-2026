@@ -57,64 +57,74 @@ def panel(height, heading, title, body):
 
 
 def graphics(days, commits, repos):
+    if not days:
+        raise ValueError('No contribution calendar returned')
+    days = sorted(days, key=lambda d: d['date'])
     counts = [d['contributionCount'] for d in days]
-    current = best = previous = 0
-    for count in counts:
-        previous, current = current, current+1 if count else 0
-        best = max(best,current)
-    if counts[-1] == 0:
-        current = previous
-    metrics = [(commits,'Commit contributions'),(len(repos),'Public repositories'),(sum(counts),'Contributions'),
-               (current,'Current streak · days'),(best,'Longest streak · days'),(sum(r['stargazerCount'] for r in repos),'Public repository stars')]
-    body = text(32,114,days[0]['date']+' to '+days[-1]['date']+' UTC • Streaks within this window',15)
-    for i,(value,label) in enumerate(metrics):
-        x,y=32+(i%3)*268,158+(i//3)*69
-        body+=text(x,y,value,29,CYAN)+text(x,y+23,label,16)
-    body+=text(32,286,'Language bytes • public, non-fork repositories',19)
-    languages=Counter()
+    languages = Counter()
     for repo in repos:
         if not repo['isFork']:
-            entries=repo['languages']
-            if entries['totalCount']>len(entries['edges']):
-                raise ValueError('Language pagination required for '+repo['name'])
+            entries = repo['languages']
+            if entries['totalCount'] > len(entries['edges']):
+                raise ValueError('Language pagination required for ' + repo['name'])
             for edge in entries['edges']:
-                languages[edge['node']['name']]+=edge['size']
-    y=318
-    for name,size in languages.most_common(5):
-        share=size/sum(languages.values())
-        body+=text(32,y,name,16)+f'<rect x="250" y="{y-12}" width="{430*share:.2f}" height="10" rx="4" fill="{VIOLET}"/>'+text(714,y,f'{share:.1%}',16)
-        y+=28
-    if not languages:
-        body+=text(32,y,'No language bytes reported.',16)
-        y+=28
-    analytics=panel(y+20,'07  /  DEVELOPER.ANALYTICS','Engineering Activity',body)
-    body=text(32,118,'Daily contributions • height shows relative activity',17)
-    peak=max(1,max(counts))
-    points=[]
-    weekly=[]
+                languages[edge['node']['name']] += edge['size']
+    period = days[0]['date'] + ' to ' + days[-1]['date'] + ' (UTC)'
+    body = text(32,114,'Share of code by bytes in owned public non-fork repositories',15)
+    body += text(32,139,'Repository data, not coding hours or proficiency',14,'#a1b1d0')
+    total = sum(languages.values())
+    y = 179
+    colors = [CYAN,VIOLET,GREEN,'#f0b86a','#63a9f2','#f18dba']
+    if total:
+        for i,(name,size) in enumerate(languages.most_common()):
+            share = size / total
+            body += text(32,y,name,16)
+            body += f'<rect x="235" y="{y-12}" width="460" height="10" rx="4" fill="#203348"/><rect x="235" y="{y-12}" width="{460*share:.2f}" height="10" rx="4" fill="{colors[i%len(colors)]}"/>'
+            body += text(716,y,f'{share:.1%}',16)
+            y += 30
+    else:
+        body += text(32,y,'No language bytes reported.',16)
+        y += 30
+    body += text(32,y+12,'Languages not detected in published code are not measured.',14,'#a1b1d0')
+    body += text(32,y+36,'Snapshot: '+days[-1]['date']+' UTC',13,'#a1b1d0')
+    analytics = panel(y+58,'07  /  LANGUAGE.USAGE','Repository Language Mix',body)
+
+    active = sum(n>0 for n in counts)
+    best = run = 0
+    for n in counts:
+        run = run+1 if n else 0
+        best = max(best,run)
+    body = text(32,114,period,15,'#a1b1d0')
+    for i,(value,label) in enumerate([(f'{active} / {len(days)}','Active days'),(sum(counts),'Contributions'),(best,'Longest streak (days)')]):
+        x = 32 + i*268
+        body += text(x,161,value,30,CYAN)+text(x,187,label,16)
+    body += text(32,226,f'{active/len(days):.1%} of days with recorded GitHub contributions',16,GREEN)
+    body += text(32,263,'Daily contribution calendar',19)
+    first = datetime.fromisoformat(days[0]['date']).date()
+    offset = (first.weekday()+1)%7
+    palette = ['#203348','#235d55','#2a8b78','#42bca0','#68f6c0']
+    peak = max(1,max(counts))
+    month_seen = set()
     for i,d in enumerate(days):
-        week,day=divmod(i+days[0]['weekday'],7)
-        x,y=105+week*12-day*10,155+week*1.05+day*7
-        n=d['contributionCount']
-        h=2+30*(n/peak)**0.55
-        body+=f'<path d="M{x} {y-h}l11 2 -9 5 -11 -2z" fill="{(GREEN if n else "#264056")}"/><path d="M{x-9} {y-h+7}l11 -5v{h}l-11 5z" fill="{("#249585" if n else "#182e41")}"/>'
-        if week==len(weekly):
-            weekly.append(0)
-        weekly[week]+=n
-        gx,gy=35+week*14.4,324+day*10
-        body+=f'<rect x="{gx:.1f}" y="{gy}" width="11" height="8" rx="2" fill="{(GREEN if n else "#203348")}"/>'
-        if n:
-            points.append(f'{gx+5:.1f},{gy+4}')
-    body+=text(32,304,'Contribution snake • visits active dates in order',17)
-    if len(points)>1:
-        route='M'+' L'.join(points)
-        body+=f'<style>@media(prefers-reduced-motion:no-preference){{.snake{{animation:travel 22s linear infinite}}@keyframes travel{{to{{stroke-dashoffset:-100}}}}}}</style><path class="snake" d="{route}" pathLength="100" stroke-dasharray="2 98" stroke="{VIOLET}" stroke-width="4" fill="none" stroke-linecap="round"/>'
-    body+=text(32,432,'Weekly contribution totals',17)
-    top=max(1,max(weekly))
-    pts=' '.join(f'{35+i*14.4:.1f},{505-55*n/top:.1f}' for i,n in enumerate(weekly))
-    body+=f'<polyline points="{pts}" fill="none" stroke="{CYAN}" stroke-width="3"/>'
-    body+=text(32,538,days[0]['date'],14)+text(700,538,days[-1]['date'],14)
-    return analytics,panel(558,'08  /  CONTRIBUTION.MATRIX','Building in Three Dimensions',body)
+        date = datetime.fromisoformat(d['date']).date()
+        week,weekday = divmod((date-first).days+offset,7)
+        x,y = 56+week*14,305+weekday*13
+        n = d['contributionCount']
+        level = 0 if not n else min(4,1+int(3*n/peak))
+        body += f'<rect x="{x}" y="{y}" width="11" height="10" rx="2" fill="{palette[level]}"><title>{d["date"]}: {n} contributions</title></rect>'
+        if date.day == 1 and date.month not in month_seen:
+            month_seen.add(date.month)
+            body += text(x,294,date.strftime('%b'),10,'#a1b1d0')
+    for weekday,label in [(1,'Mon'),(3,'Wed'),(5,'Fri')]:
+        body += text(22,314+weekday*13,label,10,'#a1b1d0')
+    body += text(32,422,'Less',12,'#a1b1d0')
+    for i,color in enumerate(palette):
+        body += f'<rect x="{74+i*16}" y="411" width="12" height="12" rx="2" fill="{color}"/>'
+    body += text(160,422,'More',12,'#a1b1d0')
+    body += text(32,456,f'Commit contributions: {commits}',16)
+    body += text(32,480,'Active day = at least one contribution recorded by GitHub.',14,'#a1b1d0')
+    body += text(32,503,'Includes eligible activity, not just uploads. Private or local work may be absent.',13,'#a1b1d0')
+    return analytics,panel(528,'08  /  CONTRIBUTION.ACTIVITY','365-Day GitHub Activity',body)
 
 
 if __name__=='__main__':
