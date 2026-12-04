@@ -24,6 +24,8 @@
 
 [![Zero Days Code: Bangla videos on AI, technology, programming and computer science.](assets/channel.svg)](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
+[Visit Zero Days Code on YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
+
 ![GitHub engineering activity and repository language distribution](assets/analytics.svg)
 
 ![GitHub contribution calendar, snake and activity graph](assets/matrix.svg)
