@@ -2,9 +2,9 @@
 
 [LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) · [YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Facebook](https://www.facebook.com/istiaquerohit713) · [GitHub](https://github.com/istiaque-ahmed-2026) · Portfolio coming soon
 
-![ULAB CSE student exploring machine learning, computer vision and research.](assets/intro.svg)
+![About me: CSE undergraduate, Data Science and AI/ML, Phitron Thesis Track, computer vision and sustainability research interests, software and web projects, coding education and Zero Days Code.](assets/profile-intro-v2.svg)
 
-![Languages: C, C++, Python, Java and RISC-V. Tools: Git, GitHub, Linux and Vercel.](assets/stack.svg)
+![Engineering toolkit: C, C++, Python, Java, RISC-V Assembly; HTML, CSS, SQL; AI, ML, deep learning, computer vision; microprocessor and microcontroller fundamentals; Git, GitHub, Linux, Vercel, Canva; YouTube SEO and educational content creation.](assets/technology-stack-v2.svg)
 
 [![Featured projects — Ideas Turned Into Reality](assets/projects-heading.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026)
 
