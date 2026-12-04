@@ -10,7 +10,11 @@
 
 [![Ghorer Hisab — View project](assets/project-ghorer-hisab.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Ghorer-Hisab)
 
-[Live Demo](https://ghorer-hisab-demo.vercel.app)
+Shared household expenses · বাসার যৌথ খরচের হিসাব · [Live Demo](https://ghorer-hisab-demo.vercel.app)
+
+[![Countdown — View project](assets/project-countdown.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Countdown)
+
+Event & deadline tracker · ইভেন্ট ও কাজের বাকি সময়ের হিসাব · [Live Demo](https://countdown-demo-kappa.vercel.app)
 
 **Other projects** · Repository links not yet available
 
