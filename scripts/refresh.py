@@ -62,16 +62,23 @@ def graphics(days, commits, repos):
     days = sorted(days, key=lambda d: d['date'])
     counts = [d['contributionCount'] for d in days]
     languages = Counter()
+    language_projects = Counter()
+    measured_repos = 0
     for repo in repos:
         if not repo['isFork']:
             entries = repo['languages']
             if entries['totalCount'] > len(entries['edges']):
                 raise ValueError('Language pagination required for ' + repo['name'])
+            if entries['edges']:
+                measured_repos += 1
             for edge in entries['edges']:
-                languages[edge['node']['name']] += edge['size']
+                if edge['size'] > 0:
+                    name = edge['node']['name']
+                    languages[name] += edge['size']
+                    language_projects[name] += 1
     period = days[0]['date'] + ' to ' + days[-1]['date'] + ' (UTC)'
-    body = text(32,114,'Share of code by bytes in owned public non-fork repositories',15)
-    body += text(32,139,'Repository data, not coding hours or proficiency',14,'#a1b1d0')
+    body = text(32,114,'Code bytes in owned public non-fork repositories',15)
+    body += text(32,139,'Not coding time or proficiency; bundled files may dominate.',14,'#a1b1d0')
     total = sum(languages.values())
     y = 179
     colors = [CYAN,VIOLET,GREEN,'#f0b86a','#63a9f2','#f18dba']
@@ -85,9 +92,19 @@ def graphics(days, commits, repos):
     else:
         body += text(32,y,'No language bytes reported.',16)
         y += 30
+    y += 12
+    body += text(32,y,'Language presence across repositories',19)
+    y += 25
+    body += text(32,y,f'{measured_repos} public non-fork repositories with detected code; counts may overlap.',14,'#a1b1d0')
+    y += 29
+    for name,count in sorted(language_projects.items(), key=lambda item: (-item[1], item[0])):
+        body += text(32,y,name,16)
+        body += f'<rect x="235" y="{y-12}" width="460" height="10" rx="4" fill="#203348"/><rect x="235" y="{y-12}" width="{460*count/max(1,measured_repos):.2f}" height="10" rx="4" fill="{GREEN}"/>'
+        body += text(716,y,f'{count}/{measured_repos}',15)
+        y += 30
     body += text(32,y+12,'Languages not detected in published code are not measured.',14,'#a1b1d0')
     body += text(32,y+36,'Snapshot: '+days[-1]['date']+' UTC',13,'#a1b1d0')
-    analytics = panel(y+58,'07  /  LANGUAGE.USAGE','Repository Language Mix',body)
+    analytics = panel(y+58,'09  /  LANGUAGE.USAGE','Repository Language Mix',body)
 
     active = sum(n>0 for n in counts)
     best = run = 0
@@ -124,9 +141,40 @@ def graphics(days, commits, repos):
     body += text(32,456,f'Commit contributions: {commits}',16)
     body += text(32,480,'Active day = at least one contribution recorded by GitHub.',14,'#a1b1d0')
     body += text(32,503,'Includes eligible activity, not just uploads. Private or local work may be absent.',13,'#a1b1d0')
-    return analytics,panel(528,'08  /  CONTRIBUTION.ACTIVITY','365-Day GitHub Activity',body)
+    return analytics,panel(528,'09  /  CONTRIBUTION.ACTIVITY','365-Day GitHub Activity',body)
+
+
+def self_test():
+    import xml.etree.ElementTree as ET
+    days = [{'date': '2026-01-01', 'contributionCount': 2, 'weekday': 4},
+            {'date': '2026-01-02', 'contributionCount': 0, 'weekday': 5}]
+    repos = [
+        {'name': 'example', 'isFork': False, 'languages': {'totalCount': 2, 'edges': [
+            {'size': 990, 'node': {'name': 'HTML'}}, {'size': 10, 'node': {'name': 'Python'}}]}},
+        {'name': 'second', 'isFork': False, 'languages': {'totalCount': 1, 'edges': [
+            {'size': 10, 'node': {'name': 'Python'}}]}},
+        {'name': 'fork', 'isFork': True, 'languages': {'totalCount': 1, 'edges': [
+            {'size': 99999, 'node': {'name': 'Ruby'}}]}}]
+    a, b = graphics(days, 2, repos)
+    for svg in (a, b):
+        ET.fromstring(svg)
+    assert '2/2' in a and '1/2' in a and 'Ruby' not in a
+    assert 'Language presence across repositories' in a
+    assert '1 / 2' in b
+    for svg in graphics(days, 0, []):
+        ET.fromstring(svg)
 
 
 if __name__=='__main__':
-    for name,svg in zip(('analytics','matrix'),graphics(*fetch())):
-        (ASSETS/(name+'.svg')).write_text(svg)
+    import sys
+    import xml.etree.ElementTree as ET
+    self_test()
+    if '--self-test' not in sys.argv:
+        generated = dict(zip(('analytics', 'matrix'), graphics(*fetch())))
+        for svg in generated.values():
+            ET.fromstring(svg)
+        for name, svg in generated.items():
+            target = ASSETS / (name + '.svg')
+            temporary = target.with_suffix('.tmp')
+            temporary.write_text(svg, encoding='utf-8')
+            temporary.replace(target)
