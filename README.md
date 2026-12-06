@@ -1,6 +1,6 @@
 ![Istiaque Ahmed — Aspiring AI/ML Engineer and Researcher](assets/hero-profile-v3.svg)
 
-[LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) · [YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Facebook](https://www.facebook.com/istiaquerohit713)
+[**Personal Portfolio**](https://istiaque-ahmed-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) · [YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Facebook](https://www.facebook.com/istiaquerohit713)
 
 ## 01 · About Me
 
@@ -129,6 +129,7 @@ The language chart reflects code currently present in measured public, owned, no
 
 | Repository | Purpose |
 | --- | --- |
+| [Personal-Portfolio](https://github.com/istiaque-ahmed-2026/Personal-Portfolio) | [Live portfolio website](https://istiaque-ahmed-portfolio.vercel.app/) and source code |
 | [Projects-2026](https://github.com/istiaque-ahmed-2026/Projects-2026) | Individual software projects and live demos |
 | [Prompts-Created-by-me](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) | Prompt collection |
 | [Video-Created-by-claude-free-version-](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-) | AI-assisted video experiments |
@@ -140,7 +141,7 @@ The language chart reflects code currently present in measured public, owned, no
 
 [LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) · [GitHub](https://github.com/istiaque-ahmed-2026) · [YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
-Personal portfolio website: coming soon.
+[**Visit my Personal Portfolio Website**](https://istiaque-ahmed-portfolio.vercel.app/) — Explore my projects, AI research, engineering playground and learning journey.
 
 ---
 
