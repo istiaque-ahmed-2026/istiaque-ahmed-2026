@@ -28,15 +28,7 @@ My research interests include computer vision, deep learning, and applying AI to
 
 [**Explore my AI Research Journal**](research/README.md) — research interests, paper review and experiment documentation templates.
 
-## 04 · AI/ML Project Showcase
-
-| Project | Focus | Documentation |
-| --- | --- | --- |
-| Low-Light Face Detection | Computer vision; paper implementation | Pending public release |
-
-Future research entries will include the problem, dataset, method, baseline, evaluation protocol, verified results and reproduction instructions when available. Unpublished research and confidential data will remain private.
-
-## 05 · Engineering Toolkit
+## 04 · Engineering Toolkit
 
 ![My Engineering Toolkit](assets/technology-stack-v2.svg)
 
@@ -51,7 +43,7 @@ Future research entries will include the problem, dataset, method, baseline, eva
 
 Skills listed here reflect learning and project experience, not measured proficiency.
 
-## 06 · Software Project Showcase
+## 05 · Project Showcase
 
 [![Featured projects — Ideas Turned Into Reality](assets/projects-heading.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026)
 
@@ -70,11 +62,12 @@ Event and deadline tracker · ইভেন্ট ও কাজের বাক�
 Campus skill exchange platform · ক্যাম্পাসভিত্তিক দক্ষতা বিনিময় প্ল্যাটফর্ম  
 [Live Demo](https://campus-connect-demo-orcin.vercel.app) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Campus-Connect)
 
-**Other engineering projects**
+**Other projects — public documentation pending**
 
+- Low-Light Face Detection
 - Smart Waste Collection & Recycling Tracking System
 
-## 07 · Academic & Learning Journey
+## 06 · Academic & Learning Journey
 
 ![B.Sc. in CSE, Major in Data Science, ULAB; Phitron AI/ML Batch 2 learning journey](assets/academic-journey-v4.svg)
 
@@ -88,6 +81,12 @@ Campus skill exchange platform · ক্যাম্পাসভিত্তি�
 | Advanced Deep Learning | Completed |
 | Thesis Track | In progress |
 
+## 07 · University Academic Works
+
+A dedicated university repository is planned for my own shareable coursework, lab programs, assignments, presentations and reports, organized by course. The repository link will be added once it is created.
+
+No restricted coursework, personal records or unpublished team materials will be published without permission.
+
 ## 08 · Creator & Educator
 
 **Coding Instructor Intern at KishorCoder** — supporting coding education.
@@ -95,6 +94,22 @@ Campus skill exchange platform · ক্যাম্পাসভিত্তি�
 [![Zero Days Code — Bangla programming, AI and CSE education](assets/channel.svg)](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
 [Visit Zero Days Code on YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
+
+### Public channel statistics
+
+| Subscribers | Channel views | Videos |
+| :---: | :---: | :---: |
+| 642 | 181,243 | 663 |
+
+*Public snapshot retrieved through vidIQ on 6 December 2026. These are not live counters.*
+
+### Recent long-form uploads
+
+- [CSE পড়তে চাইলে আগে থেকে কী জানতে হবে? — CSE Q&A Part 6](https://www.youtube.com/watch?v=OBxLPOzUDv0)
+- [ChatGPT দিয়ে দৈনিক খরচের হিসাব রাখুন — Real-Life AI Uses Part 8](https://www.youtube.com/watch?v=P3XPik_Song)
+- [DIU-তে CSE কেমন? CSE ও অন্য সেক্টরে Coding কতটা লাগে? — Part 5](https://www.youtube.com/watch?v=hRoK-FbcAJ4)
+
+[Browse all videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos)
 
 [![Zero Days Code on Instagram](assets/instagram.svg)](https://www.instagram.com/zero_days_code/)
 
@@ -104,13 +119,22 @@ Campus skill exchange platform · ক্যাম্পাসভিত্তি�
 
 ![Repository language mix by code bytes, not coding time or proficiency](assets/analytics.svg?v=2)
 
-The language chart reflects code currently present in measured public repositories; it does not represent how much I know or how much time I spend programming.
+The language chart reflects code currently present in measured public, owned, non-fork repositories. Bundled HTML and generated files can dominate byte counts. The refresh script now also reports how many repositories contain each detected language, once the updated workflow runs. Neither metric measures proficiency or coding time.
 
 ![365-day GitHub contribution activity, including active days and longest streak](assets/matrix.svg?v=2)
 
 [View GitHub contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview)
 
-## 10 · Let's Connect
+## 10 · Repository Directory
+
+| Repository | Purpose |
+| --- | --- |
+| [Projects-2026](https://github.com/istiaque-ahmed-2026/Projects-2026) | Individual software projects and live demos |
+| [Prompts-Created-by-me](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) | Prompt collection |
+| [Video-Created-by-claude-free-version-](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-) | AI-assisted video experiments |
+| University-Academic-Works | Planned coursework repository |
+
+## 11 · Let's Connect
 
 [![Connect on LinkedIn](assets/linkedin-profile-v2.svg)](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
 
