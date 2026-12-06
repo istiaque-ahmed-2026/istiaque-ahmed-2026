@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 230" role="img" aria-labelledby="title desc">
+<title id="title">Istiaque Ahmed — AI, Research and Engineering</title>
+<desc id="desc">Aspiring AI/ML Engineer and Researcher. CSE undergraduate, Data Science.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c192c"/><stop offset="1" stop-color="#1d1835"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#a9c1e6" opacity=".055"/></pattern></defs>
+<rect x="1" y="1" width="838" height="228" rx="18" fill="url(#bg)" stroke="#39506f"/>
+<rect x="1" y="1" width="838" height="228" rx="18" fill="url(#grid)"/>
+<path d="M35 38H70" stroke="#39e5ff" stroke-width="3" stroke-linecap="round"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="36" y="65" font-size="13" letter-spacing="2" fill="#7be8f8">AI / RESEARCH / ENGINEERING</text>
+<text x="35" y="115" font-size="43" font-weight="700" fill="#f4f7ff">Istiaque Ahmed</text>
+<text x="37" y="148" font-size="20" fill="#b8a7ff">Aspiring AI/ML Engineer &amp; Researcher</text>
+<text x="37" y="179" font-size="15" fill="#b6c7df">CSE Undergraduate · Data Science</text>
+<text x="37" y="204" font-size="12" fill="#7be8f8">LEARNING. BUILDING. RESEARCHING.</text>
+</g>
+<g stroke="#55cce8" stroke-width="1.2" opacity=".48">
+<path d="M610 48L696 72"/><path d="M610 48L696 115"/><path d="M610 48L696 158"/><path d="M610 92L696 72"/><path d="M610 92L696 115"/><path d="M610 92L696 158"/><path d="M610 136L696 72"/><path d="M610 136L696 115"/><path d="M610 136L696 158"/><path d="M610 180L696 72"/><path d="M610 180L696 115"/><path d="M610 180L696 158"/>
+<path d="M696 72L782 92"/><path d="M696 72L782 138"/><path d="M696 115L782 92"/><path d="M696 115L782 138"/><path d="M696 158L782 92"/><path d="M696 158L782 138"/>
+</g>
+<g fill="#52d9f3"><circle cx="610" cy="48" r="5"/><circle cx="610" cy="92" r="5"/><circle cx="610" cy="136" r="5"/><circle cx="610" cy="180" r="5"/></g>
+<g fill="#af95ff"><circle cx="696" cy="72" r="8" fill-opacity=".18"/><circle cx="696" cy="72" r="4.5"/><circle cx="696" cy="115" r="8" fill-opacity=".18"/><circle cx="696" cy="115" r="4.5"/><circle cx="696" cy="158" r="8" fill-opacity=".18"/><circle cx="696" cy="158" r="4.5"/></g>
+<g fill="#72e6b9"><circle cx="782" cy="92" r="5"/><circle cx="782" cy="138" r="5"/></g>
+</svg>
