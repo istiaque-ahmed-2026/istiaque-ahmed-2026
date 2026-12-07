@@ -115,15 +115,25 @@ No restricted coursework, personal records or unpublished team materials will be
 
 [Follow on Instagram](https://www.instagram.com/zero_days_code/)
 
-## 09 · GitHub Analytics
+## 09 · Developer Analytics & Growth
 
-![Repository language mix by code bytes, not coding time or proficiency](assets/analytics.svg?v=2)
+![Developer overview: contributions, public repositories, stars, language footprint and repository categories](assets/analytics.svg?v=3)
 
-The language chart reflects code currently present in measured public, owned, non-fork repositories. Bundled HTML and generated files can dominate byte counts. The refresh script now also reports how many repositories contain each detected language, once the updated workflow runs. Neither metric measures proficiency or coding time.
+**Technical ecosystem**
 
-![365-day GitHub contribution activity, including active days and longest streak](assets/matrix.svg?v=2)
+| Focus | Technologies and learning areas |
+| --- | --- |
+| AI & Data Science | Python, Machine Learning, Deep Learning, Computer Vision, Jupyter |
+| Software Engineering | C, C++, Java, SQL |
+| Web Development | HTML, CSS, Vercel |
 
-[View GitHub contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview)
+These are learning and development areas, not measured proficiency scores. The language footprint counts original public repositories containing each language rather than comparing code byte sizes.
+
+![Development growth: monthly contributions, recent activity, longest streak and 90-day heatmap](assets/matrix.svg?v=3)
+
+Contribution statistics use GitHub's rolling calendar. Repository metrics cover public owned repositories only; the portfolio categories group original repositories by purpose, not the number of individual projects. Dates are shown on the graphics. The existing daily GitHub Actions workflow refreshes these panels.
+
+[View GitHub contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview) · [Browse public repositories](https://github.com/istiaque-ahmed-2026?tab=repositories)
 
 ## 10 · Repository Directory
 
