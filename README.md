@@ -62,10 +62,10 @@ Event and deadline tracker · ইভেন্ট ও কাজের বাক�
 Campus skill exchange platform · ক্যাম্পাসভিত্তিক দক্ষতা বিনিময় প্ল্যাটফর্ম  
 [Live Demo](https://campus-connect-demo-orcin.vercel.app) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Campus-Connect)
 
-[![Zero Days Code — Break Studio](assets/project-break-studio.svg)](https://zero-days-code-break-studio-rohit-8086.vercel.app)
+[![Zero Days Code — Break Studio](assets/project-break-studio.svg)](https://zero-days-code-break-studio.vercel.app)
 
-Live stream intermission countdown · লাইভ স্ট্রিমে বিরতির সময় দেখানোর টুল  
-[Live Demo](https://zero-days-code-break-studio-rohit-8086.vercel.app) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Zero-Days-Code-Break-Studio)
+V2.0 · Dhaka-time countdown, six themes, multilingual broadcast and local analytics · লাইভ সম্প্রচারের বিরতি পরিচালনা  
+[Live Demo](https://zero-days-code-break-studio.vercel.app) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Zero-Days-Code-Break-Studio)
 
 **Other projects — public documentation pending**
 
