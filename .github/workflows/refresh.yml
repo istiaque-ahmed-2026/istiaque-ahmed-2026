@@ -1,6 +1,12 @@
 name: Refresh profile activity
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/refresh.py'
+      - 'scripts/render-analytics.js'
+      - '.github/workflows/refresh.yml'
   schedule:
     - cron: '17 1 * * *'
 permissions:
@@ -14,6 +20,10 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate dashboard renderer
+        run: |
+          node --check scripts/render-analytics.js
+          python3 scripts/refresh.py --self-test
       - name: Generate profile graphics
         env:
           GH_TOKEN: ${{ github.token }}
