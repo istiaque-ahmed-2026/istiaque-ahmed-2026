@@ -33,37 +33,51 @@ CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring 
 
 [![Ghorer Hisab](assets/project-ghorer-hisab.svg)](https://ghorer-hisab-demo.vercel.app)
 
-Shared household expense calculator · বাসার যৌথ খরচের হিসাব  
+**Project Type:** Personal Finance Web Application  
+**Overview:** Tracks household expenses, splits shared costs, and calculates individual rent payments.  
+**Technologies:** React, JavaScript, HTML, CSS, Supabase  
 [Live Demo](https://ghorer-hisab-demo.vercel.app) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Ghorer-Hisab)
 
 [![Countdown](assets/project-countdown.svg)](https://countdown-demo-kappa.vercel.app)
 
-Event and deadline tracker · ইভেন্ট ও কাজের বাকি সময়ের হিসাব  
+**Project Type:** Productivity Web Application  
+**Overview:** Organizes events, deadlines, and recurring tasks with live countdowns and calendar views.  
+**Technologies:** HTML, CSS, JavaScript  
 [Live Demo](https://countdown-demo-kappa.vercel.app) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Countdown)
 
 [![Campus Connect](assets/project-campus-connect.svg)](https://campus-connect-demo-orcin.vercel.app)
 
-Campus skill exchange platform · ক্যাম্পাসভিত্তিক দক্ষতা বিনিময় প্ল্যাটফর্ম  
+**Project Type:** Campus Skill Exchange Platform  
+**Overview:** Helps students and teachers find mentors, exchange skills, and manage learning sessions.  
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript (browser demo)  
 [Live Demo](https://campus-connect-demo-orcin.vercel.app) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Campus-Connect)
 
 [![Zero Days Code — Break Studio](assets/project-break-studio.svg)](https://zero-days-code-break-studio.vercel.app)
 
-V2.0 · Dhaka-time countdown, six themes, multilingual broadcast and local analytics · লাইভ সম্প্রচারের বিরতি পরিচালনা  
+**Project Type:** Live Broadcast Utility  
+**Overview:** Manages livestream intermissions with countdowns, broadcast layouts, themes, and session analytics.  
+**Technologies:** HTML, CSS, JavaScript, Node.js (optional relay)  
 [Live Demo](https://zero-days-code-break-studio.vercel.app) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Zero-Days-Code-Break-Studio)
 
 [![CraftCycle](assets/project-craftcycle.svg)](https://craftcycle-java-demo.vercel.app/)
 
-Java OOP marketplace · Design Project I (CSE 2200) · হস্তশিল্প ও ব্যবহৃত পণ্যের দলীয় একাডেমিক প্রজেক্ট  
+**Course:** Design Project I (CSE 2200)  
+**Overview:** An academic marketplace prototype for handmade and second-hand goods, built to practice Java OOP principles.  
+**Technologies:** Java, Java Swing, OOP, NetBeans, CheerpJ  
 [Live Demo](https://craftcycle-java-demo.vercel.app/) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/CraftCycle)
 
 [![Online Ticket Booking System](assets/project-online-ticket-booking.svg)](https://online-ticket-booking-demo.vercel.app/)
 
-Web Development + Database Management System Lab · HTML/CSS/PHP/MySQL academic project · দুই কোর্সের সমন্বিত অনলাইন টিকিট বুকিং প্রজেক্ট  
+**Courses:** Web Development and Database Management System Lab (CSE 2302)  
+**Overview:** A web application prototype for managing bus ticket reservations, seat details, and booking records.  
+**Technologies:** HTML, CSS, PHP, MySQL; JavaScript (browser demo)  
 [Live Demo](https://online-ticket-booking-demo.vercel.app/) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Online-Ticket-Booking-System)
 
 [![Priority Ticket Booking System](assets/project-priority-ticket-booking.svg)](https://priority-ticket-booking.vercel.app/)
 
-Operating Systems Lab (CSE 2306) · C++17, Linux and WebAssembly · অগ্রাধিকারভিত্তিক বুকিং ও টার্মিনাল সিমুলেশন (development demo)  
+**Course:** Operating Systems Lab (CSE 2306)  
+**Overview:** A terminal-based booking simulator demonstrating non-preemptive priority scheduling, FCFS tie-breaking, and aging (development demo).  
+**Technologies:** C++17, Ubuntu Linux, WebAssembly  
 [Live Demo](https://priority-ticket-booking.vercel.app/) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System)
 
 **Other projects — public documentation pending**
