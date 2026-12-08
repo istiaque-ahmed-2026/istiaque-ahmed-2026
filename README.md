@@ -72,6 +72,11 @@ V2.0 · Dhaka-time countdown, six themes, multilingual broadcast and local analy
 Java OOP marketplace · Design Project I (CSE 2200) · হস্তশিল্প ও ব্যবহৃত পণ্যের দলীয় একাডেমিক প্রজেক্ট  
 [Live Demo](https://craftcycle-java-demo.vercel.app/) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/CraftCycle)
 
+[![Online Ticket Booking System](assets/project-online-ticket-booking.svg)](https://online-ticket-booking-demo.vercel.app/)
+
+Web Development + Database Management System Lab · HTML/CSS/PHP/MySQL academic project · দুই কোর্সের সমন্বিত অনলাইন টিকিট বুকিং প্রজেক্ট  
+[Live Demo](https://online-ticket-booking-demo.vercel.app/) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Online-Ticket-Booking-System)
+
 **Other projects — public documentation pending**
 
 - Low-Light Face Detection
