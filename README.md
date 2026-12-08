@@ -61,6 +61,11 @@ Java OOP marketplace · Design Project I (CSE 2200) · হস্তশিল্�
 Web Development + Database Management System Lab · HTML/CSS/PHP/MySQL academic project · দুই কোর্সের সমন্বিত অনলাইন টিকিট বুকিং প্রজেক্ট  
 [Live Demo](https://online-ticket-booking-demo.vercel.app/) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Online-Ticket-Booking-System)
 
+[![Priority Ticket Booking System](assets/project-priority-ticket-booking.svg)](https://priority-ticket-booking.vercel.app/)
+
+Operating Systems Lab (CSE 2306) · C++17, Linux and WebAssembly · অগ্রাধিকারভিত্তিক বুকিং ও টার্মিনাল সিমুলেশন (development demo)  
+[Live Demo](https://priority-ticket-booking.vercel.app/) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System)
+
 **Other projects — public documentation pending**
 
 - Low-Light Face Detection
