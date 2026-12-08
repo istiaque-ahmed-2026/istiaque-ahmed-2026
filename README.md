@@ -67,6 +67,11 @@ Campus skill exchange platform · ক্যাম্পাসভিত্তি�
 V2.0 · Dhaka-time countdown, six themes, multilingual broadcast and local analytics · লাইভ সম্প্রচারের বিরতি পরিচালনা  
 [Live Demo](https://zero-days-code-break-studio.vercel.app) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Zero-Days-Code-Break-Studio)
 
+[![CraftCycle](assets/project-craftcycle.svg)](https://craftcycle-java-demo.vercel.app/)
+
+Java OOP marketplace · Design Project I (CSE 2200) · হস্তশিল্প ও ব্যবহৃত পণ্যের দলীয় একাডেমিক প্রজেক্ট  
+[Live Demo](https://craftcycle-java-demo.vercel.app/) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/CraftCycle)
+
 **Other projects — public documentation pending**
 
 - Low-Light Face Detection
