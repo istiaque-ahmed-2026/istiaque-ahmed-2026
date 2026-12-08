@@ -1,6 +1,6 @@
 Publish the files at the root of the public istiaque-ahmed-2026/istiaque-ahmed-2026 repository on its default branch. If the repository already has a README, preserve the original in Git history before replacing it.
 
-The four project names are in assets/projects.svg. When a project is published, add an individual Markdown link below the image in README.md. Replace the plain “Portfolio coming soon” text with a Markdown link when the website launches. The YouTube links point to the stable channel ID.
+Keep the profile hero, color palette and individual project banners. Every published project in section 05 must retain its purpose in English and Bangla, a working Live Demo link when available, and its actual Source Code link. Never invent missing demos. Preserve the credentials' full titles, issuers and dates in expandable categories. Keep section numbers in SVG labels consistent with README headings. The YouTube links point to the stable channel ID. The growth panel is visible by default; the detailed developer overview is expandable.
 
 Run Actions → Refresh profile activity → Run workflow after publishing. The workflow also runs daily. The repository must allow the workflow to write contents. If the first run has not succeeded, the two panels show a waiting message. Failed refreshes preserve existing graphics.
 

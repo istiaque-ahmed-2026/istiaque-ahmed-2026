@@ -4,43 +4,28 @@
 
 ## 01 · About Me
 
-I am a Computer Science and Engineering undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring in Data Science. My goal is to develop practical AI systems and build a foundation in reproducible research.
+CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring in Data Science. I aim to build practical AI systems and develop reproducible research.
 
-- CSE Undergraduate at ULAB
-- AI/ML Batch 2 Student at Phitron
-- Coding Instructor Intern at KishorCoder
-- Creator of Zero Days Code, a Bangla programming and technology education channel
+- **AI/ML Student:** Phitron, Batch 2
+- **Coding Instructor Intern:** KishorCoder
+- **Content Creator:** Zero Days Code
 
 ## 02 · Current Focus
 
-| Focus | Status |
-| --- | --- |
-| Computer vision and deep learning | Learning and experimentation |
-| AI for sustainability | Research interest |
-| Research documentation and reproducibility | Building |
+- Learning and experimenting with computer vision and deep learning.
+- Building research documentation and reproducible experiments.
 
 ## 03 · AI & Research Lab
 
-![Research interests: machine learning, deep learning, computer vision, applied AI and sustainability](assets/research.svg)
+![Research interests: machine learning, sustainability, environmental AI, computer vision, deep learning and applied AI research](assets/research.svg)
 
-My research interests include computer vision, deep learning, and applying AI to environmental and sustainability challenges.
-
-[**Explore my AI Research Journal**](research/README.md) — research interests, paper review and experiment documentation templates.
+[**Explore my AI Research Journal**](research/README.md) · Paper reviews, research interests and experiment documentation templates.
 
 ## 04 · Engineering Toolkit
 
-![My Engineering Toolkit](assets/technology-stack-v2.svg)
+![Engineering Toolkit: Python, C, C++, Java, RISC-V Assembly, HTML, CSS, SQL, AI, machine learning, deep learning, computer vision, Git, GitHub, Linux, Vercel, microprocessors, microcontrollers, Canva, YouTube SEO and educational content creation](assets/technology-stack-v2.svg)
 
-| Category | Skills and tools |
-| --- | --- |
-| AI / ML | Artificial intelligence, machine learning, deep learning, computer vision |
-| Programming | Python, C, C++, Java, RISC-V Assembly |
-| Web and databases | HTML, CSS, SQL |
-| Development and deployment | Git, GitHub, Linux, Vercel |
-| Hardware fundamentals | Microprocessors and microcontrollers |
-| Technical education | Canva, YouTube SEO, educational content creation |
-
-Skills listed here reflect learning and project experience, not measured proficiency.
+*Skills reflect learning and project experience, not measured proficiency.*
 
 ## 05 · Project Showcase
 
@@ -83,16 +68,16 @@ Web Development + Database Management System Lab · HTML/CSS/PHP/MySQL academic 
 
 ## 06 · Academic & Learning Journey
 
-![B.Sc. in CSE, Major in Data Science, ULAB; Phitron AI/ML Batch 2 learning journey](assets/academic-journey-v4.svg)
-
+![ULAB B.Sc. in CSE, Major in Data Science; current semester 10 of 12. Phitron AI/ML Batch 2: AI Programming with Python, Machine Learning, Deep Learning and Advanced Deep Learning completed; Thesis Track in progress.](assets/academic-journey-v4.svg)
 
 ## 07 · Certifications & Achievements
 
 ![Learning Beyond the Classroom — 14 credentials, 4 categories](assets/certifications.svg)
 
-Courses, participation certificates and other achievements listed in my LinkedIn certification record. Participation is not a claim of winning a competition.
+Expand a category to view each credential, issuer and issue date. Participation certificates do not indicate competition wins.
 
-### AI & Technology
+<details>
+<summary><strong>AI &amp; Technology</strong> · 5 credentials</summary>
 
 | Credential | Issuer | Issued |
 | --- | --- | --- |
@@ -102,14 +87,20 @@ Courses, participation certificates and other achievements listed in my LinkedIn
 | Master ChatGPT with Prompt Engineering Hacks | Interactive Cares | Sep 2025 |
 | Getting Started with Microsoft Excel | Coursera | Sep 2025 |
 
-### Hackathons & Competitive Programming
+</details>
+
+<details>
+<summary><strong>Hackathons &amp; Competitive Programming</strong> · 2 credentials</summary>
 
 | Credential | Issuer | Issued |
 | --- | --- | --- |
 | UCPC Club Week Challenge Hackathon 2026 – Certificate of Participation | ULAB Computer Programming Club | Aug 2026 |
 | CoderHunt 3.0: Step Into the World of Competitive Programming | Shohoj Coding | Jul 2025 |
 
-### Career & Professional Development
+</details>
+
+<details>
+<summary><strong>Career &amp; Professional Development</strong> · 6 credentials</summary>
 
 | Credential | Issuer | Issued |
 | --- | --- | --- |
@@ -120,11 +111,16 @@ Courses, participation certificates and other achievements listed in my LinkedIn
 | Career with AI | Grameenphone Ltd | Sep 2025 |
 | Art of Communication | Grameenphone Ltd | Aug 2025 |
 
-### Extracurricular Achievements
+</details>
+
+<details>
+<summary><strong>Extracurricular Achievements</strong> · 1 credential</summary>
 
 | Credential | Issuer | Issued |
 | --- | --- | --- |
 | Certificate of Achievement – Winter Camp | ULAB Adventure Club & Duke of Edinburgh's Award | Dec 2024 |
+
+</details>
 
 [Explore certifications on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/details/certifications/) · [Portfolio credentials](https://istiaque-ahmed-portfolio.vercel.app/education)
 
@@ -132,19 +128,15 @@ Individual verification links and original certificate images are not yet availa
 
 ## 08 · University Academic Works
 
-A dedicated university repository is planned for my own shareable coursework, lab programs, assignments, presentations and reports, organized by course. The repository link will be added once it is created.
+[**University Academic Works**](https://github.com/istiaque-ahmed-2026/University-Academic-Works) · Course-organized repository for shareable coursework, labs, assignments, presentations and reports.
 
-No restricted coursework, personal records or unpublished team materials will be published without permission.
+Only shareable materials are intended for publication; restricted or unpublished team work requires permission.
 
 ## 09 · Creator & Educator
 
-**Coding Instructor Intern at KishorCoder** — supporting coding education.
-
 [![Zero Days Code — Bangla programming, AI and CSE education](assets/channel.svg)](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
-[Visit Zero Days Code on YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
-
-### Public channel statistics
+[YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Browse all videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos)
 
 | Subscribers | Channel views | Videos |
 | :---: | :---: | :---: |
@@ -152,7 +144,8 @@ No restricted coursework, personal records or unpublished team materials will be
 
 *Public snapshot retrieved through vidIQ on 6 December 2026. These are not live counters.*
 
-### Recent long-form uploads
+<details>
+<summary><strong>Recent long-form uploads</strong></summary>
 
 - [CSE পড়তে চাইলে আগে থেকে কী জানতে হবে? — CSE Q&A Part 6](https://www.youtube.com/watch?v=OBxLPOzUDv0)
 - [ChatGPT দিয়ে দৈনিক খরচের হিসাব রাখুন — Real-Life AI Uses Part 8](https://www.youtube.com/watch?v=P3XPik_Song)
@@ -160,29 +153,27 @@ No restricted coursework, personal records or unpublished team materials will be
 
 [Browse all videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos)
 
-[![Zero Days Code on Instagram](assets/instagram.svg)](https://www.instagram.com/zero_days_code/)
-
-[Follow on Instagram](https://www.instagram.com/zero_days_code/)
+</details>
 
 ## 10 · Developer Analytics & Growth
 
-![Developer overview: contributions, public repositories, stars, language footprint and repository categories](assets/analytics.svg?v=3)
+![Development growth: monthly contributions, recent activity, longest streak and 90-day heatmap](assets/matrix.svg?v=4)
 
-**Technical ecosystem**
+<details>
+<summary><strong>Detailed developer overview</strong> · Repository metrics, stars, language footprint and categories</summary>
 
-| Focus | Technologies and learning areas |
-| --- | --- |
-| AI & Data Science | Python, Machine Learning, Deep Learning, Computer Vision, Jupyter |
-| Software Engineering | C, C++, Java, SQL |
-| Web Development | HTML, CSS, Vercel |
+![Developer overview: contributions, public repositories, stars, language footprint and repository categories](assets/analytics.svg?v=4)
 
-These are learning and development areas, not measured proficiency scores. The language footprint counts original public repositories containing each language rather than comparing code byte sizes.
+</details>
 
-![Development growth: monthly contributions, recent activity, longest streak and 90-day heatmap](assets/matrix.svg?v=3)
+<details>
+<summary>How these metrics are measured</summary>
 
-Contribution statistics use GitHub's rolling calendar. Repository metrics cover public owned repositories only; the portfolio categories group original repositories by purpose, not the number of individual projects. Dates are shown on the graphics. The existing daily GitHub Actions workflow refreshes these panels.
+Contribution statistics use GitHub's rolling calendar. Repository metrics cover public owned repositories only; the portfolio categories group original repositories by purpose, not the number of individual projects. The language footprint counts original public repositories containing each language, not code byte sizes or proficiency. Dates are shown on the graphics. The daily GitHub Actions workflow refreshes both panels.
 
-[View GitHub contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview) · [Browse public repositories](https://github.com/istiaque-ahmed-2026?tab=repositories)
+</details>
+
+[View contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview) · [Browse public repositories](https://github.com/istiaque-ahmed-2026?tab=repositories)
 
 ## 11 · Repository Directory
 
@@ -192,13 +183,11 @@ Contribution statistics use GitHub's rolling calendar. Repository metrics cover 
 | [Projects-2026](https://github.com/istiaque-ahmed-2026/Projects-2026) | Individual software projects and live demos |
 | [Prompts-Created-by-me](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) | Prompt collection |
 | [Video-Created-by-claude-free-version-](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-) | AI-assisted video experiments |
-| University-Academic-Works | Planned coursework repository |
+| [University-Academic-Works](https://github.com/istiaque-ahmed-2026/University-Academic-Works) | Shareable academic work |
 
 ## 12 · Let's Connect
 
 [![Connect on LinkedIn](assets/linkedin-profile-v2.svg)](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
-
-[LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) · [GitHub](https://github.com/istiaque-ahmed-2026) · [YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
 [**Visit my Personal Portfolio Website**](https://istiaque-ahmed-portfolio.vercel.app/) — Explore my projects, AI research, engineering playground and learning journey.
 
@@ -206,5 +195,4 @@ Contribution statistics use GitHub's rolling calendar. Repository metrics cover 
 
 ![The Future Is Being Built. Thanks for visiting.](assets/footer.png)
 
-**The Future Is Being Built.**  
 *Learning. Building. Researching.*

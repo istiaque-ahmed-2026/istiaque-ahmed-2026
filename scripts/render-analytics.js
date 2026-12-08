@@ -4,7 +4,7 @@ function render(days,commits,repos,repoDate){
   const e=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
   const t=(x,y,s,z=16,c=white,w=400,anchor="start")=>`<text x="${x}" y="${y}" fill="${c}" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="${z}" font-weight="${w}" text-anchor="${anchor}">${e(s)}</text>`;
   const rect=(x,y,w,h,c,r=8)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`;
-  const panel=(h,title,sub,body)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 ${h}" role="img"><title>${e(title)}</title>${rect(0,0,840,h,navy,18)}${rect(30,26,4,42,cyan,2)}${t(48,39,"09 / DEVELOPER ANALYTICS",13,cyan,700)}${t(48,70,title,28,white,700)}${t(32,100,sub,14,muted)}${body}</svg>`;
+  const panel=(h,title,sub,body)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 ${h}" role="img"><title>${e(title)}</title>${rect(0,0,840,h,navy,18)}${rect(30,26,4,42,cyan,2)}${t(48,39,"10 / DEVELOPER ANALYTICS",13,cyan,700)}${t(48,70,title,28,white,700)}${t(32,100,sub,14,muted)}${body}</svg>`;
   if(!days.length)throw Error("Missing contribution calendar");
   days=[...days].sort((a,b)=>a.date.localeCompare(b.date));const count=days.map(d=>d.contributionCount),total=count.reduce((a,b)=>a+b,0),active=count.filter(n=>n>0).length;
   let best=0,run=0;for(const n of count){run=n?run+1:0;best=Math.max(best,run)}
