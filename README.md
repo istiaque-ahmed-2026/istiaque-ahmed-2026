@@ -23,7 +23,7 @@ CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring 
 
 ## 04 · Engineering Toolkit
 
-![Engineering Toolkit: Python, C, C++, Java, RISC-V Assembly, HTML, CSS, SQL, AI, machine learning, deep learning, computer vision, Git, GitHub, Linux, Vercel, microprocessors, microcontrollers, Canva, YouTube SEO and educational content creation](assets/technology-stack-v2.svg)
+![Engineering Toolkit: Python, C, C++, Java, RISC-V Assembly, HTML, CSS, SQL, AI, machine learning, deep learning, computer vision, Git, GitHub, Linux, Vercel, microprocessors, microcontrollers, Canva, YouTube SEO and educational content creation](assets/engineering-toolkit-v3.svg)
 
 *Skills reflect learning and project experience, not measured proficiency.*
 
