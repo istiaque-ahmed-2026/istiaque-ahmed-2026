@@ -15,7 +15,6 @@ I am a Computer Science and Engineering undergraduate at the University of Liber
 
 | Focus | Status |
 | --- | --- |
-| Phitron AI/ML Thesis Track | In progress |
 | Computer vision and deep learning | Learning and experimentation |
 | AI for sustainability | Research interest |
 | Research documentation and reproducibility | Building |
@@ -86,23 +85,58 @@ Web Development + Database Management System Lab · HTML/CSS/PHP/MySQL academic 
 
 ![B.Sc. in CSE, Major in Data Science, ULAB; Phitron AI/ML Batch 2 learning journey](assets/academic-journey-v4.svg)
 
-**University of Liberal Arts Bangladesh** — B.Sc. in Computer Science and Engineering, Major in Data Science. Currently in the 10th semester of 12.
 
-| Phitron AI/ML Batch 2 | Progress |
-| --- | --- |
-| AI Programming with Python | Completed |
-| Machine Learning | Completed |
-| Deep Learning | Completed |
-| Advanced Deep Learning | Completed |
-| Thesis Track | In progress |
+## 07 · Certifications & Achievements
 
-## 07 · University Academic Works
+![Learning Beyond the Classroom — 14 credentials, 4 categories](assets/certifications.svg)
+
+Courses, participation certificates and other achievements listed in my LinkedIn certification record. Participation is not a claim of winning a competition.
+
+### AI & Technology
+
+| Credential | Issuer | Issued |
+| --- | --- | --- |
+| AI Fundamentals | Google | Jun 2026 |
+| Prompt Engineering with GPT: Programming for Custom Content | Coursera | Jun 2026 |
+| Generative AI for Beginners: Build AI Chatbot | Jennys Lectures | Mar 2026 |
+| Master ChatGPT with Prompt Engineering Hacks | Interactive Cares | Sep 2025 |
+| Getting Started with Microsoft Excel | Coursera | Sep 2025 |
+
+### Hackathons & Competitive Programming
+
+| Credential | Issuer | Issued |
+| --- | --- | --- |
+| UCPC Club Week Challenge Hackathon 2026 – Certificate of Participation | ULAB Computer Programming Club | Aug 2026 |
+| CoderHunt 3.0: Step Into the World of Competitive Programming | Shohoj Coding | Jul 2025 |
+
+### Career & Professional Development
+
+| Credential | Issuer | Issued |
+| --- | --- | --- |
+| Unleash Your True Potential | 10 Minute School | Sep 2025 |
+| Career Guidance | 10 Minute School | Sep 2025 |
+| Career Launchpad | Grameenphone Ltd | Sep 2025 |
+| LinkedIn 101 | Grameenphone Ltd | Sep 2025 |
+| Career with AI | Grameenphone Ltd | Sep 2025 |
+| Art of Communication | Grameenphone Ltd | Aug 2025 |
+
+### Extracurricular Achievements
+
+| Credential | Issuer | Issued |
+| --- | --- | --- |
+| Certificate of Achievement – Winter Camp | ULAB Adventure Club & Duke of Edinburgh's Award | Dec 2024 |
+
+[Explore certifications on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/details/certifications/) · [Portfolio credentials](https://istiaque-ahmed-portfolio.vercel.app/education)
+
+Individual verification links and original certificate images are not yet available in this repository.
+
+## 08 · University Academic Works
 
 A dedicated university repository is planned for my own shareable coursework, lab programs, assignments, presentations and reports, organized by course. The repository link will be added once it is created.
 
 No restricted coursework, personal records or unpublished team materials will be published without permission.
 
-## 08 · Creator & Educator
+## 09 · Creator & Educator
 
 **Coding Instructor Intern at KishorCoder** — supporting coding education.
 
@@ -130,7 +164,7 @@ No restricted coursework, personal records or unpublished team materials will be
 
 [Follow on Instagram](https://www.instagram.com/zero_days_code/)
 
-## 09 · Developer Analytics & Growth
+## 10 · Developer Analytics & Growth
 
 ![Developer overview: contributions, public repositories, stars, language footprint and repository categories](assets/analytics.svg?v=3)
 
@@ -150,7 +184,7 @@ Contribution statistics use GitHub's rolling calendar. Repository metrics cover 
 
 [View GitHub contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview) · [Browse public repositories](https://github.com/istiaque-ahmed-2026?tab=repositories)
 
-## 10 · Repository Directory
+## 11 · Repository Directory
 
 | Repository | Purpose |
 | --- | --- |
@@ -160,7 +194,7 @@ Contribution statistics use GitHub's rolling calendar. Repository metrics cover 
 | [Video-Created-by-claude-free-version-](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-) | AI-assisted video experiments |
 | University-Academic-Works | Planned coursework repository |
 
-## 11 · Let's Connect
+## 12 · Let's Connect
 
 [![Connect on LinkedIn](assets/linkedin-profile-v2.svg)](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
 
