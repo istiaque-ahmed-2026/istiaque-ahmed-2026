@@ -1,21 +1,54 @@
 # AI Research Journal
 
-This journal brings together my completed academic studies, previous implementations and current research interests.
+This journal indexes completed academic studies, previous implementations and ongoing research notes. Each entry separates documented evidence, my contribution and outstanding verification.
 
-## Completed group study
+## Completed academic group study
 
-[Investigating Salary Patterns Through Exploratory Data Analysis](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis) — Academic group study, 151,445 salary records, 2020–2025. [Case study](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [Notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb) · [Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis) · [Dataset source record](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/dataset/SOURCE.md) · [Research findings](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md). Independent rerun pending. Not a published paper or thesis.
+### [Investigating Salary Patterns Through Exploratory Data Analysis](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis)
 
-I contributed the salary-range and job-title visual comparisons. The median annual pay of $146,100 describes this sample.
+**Status:** Completed sixth-semester Statistics and Data Analysis group coursework at ULAB. Not a published paper or thesis.
+
+**Research question:** How does recorded annual pay vary by role, experience, employer size and work arrangement, and how do preprocessing choices affect interpretation?
+
+| Study detail | Documented value |
+| --- | --- |
+| Original observations | 151,445 |
+| Attributes | 11 |
+| Data period | 2020–2025 |
+| Saved figures | 18 |
+| Mean annual salary (USD) | $157,527.46 |
+| Median annual salary (USD) | $146,100 |
+| First-pass IQR retained observations | 115,591 |
+
+**My contribution:** Charts and visual comparisons of salary ranges and job titles, as documented in the [academic report overview](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-06/Course-Unverified/Statistics-and-Data-Analysis/Group-Project/Salary-Patterns-Group-Report-Overview.txt). The wider study and report were group work.
+
+**Method:** Exploratory data analysis using Python, Pandas, NumPy, Matplotlib and Seaborn in Kaggle. The reported salary comparisons use the original observations and USD salary field; preprocessing experiments are documented separately.
+
+**Evidence and reproduction**
+
+| Resource | Purpose |
+| --- | --- |
+| [Portfolio case study](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) | Accessible research overview |
+| [Saved notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb) | Original code and recorded outputs |
+| [All 18 figures and findings](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md) | Charts, interpretations and provenance |
+| [Dataset source record](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/dataset/SOURCE.md) | Kaggle dataset and version identifiers; licensing uncertainty |
+| [Methodology and local setup](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/methodology/DATA-PREPROCESSING.md) | Preprocessing and reproduction steps |
+| [Project documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis) | Full study context and limitations |
+
+**Limitations and reproducibility:** These are historical sample results, not causal estimates or population-wide salaries. IQR filtering across year, salary and remote ratio may exclude legitimate observations. The exact CSV listing and redistribution terms remain unverified, so the dataset is not redistributed. The saved notebook includes a historical NameError and does not establish an uninterrupted run. An independent rerun is pending.
 
 ## Previous implementation
 
-**Low-light face detection** · I implemented a computer vision project on detecting faces under low illumination. Public methodology and evaluation details are pending.
+**Low-light face detection** · Previous computer vision implementation. Public methodology, dataset details and evaluation evidence are pending. No comparative accuracy claim is made here.
 
-## Current research
+## Ongoing research
 
-- **ULAB capstone:** Comparing AI applications to environmental problems in Bangladesh, including dataset availability and evaluation feasibility.
-- **Phitron AI/ML Thesis Track:** Exploring research questions in environmental sustainability and computer vision.
+| Initiative | Current stage |
+| --- | --- |
+| ULAB capstone | Topic selection: comparing AI applications for environmental problems in Bangladesh, dataset availability and evaluation feasibility. |
+| Phitron AI/ML Thesis Track | Research exploration: sustainability and computer vision; the research question and dataset are not yet finalized. |
+
+These are separate initiatives. Confirmed research questions, datasets, methods and results can be added as evidence becomes available.
 
 ## Paper review template
 
