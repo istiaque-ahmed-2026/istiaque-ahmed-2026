@@ -21,6 +21,15 @@ CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring 
 
 [**Explore my AI Research Journal**](research/README.md) · Paper reviews, research interests and experiment documentation templates.
 
+### Academic Research
+
+[![AI Job Salary Analysis](assets/project-ai-salary.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis)
+
+**Research Type:** Academic Group Research (Statistics and Data Analysis)  
+**Overview:** Exploratory salary analysis of 151,445 Kaggle records from 2020–2025, including IQR filtering and compensation trends.  
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn  
+[Research Findings](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis)
+
 ## 04 · Engineering Toolkit
 
 ![Engineering Toolkit: Python, C, C++, Java, RISC-V Assembly, HTML, CSS, SQL, AI, machine learning, deep learning, computer vision, Git, GitHub, Linux, Vercel, microprocessors, microcontrollers, Canva, YouTube SEO, educational content creation, ElevenLabs, vidIQ, ChatGPT, Claude and Notion](assets/engineering-toolkit-v4.svg)
@@ -79,6 +88,13 @@ CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring 
 **Overview:** A terminal-based booking simulator demonstrating non-preemptive priority scheduling, FCFS tie-breaking, and aging (development demo).  
 **Technologies:** C++17, Ubuntu Linux, WebAssembly  
 [Live Demo](https://priority-ticket-booking.vercel.app/) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System)
+
+[![AI Job Salary Analysis](assets/project-ai-salary.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis)
+
+**Research Type:** Academic Group Research (Statistics and Data Analysis)  
+**Overview:** Exploratory salary analysis of 151,445 Kaggle records from 2020–2025, including IQR filtering and compensation trends.  
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn  
+[Research Findings](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis)
 
 **Other projects — public documentation pending**
 
