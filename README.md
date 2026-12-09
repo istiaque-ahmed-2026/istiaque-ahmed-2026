@@ -23,12 +23,13 @@ CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring 
 
 ### Academic Research
 
-[![AI Job Salary Analysis](assets/project-ai-salary.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis)
+[![AI Job Salary Analysis](assets/research-salary.svg)](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis)
 
 **Research Type:** Academic Group Research (Statistics and Data Analysis)  
 **Overview:** Exploratory salary analysis of 151,445 Kaggle records from 2020–2025, including IQR filtering and compensation trends.  
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn  
-[Research Findings](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis)
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn and Kaggle  
+**Course:** Statistics and Data Analysis (course code unverified)  
+[Case study](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [Notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb) · [Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis) · [Dataset source record](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/dataset/SOURCE.md) · [Research findings](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md)
 
 ## 04 · Engineering Toolkit
 
@@ -93,8 +94,8 @@ CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring 
 
 **Research Type:** Academic Group Research (Statistics and Data Analysis)  
 **Overview:** Exploratory salary analysis of 151,445 Kaggle records from 2020–2025, including IQR filtering and compensation trends.  
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn  
-[Research Findings](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis)
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn and Kaggle  
+[Research findings](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md) · [Source code](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb)
 
 **Other projects — public documentation pending**
 
