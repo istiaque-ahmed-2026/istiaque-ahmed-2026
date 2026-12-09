@@ -15,6 +15,10 @@ A public, evidence-based index of my learning and research in AI/ML. This journa
 | Low-light face detection | Previous implementation experience | Documentation pending |
 | Phitron AI/ML Thesis Track | In progress | Public documentation pending |
 
+## Academic research
+
+[Investigating Salary Patterns Through Exploratory Data Analysis](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis) — Academic group study, 151,445 salary records, 2020–2025. Saved notebook findings documented; independent rerun pending. Not a published paper or thesis.
+
 ## Paper review template
 
 - Paper title, authors, year and DOI or official link
