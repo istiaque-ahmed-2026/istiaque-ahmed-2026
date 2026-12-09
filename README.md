@@ -213,27 +213,26 @@ Select a category to see the credential, issuer and issue date. Individual issue
 
 [![Zero Days Code — Bangla programming, AI and CSE education](assets/channel.svg)](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
-I create Bangla videos about AI, technology and CSE for Zero Days Code. At KishorCoder, I work directly with learners as a coding instructor intern.
+**Zero Days Code** · I create Bangla educational videos on AI tools, practical technology and CSE, including short explainers and tutorials.
 
-[YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Facebook profile](https://www.facebook.com/istiaquerohit713)
+**KishorCoder** · Coding Instructor Intern, supporting learners as they study programming.
 
-**Channel snapshot · 6 December 2026**
+[YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/)
 
-| Subscribers | Channel views | Videos |
+**Channel snapshot · 9 December 2026**
+
+| Subscribers | Lifetime channel views | Public videos |
 | :---: | :---: | :---: |
-| 642 | 181,243 | 663 |
+| 649 | 183,942 | 675 |
 
-*Source: vidIQ.*
+*Source: vidIQ connected YouTube channel metadata. Dated snapshot, not a live counter.*
 
-<details>
-<summary><strong>Start here</strong></summary>
+**Start here**
 
 - [CSE পড়তে চাইলে আগে থেকে কী জানতে হবে? — CSE Q&A Part 6](https://www.youtube.com/watch?v=OBxLPOzUDv0)
 - [ChatGPT দিয়ে দৈনিক খরচের হিসাব রাখুন — Real-Life AI Uses Part 8](https://www.youtube.com/watch?v=P3XPik_Song)
 
 [Browse all videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos)
-
-</details>
 
 ## ![10 / DEVELOPER ANALYTICS & GROWTH](assets/section-headings/10.svg)
 
@@ -256,29 +255,33 @@ I create Bangla videos about AI, technology and CSE for Zero Days Code. At Kisho
 <details>
 <summary>How these metrics are measured</summary>
 
-Contribution statistics use GitHub's rolling calendar. Repository metrics cover public owned repositories only; the portfolio categories group original repositories by purpose, not the number of individual projects. The language footprint counts original public repositories containing each language, not code byte sizes or proficiency. Dates are shown on the graphics. The daily GitHub Actions workflow refreshes both panels.
+Contribution statistics use GitHub's rolling calendar. Repository metrics cover public owned repositories only; the portfolio categories group original repositories by purpose, not the number of individual projects. The language footprint counts original public repositories containing each language, not code byte sizes or proficiency. The reporting date is shown in UTC on the summary. A daily GitHub Actions workflow refreshes the summary and both detailed graphics. Contributions reflect recorded activity, not hours worked or proficiency.
 
 </details>
 
-[View contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview) · [Browse public repositories](https://github.com/istiaque-ahmed-2026?tab=repositories)
+[View contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview) · [Browse public repositories](https://github.com/istiaque-ahmed-2026?tab=repositories) · [Check analytics refresh history](https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/actions/workflows/refresh.yml)
 
 ## ![11 / REPOSITORY DIRECTORY](assets/section-headings/11.svg)
 
 | Explore | What you’ll find |
 | --- | --- |
-| [Open my portfolio source](https://github.com/istiaque-ahmed-2026/Personal-Portfolio) | [Live portfolio website](https://istiaque-ahmed-portfolio.vercel.app/) and source code |
-| [Explore software projects](https://github.com/istiaque-ahmed-2026/Projects-2026) | Individual software projects and live demos |
-| [Browse my prompt collection](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) | Prompt collection |
+| [Explore software projects](https://github.com/istiaque-ahmed-2026/Projects-2026) | Academic and personal applications, source code, setup guides and live demos |
+| [Browse university coursework](https://github.com/istiaque-ahmed-2026/University-Academic-Works) | Semester indexes, coursework, group projects and study notes |
+| [Open my portfolio source](https://github.com/istiaque-ahmed-2026/Personal-Portfolio) | Source code for my [live portfolio website](https://istiaque-ahmed-portfolio.vercel.app/) |
+| [Browse my prompt collection](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) | Reusable AI prompts and prompt experiments |
 | [View AI video experiments](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-) | AI-assisted video experiments |
-| [Browse university coursework](https://github.com/istiaque-ahmed-2026/University-Academic-Works) | Shareable academic work |
+
+**Research:** [Open the Research Journal](research/README.md) · [Read the salary analysis case study](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis)
+
+[Browse all public repositories](https://github.com/istiaque-ahmed-2026?tab=repositories)
 
 ## ![12 / LET'S CONNECT](assets/section-headings/12.svg)
 
-I’m interested in exchanging ideas on applied AI, sustainability research and CSE education.
+I’m interested in discussing applied AI, environmental sustainability research and CSE education. For professional networking or research-related discussions, connect with me on LinkedIn.
 
 [![Connect on LinkedIn](assets/linkedin-profile-v2.svg)](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
 
-[**Visit my Personal Portfolio Website**](https://istiaque-ahmed-portfolio.vercel.app/)
+[**Visit my portfolio**](https://istiaque-ahmed-portfolio.vercel.app/)
 
 ---
 
