@@ -2,7 +2,7 @@
 
 [**Personal Portfolio**](https://istiaque-ahmed-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) · [YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Facebook](https://www.facebook.com/istiaquerohit713)
 
-## 01 · About Me
+## ![01 / ABOUT ME](assets/section-headings/01.svg)
 
 CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring in Data Science. I aim to build practical AI systems and develop reproducible research.
 
@@ -10,12 +10,12 @@ CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring 
 - **Coding Instructor Intern:** KishorCoder
 - **Content Creator:** Zero Days Code
 
-## 02 · Current Focus
+## ![02 / CURRENT FOCUS](assets/section-headings/02.svg)
 
 - Learning and experimenting with computer vision and deep learning.
 - Building research documentation and reproducible experiments.
 
-## 03 · AI & Research Lab
+## ![03 / AI & RESEARCH LAB](assets/section-headings/03.svg)
 
 ![Research interests: machine learning, sustainability, environmental AI, computer vision, deep learning and applied AI research](assets/research.svg)
 
@@ -31,15 +31,13 @@ CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring 
 **Course:** Statistics and Data Analysis (course code unverified)  
 [Case study](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [Notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb) · [Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis) · [Dataset source record](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/dataset/SOURCE.md) · [Research findings](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md)
 
-## 04 · Engineering Toolkit
+## ![04 / ENGINEERING TOOLKIT](assets/section-headings/04.svg)
 
 ![Engineering Toolkit: Python, C, C++, Java, RISC-V Assembly, HTML, CSS, SQL, AI, machine learning, deep learning, computer vision, Git, GitHub, Linux, Vercel, microprocessors, microcontrollers, Canva, YouTube SEO, educational content creation, ElevenLabs, vidIQ, ChatGPT, Claude and Notion](assets/engineering-toolkit-v4.svg)
 
 *Skills reflect learning and project experience, not measured proficiency.*
 
-## 05 · Project Showcase
-
-[![Featured projects — Ideas Turned Into Reality](assets/projects-heading.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026)
+## [![05 / PROJECT SHOWCASE](assets/section-headings/05.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026)
 
 [![Ghorer Hisab](assets/project-ghorer-hisab.svg)](https://ghorer-hisab-demo.vercel.app)
 
@@ -102,11 +100,11 @@ CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring 
 - Low-Light Face Detection
 - Smart Waste Collection & Recycling Tracking System
 
-## 06 · Academic & Learning Journey
+## ![06 / ACADEMIC & LEARNING JOURNEY](assets/section-headings/06.svg)
 
 ![ULAB B.Sc. in CSE, Major in Data Science; current semester 10 of 12. Phitron AI/ML Batch 2: AI Programming with Python, Machine Learning, Deep Learning and Advanced Deep Learning completed; Thesis Track in progress.](assets/academic-journey-v4.svg)
 
-## 07 · Certifications & Achievements
+## ![07 / CERTIFICATIONS & ACHIEVEMENTS](assets/section-headings/07.svg)
 
 ![Learning Beyond the Classroom — 14 credentials, 4 categories](assets/certifications.svg)
 
@@ -162,13 +160,13 @@ Expand a category to view each credential, issuer and issue date. Participation 
 
 Individual verification links and original certificate images are not yet available in this repository.
 
-## 08 · University Academic Works
+## ![08 / UNIVERSITY ACADEMIC WORKS](assets/section-headings/08.svg)
 
-[**University Academic Works**](https://github.com/istiaque-ahmed-2026/University-Academic-Works) · Course-organized repository for shareable coursework, labs, assignments, presentations and reports.
+[**Browse coursework**](https://github.com/istiaque-ahmed-2026/University-Academic-Works) · Course-organized repository for shareable coursework, labs, assignments, presentations and reports.
 
 Only shareable materials are intended for publication; restricted or unpublished team work requires permission.
 
-## 09 · Creator & Educator
+## ![09 / CREATOR & EDUCATOR](assets/section-headings/09.svg)
 
 [![Zero Days Code — Bangla programming, AI and CSE education](assets/channel.svg)](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
@@ -191,14 +189,14 @@ Only shareable materials are intended for publication; restricted or unpublished
 
 </details>
 
-## 10 · Developer Analytics & Growth
+## ![10 / DEVELOPER ANALYTICS & GROWTH](assets/section-headings/10.svg)
 
-![Development growth: monthly contributions, recent activity, longest streak and 90-day heatmap](assets/matrix.svg?v=4)
+![Development growth: monthly contributions, recent activity, longest streak and 90-day heatmap](assets/matrix.svg?v=5)
 
 <details>
 <summary><strong>Detailed developer overview</strong> · Repository metrics, stars, language footprint and categories</summary>
 
-![Developer overview: contributions, public repositories, stars, language footprint and repository categories](assets/analytics.svg?v=4)
+![Developer overview: contributions, public repositories, stars, language footprint and repository categories](assets/analytics.svg?v=5)
 
 </details>
 
@@ -211,7 +209,7 @@ Contribution statistics use GitHub's rolling calendar. Repository metrics cover 
 
 [View contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview) · [Browse public repositories](https://github.com/istiaque-ahmed-2026?tab=repositories)
 
-## 11 · Repository Directory
+## ![11 / REPOSITORY DIRECTORY](assets/section-headings/11.svg)
 
 | Repository | Purpose |
 | --- | --- |
@@ -221,7 +219,7 @@ Contribution statistics use GitHub's rolling calendar. Repository metrics cover 
 | [Video-Created-by-claude-free-version-](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-) | AI-assisted video experiments |
 | [University-Academic-Works](https://github.com/istiaque-ahmed-2026/University-Academic-Works) | Shareable academic work |
 
-## 12 · Let's Connect
+## ![12 / LET'S CONNECT](assets/section-headings/12.svg)
 
 [![Connect on LinkedIn](assets/linkedin-profile-v2.svg)](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
 
