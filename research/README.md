@@ -1,23 +1,21 @@
 # AI Research Journal
 
-A public, evidence-based index of my learning and research in AI/ML. This journal is a framework for documenting future work; it is not a list of published papers or completed experiments.
+This journal brings together my completed academic studies, previous implementations and current research interests.
 
-## Research focus
-
-- Computer vision and deep learning
-- AI for sustainability and environmental applications
-- Reproducible machine learning experiments
-
-## Research log
-
-| Area | Status | Evidence |
-| --- | --- | --- |
-| Low-light face detection | Previous implementation experience | Documentation pending |
-| Phitron AI/ML Thesis Track | In progress | Public documentation pending |
-
-## Academic research
+## Completed group study
 
 [Investigating Salary Patterns Through Exploratory Data Analysis](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis) — Academic group study, 151,445 salary records, 2020–2025. [Case study](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [Notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb) · [Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis) · [Dataset source record](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/dataset/SOURCE.md) · [Research findings](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md). Independent rerun pending. Not a published paper or thesis.
+
+I contributed the salary-range and job-title visual comparisons. The median annual pay of $146,100 describes this sample.
+
+## Previous implementation
+
+**Low-light face detection** · I implemented a computer vision project on detecting faces under low illumination. Public methodology and evaluation details are pending.
+
+## Current research
+
+- **ULAB capstone:** Comparing AI applications to environmental problems in Bangladesh, including dataset availability and evaluation feasibility.
+- **Phitron AI/ML Thesis Track:** Exploring research questions in environmental sustainability and computer vision.
 
 ## Paper review template
 

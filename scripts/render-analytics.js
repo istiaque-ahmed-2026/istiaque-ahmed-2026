@@ -38,7 +38,10 @@ function render(days,commits,repos,repoDate){
   ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].forEach((d,i)=>b+=t(32,547+i*19,d,11,muted));
   b+=t(32,693,"Less",12,muted);palette.forEach((c,i)=>b+=rect(76+i*21,682,16,13,c,3));b+=t(190,693,"More",12,muted)+t(808,693,`${active} active days in the full ${days.length}-day window`,13,muted,400,"end");
   b+=t(32,719,`${days[0].date} to ${days.at(-1).date} (UTC) | Local or undisclosed work may be absent.`,12,muted);
-  return [analytics,panel(742,"Development growth & consistency","GitHub contribution calendar | rolling activity",b)];
+  const endDate=days.at(-1).date;
+  const summaryTitle=`GitHub contributions: ${recent(30)} in 30 days, ${recent(90)} in 90 days, through ${endDate} UTC`;
+  const summary=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 84" role="img"><title>${e(summaryTitle)}</title>${rect(0,0,600,84,navy,12)}${t(16,30,"30 days",16,muted)}${t(16,60,recent(30),23,cyan,700)}${t(178,30,"90 days",16,muted)}${t(178,60,recent(90),23,cyan,700)}${t(346,30,"Through (UTC)",16,muted)}${t(346,60,endDate,22,white,700)}</svg>`;
+  return [analytics,panel(742,"Development growth & consistency","GitHub contribution calendar | rolling activity",b),summary];
 }
 const fs = require("node:fs");
 const input = JSON.parse(fs.readFileSync(0,"utf8"));

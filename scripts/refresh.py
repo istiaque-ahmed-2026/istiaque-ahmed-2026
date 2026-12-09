@@ -58,9 +58,10 @@ def self_test():
     days = [{'date':'2026-01-01','contributionCount':2}, {'date':'2026-01-02','contributionCount':0}]
     repos = [{'name':'Projects-2026','isFork':False,'stargazerCount':1,
               'languages':{'totalCount':1,'edges':[{'size':3,'node':{'name':'Python'}}]}}]
-    a,b = graphics(days,2,repos)
-    for svg in (a,b):
+    a,b,summary = graphics(days,2,repos)
+    for svg in (a,b,summary):
         ET.fromstring(svg)
+    assert '2 in 30 days, 2 in 90 days, through 2026-01-02' in summary
     assert 'Python' in a and '1/1' in a and 'Monthly contribution growth' in b
     for svg in graphics(days,0,[]):
         ET.fromstring(svg)
@@ -71,7 +72,7 @@ if __name__ == '__main__':
     import xml.etree.ElementTree as ET
     self_test()
     if '--self-test' not in sys.argv:
-        generated = dict(zip(('analytics','matrix'), graphics(*fetch())))
+        generated = dict(zip(('analytics','matrix','activity-summary'), graphics(*fetch())))
         for svg in generated.values():
             ET.fromstring(svg)
         for name,svg in generated.items():

@@ -30,7 +30,7 @@ jobs:
         run: python3 scripts/refresh.py
       - name: Save changed graphics
         run: |
-          git add assets/analytics.svg assets/matrix.svg
+          git add assets/analytics.svg assets/matrix.svg assets/activity-summary.svg
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

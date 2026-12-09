@@ -1,41 +1,45 @@
 ![Istiaque Ahmed — Aspiring AI/ML Engineer and Researcher](assets/hero-profile-v3.svg)
 
-[**Personal Portfolio**](https://istiaque-ahmed-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) · [YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Facebook](https://www.facebook.com/istiaquerohit713)
+[**Portfolio**](https://istiaque-ahmed-portfolio.vercel.app/) · [**Research case study**](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [**LinkedIn**](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
 
 ## ![01 / ABOUT ME](assets/section-headings/01.svg)
 
-CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring in Data Science. I aim to build practical AI systems and develop reproducible research.
+I’m a CSE undergraduate at the University of Liberal Arts Bangladesh, majoring in Data Science. In a sixth-semester group study, I created charts comparing salary ranges and job titles. I’m now on Phitron’s AI/ML Thesis Track, with a particular interest in AI for sustainability.
 
-- **AI/ML Student:** Phitron, Batch 2
-- **Coding Instructor Intern:** KishorCoder
-- **Content Creator:** Zero Days Code
+I also teach coding as an intern at KishorCoder and create Bangla educational videos for Zero Days Code.
 
 ## ![02 / CURRENT FOCUS](assets/section-headings/02.svg)
 
-- Learning and experimenting with computer vision and deep learning.
-- Building research documentation and reproducible experiments.
+- **ULAB capstone** · I’m comparing environmental problems in Bangladesh as possible AI capstone topics, looking at dataset availability and what a student team can realistically evaluate.
+- **Phitron AI/ML Thesis Track** · I’ve completed the AI programming, machine learning, deep learning and advanced deep learning coursework and am exploring research questions in sustainability and computer vision.
+
+*Updated December 2026*
 
 ## ![03 / AI & RESEARCH LAB](assets/section-headings/03.svg)
 
-![Research interests: machine learning, sustainability, environmental AI, computer vision, deep learning and applied AI research](assets/research.svg)
+[![Investigating Salary Patterns Through Exploratory Data Analysis](assets/research-salary.svg)](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis)
 
-[**Explore my AI Research Journal**](research/README.md) · Paper reviews, research interests and experiment documentation templates.
+**How do role, experience and work arrangement relate to annual pay?** Our academic group study examined 151,445 salary records from 2020 to 2025. The median annual salary in the sample was $146,100.
 
-### Academic Research
+**My contribution** · I created charts comparing salary ranges and job titles.
 
-[![AI Job Salary Analysis](assets/research-salary.svg)](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis)
+[**Read the case study**](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [**Open the notebook**](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb)
 
-**Research Type:** Academic Group Research (Statistics and Data Analysis)  
-**Overview:** Exploratory salary analysis of 151,445 Kaggle records from 2020–2025, including IQR filtering and compensation trends.  
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn and Kaggle  
-**Course:** Statistics and Data Analysis (course code unverified)  
-[Case study](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [Notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb) · [Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis) · [Dataset source record](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/dataset/SOURCE.md) · [Research findings](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md)
+**Previous implementation** · Low-light face detection. Public evaluation details are pending.
+
+**Research interests** · Computer vision and AI for environmental sustainability.
+
+![Research interests in AI and environmental applications](assets/research.svg)
+
+[Explore the research journal](research/README.md)
 
 ## ![04 / ENGINEERING TOOLKIT](assets/section-headings/04.svg)
 
 ![Engineering Toolkit: Python, C, C++, Java, RISC-V Assembly, HTML, CSS, SQL, AI, machine learning, deep learning, computer vision, Git, GitHub, Linux, Vercel, microprocessors, microcontrollers, Canva, YouTube SEO, educational content creation, ElevenLabs, vidIQ, ChatGPT, Claude and Notion](assets/engineering-toolkit-v4.svg)
 
-*Skills reflect learning and project experience, not measured proficiency.*
+- **Python and data analysis** · I used Pandas, Matplotlib and Seaborn to compare salaries and visualize distributions. [Salary analysis notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb)
+- **C++ and operating systems** · The Priority Ticket Booking System demonstrates priority scheduling, FCFS tie-breaking and aging. [Source and project notes](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System)
+- **Web development and cloud data** · Ghorer Hisab uses React and Supabase to track household expenses. [Live demo](https://ghorer-hisab-demo.vercel.app)
 
 ## [![05 / PROJECT SHOWCASE](assets/section-headings/05.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026)
 
@@ -104,11 +108,13 @@ CSE undergraduate at the University of Liberal Arts Bangladesh (ULAB), majoring 
 
 ![ULAB B.Sc. in CSE, Major in Data Science; current semester 10 of 12. Phitron AI/ML Batch 2: AI Programming with Python, Machine Learning, Deep Learning and Advanced Deep Learning completed; Thesis Track in progress.](assets/academic-journey-v4.svg)
 
+[ULAB academic work](https://github.com/istiaque-ahmed-2026/University-Academic-Works) · [Phitron research journal](research/README.md)
+
 ## ![07 / CERTIFICATIONS & ACHIEVEMENTS](assets/section-headings/07.svg)
 
 ![Learning Beyond the Classroom — 14 credentials, 4 categories](assets/certifications.svg)
 
-Expand a category to view each credential, issuer and issue date. Participation certificates do not indicate competition wins.
+Select a category to see the credential, issuer and issue date.
 
 <details>
 <summary><strong>AI &amp; Technology</strong> · 5 credentials</summary>
@@ -158,32 +164,34 @@ Expand a category to view each credential, issuer and issue date. Participation 
 
 [Explore certifications on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/details/certifications/) · [Portfolio credentials](https://istiaque-ahmed-portfolio.vercel.app/education)
 
-Individual verification links and original certificate images are not yet available in this repository.
-
 ## ![08 / UNIVERSITY ACADEMIC WORKS](assets/section-headings/08.svg)
 
-[**Browse coursework**](https://github.com/istiaque-ahmed-2026/University-Academic-Works) · Course-organized repository for shareable coursework, labs, assignments, presentations and reports.
+[Browse coursework by semester](https://github.com/istiaque-ahmed-2026/University-Academic-Works)
 
-Only shareable materials are intended for publication; restricted or unpublished team work requires permission.
+- [Statistics and Data Analysis](https://github.com/istiaque-ahmed-2026/University-Academic-Works/tree/main/Semester-06/Course-Unverified/Statistics-and-Data-Analysis) · Explore the group report overview and documented analyses.
+- [Design Project I](https://github.com/istiaque-ahmed-2026/University-Academic-Works/tree/main/Semester-06/CSE-2200-Design-Project-I) · Follow the CraftCycle project through its design and implementation records.
 
 ## ![09 / CREATOR & EDUCATOR](assets/section-headings/09.svg)
 
 [![Zero Days Code — Bangla programming, AI and CSE education](assets/channel.svg)](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
 
-[YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Browse all videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos)
+I create Bangla videos about AI, technology and CSE for Zero Days Code. At KishorCoder, I work directly with learners as a coding instructor intern.
+
+[YouTube](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg) · [Instagram](https://www.instagram.com/zero_days_code/) · [Facebook profile](https://www.facebook.com/istiaquerohit713)
+
+**Channel snapshot · 6 December 2026**
 
 | Subscribers | Channel views | Videos |
 | :---: | :---: | :---: |
 | 642 | 181,243 | 663 |
 
-*Public snapshot retrieved through vidIQ on 6 December 2026. These are not live counters.*
+*Source: vidIQ.*
 
 <details>
-<summary><strong>Recent long-form uploads</strong></summary>
+<summary><strong>Start here</strong></summary>
 
 - [CSE পড়তে চাইলে আগে থেকে কী জানতে হবে? — CSE Q&A Part 6](https://www.youtube.com/watch?v=OBxLPOzUDv0)
 - [ChatGPT দিয়ে দৈনিক খরচের হিসাব রাখুন — Real-Life AI Uses Part 8](https://www.youtube.com/watch?v=P3XPik_Song)
-- [DIU-তে CSE কেমন? CSE ও অন্য সেক্টরে Coding কতটা লাগে? — Part 5](https://www.youtube.com/watch?v=hRoK-FbcAJ4)
 
 [Browse all videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos)
 
@@ -191,7 +199,14 @@ Only shareable materials are intended for publication; restricted or unpublished
 
 ## ![10 / DEVELOPER ANALYTICS & GROWTH](assets/section-headings/10.svg)
 
+![GitHub contributions in the last 30 and 90 days, with the reporting date](assets/activity-summary.svg)
+
+<details>
+<summary><strong>View activity charts</strong></summary>
+
 ![Development growth: monthly contributions, recent activity, longest streak and 90-day heatmap](assets/matrix.svg?v=5)
+
+</details>
 
 <details>
 <summary><strong>Detailed developer overview</strong> · Repository metrics, stars, language footprint and categories</summary>
@@ -211,22 +226,22 @@ Contribution statistics use GitHub's rolling calendar. Repository metrics cover 
 
 ## ![11 / REPOSITORY DIRECTORY](assets/section-headings/11.svg)
 
-| Repository | Purpose |
+| Explore | What you’ll find |
 | --- | --- |
-| [Personal-Portfolio](https://github.com/istiaque-ahmed-2026/Personal-Portfolio) | [Live portfolio website](https://istiaque-ahmed-portfolio.vercel.app/) and source code |
-| [Projects-2026](https://github.com/istiaque-ahmed-2026/Projects-2026) | Individual software projects and live demos |
-| [Prompts-Created-by-me](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) | Prompt collection |
-| [Video-Created-by-claude-free-version-](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-) | AI-assisted video experiments |
-| [University-Academic-Works](https://github.com/istiaque-ahmed-2026/University-Academic-Works) | Shareable academic work |
+| [Open my portfolio source](https://github.com/istiaque-ahmed-2026/Personal-Portfolio) | [Live portfolio website](https://istiaque-ahmed-portfolio.vercel.app/) and source code |
+| [Explore software projects](https://github.com/istiaque-ahmed-2026/Projects-2026) | Individual software projects and live demos |
+| [Browse my prompt collection](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) | Prompt collection |
+| [View AI video experiments](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-) | AI-assisted video experiments |
+| [Browse university coursework](https://github.com/istiaque-ahmed-2026/University-Academic-Works) | Shareable academic work |
 
 ## ![12 / LET'S CONNECT](assets/section-headings/12.svg)
 
+I’m interested in exchanging ideas on applied AI, sustainability research and CSE education.
+
 [![Connect on LinkedIn](assets/linkedin-profile-v2.svg)](https://www.linkedin.com/in/istiaque-ahmed-rohit/)
 
-[**Visit my Personal Portfolio Website**](https://istiaque-ahmed-portfolio.vercel.app/) — Explore my projects, AI research, engineering playground and learning journey.
+[**Visit my Personal Portfolio Website**](https://istiaque-ahmed-portfolio.vercel.app/)
 
 ---
 
 ![The Future Is Being Built. Thanks for visiting.](assets/footer.png)
-
-*Learning. Building. Researching.*
