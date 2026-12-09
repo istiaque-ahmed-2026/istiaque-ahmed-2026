@@ -47,9 +47,26 @@ The study examined 151,445 records covering 2020–2025 and documented 18 origin
 
 ![Engineering Toolkit: Python, C, C++, Java, RISC-V Assembly, HTML, CSS, SQL, AI, machine learning, deep learning, computer vision, Git, GitHub, Linux, Vercel, microprocessors, microcontrollers, Canva, YouTube SEO, educational content creation, ElevenLabs, vidIQ, ChatGPT, Claude and Notion](assets/engineering-toolkit-v4.svg)
 
+<details>
+<summary><strong>Read the toolkit as text</strong> · Mobile-friendly view</summary>
+
+- **Programming:** Python, C, C++, Java, RISC-V Assembly
+- **AI and Data Science:** Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision
+- **Web and Database:** HTML, CSS, SQL
+- **Development Tools:** Git, GitHub, Linux, Vercel
+- **Hardware:** Microprocessor, Microcontroller
+- **Content and Design:** Canva, YouTube SEO, Content Creation, ElevenLabs, vidIQ
+- **AI and Productivity:** ChatGPT, Claude, Notion
+
+These are learning and project experience areas, not proficiency ratings.
+
+</details>
+
+**Selected applications and evidence**
+
 - **Python and data analysis** · I used Pandas, Matplotlib and Seaborn to compare salaries and visualize distributions. [Salary analysis notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb)
 - **C++ and operating systems** · The Priority Ticket Booking System demonstrates priority scheduling, FCFS tie-breaking and aging. [Source and project notes](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System)
-- **Web development and cloud data** · Ghorer Hisab uses React and Supabase to track household expenses. [Live demo](https://ghorer-hisab-demo.vercel.app)
+- **Web development and cloud data** · Ghorer Hisab demonstrates shared expense calculation and Supabase cloud storage. [Live demo](https://ghorer-hisab-demo.vercel.app) · [Project documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/Ghorer-Hisab/README.md)
 
 ## [![05 / PROJECT SHOWCASE](assets/section-headings/05.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026)
 
@@ -118,13 +135,17 @@ The study examined 151,445 records covering 2020–2025 and documented 18 origin
 
 ![ULAB B.Sc. in CSE, Major in Data Science; current semester 10 of 12. Phitron AI/ML Batch 2: AI Programming with Python, Machine Learning, Deep Learning and Advanced Deep Learning completed; Thesis Track in progress.](assets/academic-journey-v4.svg)
 
-[ULAB academic work](https://github.com/istiaque-ahmed-2026/University-Academic-Works) · [Phitron research journal](research/README.md)
+**University education (ULAB)** · [View academic work](https://github.com/istiaque-ahmed-2026/University-Academic-Works)
+
+**Phitron AI/ML learning journey** · [View my research journal](research/README.md)
+
+*The academic progress shown above is a December 2026 snapshot.*
 
 ## ![07 / CERTIFICATIONS & ACHIEVEMENTS](assets/section-headings/07.svg)
 
 ![Learning Beyond the Classroom — 14 credentials, 4 categories](assets/certifications.svg)
 
-Select a category to see the credential, issuer and issue date.
+Select a category to see the credential, issuer and issue date. Individual issuer verification links are not currently documented; the profile and portfolio listings below are not issuer verification.
 
 <details>
 <summary><strong>AI &amp; Technology</strong> · 5 credentials</summary>
@@ -178,8 +199,15 @@ Select a category to see the credential, issuer and issue date.
 
 [Browse coursework by semester](https://github.com/istiaque-ahmed-2026/University-Academic-Works)
 
-- [Statistics and Data Analysis](https://github.com/istiaque-ahmed-2026/University-Academic-Works/tree/main/Semester-06/Course-Unverified/Statistics-and-Data-Analysis) · Explore the group report overview and documented analyses.
-- [Design Project I](https://github.com/istiaque-ahmed-2026/University-Academic-Works/tree/main/Semester-06/CSE-2200-Design-Project-I) · Follow the CraftCycle project through its design and implementation records.
+**Semester indexes:** [Semester 03](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-03/README.md) · [Semester 06](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-06/README.md) · [Semester 07](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-07/COURSE-INDEX.md) · [Semester 08](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-08/COURSE-INDEX.md)
+
+**Selected academic work**
+
+- [Statistics and Data Analysis](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-06/Course-Unverified/Statistics-and-Data-Analysis/README.md) · Study notes, notebook and group report overview.
+- [Design Project I](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-06/CSE-2200-Design-Project-I/README.md) · CraftCycle group planning and implementation records. [Reviewed Java source](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-06/CSE-2200-Design-Project-I/CraftCycle-Source-Review/README.md)
+- [Operating Systems, DBMS and Web Programming](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-07/COURSE-INDEX.md) · Course-wise study notes and reviews.
+
+*The archive distinguishes personal coursework, group projects, independent study summaries and instructor-provided references. Some course placements are provisional; see the repository's source credits and publication policy.*
 
 ## ![09 / CREATOR & EDUCATOR](assets/section-headings/09.svg)
 
