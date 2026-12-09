@@ -6,12 +6,14 @@
 
 I’m a CSE undergraduate at the University of Liberal Arts Bangladesh, majoring in Data Science. In a sixth-semester group study, I created charts comparing salary ranges and job titles. I’m now on Phitron’s AI/ML Thesis Track, with a particular interest in AI for sustainability.
 
-I also teach coding as an intern at KishorCoder and create Bangla educational videos for Zero Days Code.
+**Coding Instructor Intern at KishorCoder** · Teaching coding.
+
+**Creator of Zero Days Code** · Creating Bangla educational videos on AI, technology and CSE.
 
 ## ![02 / CURRENT FOCUS](assets/section-headings/02.svg)
 
-- **ULAB capstone** · I’m comparing environmental problems in Bangladesh as possible AI capstone topics, looking at dataset availability and what a student team can realistically evaluate.
-- **Phitron AI/ML Thesis Track** · I’ve completed the AI programming, machine learning, deep learning and advanced deep learning coursework and am exploring research questions in sustainability and computer vision.
+- **ULAB capstone · Topic selection:** Comparing AI applications for environmental problems in Bangladesh, with a focus on dataset availability and feasible evaluation.
+- **Phitron AI/ML Thesis Track · Research exploration:** Exploring research questions in sustainability and computer vision. The research question and dataset are not yet finalized.
 
 *Updated December 2026*
 
