@@ -21,15 +21,23 @@ I’m a CSE undergraduate at the University of Liberal Arts Bangladesh, majoring
 
 [![Investigating Salary Patterns Through Exploratory Data Analysis](assets/research-salary.svg)](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis)
 
-**How do role, experience and work arrangement relate to annual pay?** Our academic group study examined 151,445 salary records from 2020 to 2025. The median annual salary in the sample was $146,100.
+**Completed academic group study** · Statistics and Data Analysis, ULAB (sixth semester).
 
-**My contribution** · I created charts comparing salary ranges and job titles.
+**Research question:** How do recorded salaries vary by job title, experience, employer size and work arrangement?
 
-[**Read the case study**](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [**Open the notebook**](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb)
+The study examined 151,445 records covering 2020–2025 and documented 18 original figures. Median annual pay in the original sample was $146,100 (USD).
 
-**Previous implementation** · Low-light face detection. Public evaluation details are pending.
+**My contribution** · I created charts and visual comparisons of salary ranges and job titles. [Academic report overview](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-06/Course-Unverified/Statistics-and-Data-Analysis/Group-Project/Salary-Patterns-Group-Report-Overview.txt)
 
-**Research interests** · Computer vision and AI for environmental sustainability.
+[**Read the case study**](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [**Open the notebook**](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb) · [View all 18 figures and findings](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md)
+
+[Dataset source record](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/dataset/SOURCE.md) · [Methodology and reproduction](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/methodology/DATA-PREPROCESSING.md)
+
+*Research status: completed academic coursework, not a published paper. Results are from saved notebook outputs; independent reproduction and exact dataset listing/license verification are pending.*
+
+**Previous implementation** · Low-light face detection. Public methodology and evaluation evidence are pending.
+
+**Ongoing research interests** · AI for environmental sustainability and computer vision. ULAB capstone topic selection and Phitron thesis exploration are separate ongoing activities.
 
 ![Research interests in AI and environmental applications](assets/research.svg)
 
