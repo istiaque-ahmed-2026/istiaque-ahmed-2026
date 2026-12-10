@@ -39,7 +39,7 @@ This journal indexes completed academic studies, previous implementations and on
 
 ## Previous implementation
 
-**Low-light face detection** · Previous computer vision implementation. Public methodology, dataset details and evaluation evidence are pending. No comparative accuracy claim is made here.
+**[Low-Light Face Detection](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection)** · Paper-inspired academic implementation. The student reports independently implementing and running the experiments in Google Colab. The early proposal references [HLA-Face (CVPR 2021)](https://arxiv.org/abs/2104.01984). Later archived experiment records show precision 36.29% → 48.23%, recall 11.89% → 19.22%, F1 17.91% → 27.49%, and throughput 354.9 → 129.9 FPS. These compare the recorded student's own baseline and improved endpoint, not the published paper. Original notebook and independent reproduction remain pending.
 
 ## Ongoing research
 
