@@ -126,6 +126,13 @@ These are learning and project experience areas, not proficiency ratings.
 **Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn and Kaggle  
 [Research findings](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md) · [Source code](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb)
 
+[![ESP32 Smart Home Automation](assets/project-esp32-smart-home.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/ESP32-Smart-Home-Automation)
+
+**Course:** Microprocessor and Microcontroller Lab (CSE 3102)  
+**Overview:** Academic group prototype exploring rain and water sensing, model automation and local alerts. Built according to a team member's confirmation; individual features and performance have not been independently verified.  
+**Technologies:** ESP32, Embedded Systems, IoT concepts  
+[Project Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/ESP32-Smart-Home-Automation) · [Academic Evidence](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/ESP32-Smart-Home-Automation/docs/EVIDENCE.md)
+
 **Other projects — public documentation pending**
 
 - Low-Light Face Detection
