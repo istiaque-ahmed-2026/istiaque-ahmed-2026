@@ -37,9 +37,9 @@ The study examined 151,445 records covering 2020–2025 and documented 18 origin
 
 **Previous academic implementation · [Low-Light Face Detection](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection)**
 
-Paper-inspired computer vision experiment based on the HLA-Face research direction (CVPR 2021). I implemented and ran my own experiments in Google Colab, according to my project account. The archived experiment records F1 rising from 17.91% to 27.49% against my own baseline, with reduced throughput. Original notebook recovery and independent reproduction are pending; this is not a claim of outperforming the published paper.
+Paper-inspired computer vision experiment based on the HLA-Face research direction (CVPR 2021). I implemented and ran my own experiments in Google Colab, according to my project account. The archived experiment records F1 rising from 17.91% to 27.49% against my own baseline, with reduced throughput. The original notebook is now archived and its environment outputs are preserved; final metric outputs and independent reproduction remain pending; this is not a claim of outperforming the published paper.
 
-[Research documentation and recorded results](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection) · [Original paper](https://arxiv.org/abs/2104.01984)
+[Research documentation and recorded results](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection) · [HLA-Face reference](https://arxiv.org/abs/2104.01984) · [Original Colab notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/Low-Light-Face-Detection/notebooks/LowLight_Face_Detection_Colab.ipynb)
 
 **Ongoing research interests** · AI for environmental sustainability and computer vision. ULAB capstone topic selection and Phitron thesis exploration are separate ongoing activities.
 
@@ -140,9 +140,9 @@ These are learning and project experience areas, not proficiency ratings.
 [![Low-Light Face Detection](assets/project-low-light-face-detection.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection)
 
 **Research Type:** Academic AI/ML implementation inspired by published research  
-**Overview:** Low-light face detection experiments in Google Colab, with recorded precision, recall and F1 improvements over the student's own baseline; notebook recovery pending.  
+**Overview:** Low-light face detection experiments in Google Colab, with recorded precision, recall and F1 improvements over the student's own baseline; original notebook archived; final metric outputs and independent reproduction pending.  
 **Technologies:** Python, YOLO, Computer Vision, Google Colab  
-[Research Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection) · [Original Paper](https://arxiv.org/abs/2104.01984)
+[Research Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection) · [HLA-Face reference](https://arxiv.org/abs/2104.01984) · [Original Colab notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/Low-Light-Face-Detection/notebooks/LowLight_Face_Detection_Colab.ipynb)
 
 **Other projects — public documentation pending**
 
