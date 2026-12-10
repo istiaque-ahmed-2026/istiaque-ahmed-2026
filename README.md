@@ -35,11 +35,11 @@ The study examined 151,445 records covering 2020–2025 and documented 18 origin
 
 *Research status: completed academic coursework, not a published paper. Results are from saved notebook outputs; independent reproduction and exact dataset listing/license verification are pending.*
 
-**Previous academic implementation · [Low-Light Face Detection](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection)**
+**Academic AI research implementation · [AME-UniPrior — Low-Light Face Detection](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection)**
 
-Paper-inspired computer vision experiment based on the HLA-Face research direction (CVPR 2021). I implemented and ran my own experiments in Google Colab, according to my project account. The archived experiment records F1 rising from 17.91% to 27.49% against my own baseline, with reduced throughput. The original notebook is now archived and its environment outputs are preserved; final metric outputs and independent reproduction remain pending; this is not a claim of outperforming the published paper.
+My academic project explores reproduction of UniPrior (CVPR 2026) and a proposed adaptive multi-enhancer extension using DSFD and DarkFace. I report running the experiment in Google Colab and obtaining an improvement; the recovered notebook does not contain final metric outputs, so the exact result and comparison are pending verification.
 
-[Research documentation and recorded results](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection) · [HLA-Face reference](https://arxiv.org/abs/2104.01984) · [Original Colab notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/Low-Light-Face-Detection/notebooks/LowLight_Face_Detection_Colab.ipynb)
+[Research documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection) · [UniPrior paper](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Generalized_Representations_for_Low-Light_Understanding_When_Signal_Constancy_Meets_CVPR_2026_paper.html) · [Corrected Colab notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/Low-Light-Face-Detection/notebooks/AME_UniPrior_DarkFace.ipynb)
 
 **Ongoing research interests** · AI for environmental sustainability and computer vision. ULAB capstone topic selection and Phitron thesis exploration are separate ongoing activities.
 
@@ -137,12 +137,12 @@ These are learning and project experience areas, not proficiency ratings.
 **Technologies:** ESP32, Embedded Systems, IoT concepts  
 [Project Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/ESP32-Smart-Home-Automation) · [Academic Evidence](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/ESP32-Smart-Home-Automation/docs/EVIDENCE.md)
 
-[![Low-Light Face Detection](assets/project-low-light-face-detection.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection)
+[![AME-UniPrior — Low-Light Face Detection](assets/project-low-light-face-detection.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection)
 
 **Research Type:** Academic AI/ML implementation inspired by published research  
-**Overview:** Low-light face detection experiments in Google Colab, with recorded precision, recall and F1 improvements over the student's own baseline; original notebook archived; final metric outputs and independent reproduction pending.  
-**Technologies:** Python, YOLO, Computer Vision, Google Colab  
-[Research Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection) · [HLA-Face reference](https://arxiv.org/abs/2104.01984) · [Original Colab notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/Low-Light-Face-Detection/notebooks/LowLight_Face_Detection_Colab.ipynb)
+**Overview:** UniPrior-inspired DSFD reproduction and proposed six-view AME extension. Corrected original Colab notebook archived; student-reported improvement not yet supported by saved final results.  
+**Technologies:** Python, PyTorch, DSFD, Computer Vision, Google Colab  
+[Research Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection) · [UniPrior paper](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Generalized_Representations_for_Low-Light_Understanding_When_Signal_Constancy_Meets_CVPR_2026_paper.html) · [Corrected Colab notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/Low-Light-Face-Detection/notebooks/AME_UniPrior_DarkFace.ipynb)
 
 **Other projects — public documentation pending**
 
