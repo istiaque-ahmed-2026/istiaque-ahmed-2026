@@ -144,13 +144,6 @@ These are learning and project experience areas, not proficiency ratings.
 **Technologies:** Python, PyTorch, DSFD, Computer Vision, Google Colab  
 [Research Documentation](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection) · [UniPrior paper](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Generalized_Representations_for_Low-Light_Understanding_When_Signal_Constancy_Meets_CVPR_2026_paper.html) · [Corrected Colab notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/Low-Light-Face-Detection/notebooks/AME_UniPrior_DarkFace.ipynb)
 
-[![One Last Date](assets/project-one-last-date.svg)](https://one-last-date-31.vercel.app/)
-
-**Project Type:** Interactive Frontend Experiment  
-**Overview:** A personalized invitation and a separate runaway-button game; adapted from an existing open-source project with attribution.  
-**Technologies:** HTML, CSS, JavaScript  
-[Live Demo](https://one-last-date-31.vercel.app/) · [Source Code](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/One-Last-Date)
-
 **Other projects — public documentation pending**
 
 - Smart Waste Collection & Recycling Tracking System
