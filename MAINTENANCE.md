@@ -8,6 +8,10 @@ Visuals live in `assets/v5`, each with a dark and a light version. `design/build
 
 The Ghorer Hisab screenshot uses sample amounts. Animations stop for visitors who ask for reduced motion. Keep demo links working without a login, never invent missing demos, and keep credential titles, issuers and dates unchanged.
 
+## Projects
+
+Projects and Research are listed newest first, each with the month it was finished. To add one, put a screenshot in `design/sources/`, add it in date order to `design/build.js` and `README.md`, then run the build. Feature the two newest with a large image and move the older one into `cards`. Where no month is on record, the semester is shown.
+
 ## Certificates
 
 `scripts/certificates.py` builds the Certificates section, newest first, from `certifications/credentials.json`. The daily workflow also adds new files from the shared Drive folder whose ID is in the repository secret `CERTIFICATES_FOLDER_ID`. Name each new file `YYYY-MM-DD - Title - Issuer.pdf` (PDF, PNG or JPG); other names are ignored. The name and image become public. To change or remove a certificate, edit `credentials.json`; the cards rebuild on push. A removed file that is still in Drive under that name format comes back, so rename or delete it there too. Do not edit between the `certificates` markers in the README.
