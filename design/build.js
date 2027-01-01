@@ -1,0 +1,120 @@
+// Builds the profile visuals in assets/v5. See MAINTENANCE.md for setup.
+const fs = require('fs'), path = require('path');
+const { chromium } = require('playwright');
+const opentype = require('opentype.js');
+const SRC = path.join(__dirname, 'sources'), OUT = path.join(__dirname, '../assets/v5');
+const FONTS = process.env.INTER_DIR || '/usr/share/fonts/opentype/inter';
+const load = f => opentype.loadSync(path.join(FONTS, f));
+const F = { display: load('InterDisplay-ExtraBold.otf'), mid: load('InterDisplay-Medium.otf'), bold: load('Inter-Bold.otf'), semi: load('Inter-SemiBold.otf') };
+const r1 = n => Math.round(n * 10) / 10;
+const data = f => `data:image/${f.endsWith('jpg') ? 'jpeg' : 'webp'};base64,` + fs.readFileSync(path.join(SRC, f)).toString('base64');
+const T = {
+  dark: { bg0: '#16181d', bg1: '#08090b', ink: '#f6f3ea', mut: '#a7aab1', line: '#2b2f37', chip: '#15181d', acc: '#f7c93e', cool: '#86b6ff', dot: '#343943', glow: .3, trace: '#3b414c', on: '#15130a' },
+  light: { bg0: '#fffdf8', bg1: '#f1ecdd', ink: '#17181b', mut: '#5a5b60', line: '#d9d2bf', chip: '#fffefa', acc: '#dfa400', cool: '#2f67b5', dot: '#d3cbb6', glow: .14, trace: '#c5bda7', on: '#17140a' }
+};
+// Text becomes outlines, so it looks the same on every device.
+function text(x, y, s, size, font, fill, anchor = 'start', track = 0) {
+  const f = F[font], w = f.getAdvanceWidth(s, size) + track * (s.length - 1);
+  let cx = anchor === 'middle' ? x - w / 2 : anchor === 'end' ? x - w : x, d = '';
+  const g = f.stringToGlyphs(s);
+  g.forEach((q, i) => { d += q.getPath(cx, y, size).toPathData(1); cx += q.advanceWidth * size / f.unitsPerEm + track + (g[i + 1] ? f.getKerningValue(q, g[i + 1]) * size / f.unitsPerEm : 0); });
+  return `<path fill="${fill}" d="${d}"/>`;
+}
+const svg = (w, h, title, c, body, defs = '') => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img"><title>${title}</title><style>.still{display:none}@media (prefers-reduced-motion:reduce){.move{display:none}.still{display:inline}}</style><defs><linearGradient id="bg" x2=".6" y2="1"><stop stop-color="${c.bg0}"/><stop offset="1" stop-color="${c.bg1}"/></linearGradient><clipPath id="frame"><rect width="${w}" height="${h}" rx="16"/></clipPath>${defs}</defs><g clip-path="url(#frame)"><rect width="${w}" height="${h}" fill="url(#bg)"/>${body}</g><rect x=".75" y=".75" width="${w - 1.5}" height="${h - 1.5}" rx="15.5" fill="none" stroke="${c.line}" stroke-width="1.5"/></svg>`;
+const icon = (n, x, y, s, fill) => `<path transform="translate(${x} ${y}) scale(${s / 24})" fill="${fill}" d="${fs.readFileSync(path.join(SRC, n + '.svg'), 'utf8').match(/ d="([^"]+)"/)[1]}"/>`;
+
+function hero(t, gray, m) {
+  const c = T[t], W = m ? 400 : 846, H = m ? 236 : 330, P = m ? 148 : 236, px = m ? 230 : 548, py = m ? 52 : 54, n = gray.n, p = P / n;
+  const lv = {};
+  gray.px.forEach(([l, bgd], i) => {
+    const x = r1(px + (i % n + .5) * p), y = r1(py + (Math.floor(i / n) + .5) * p), v = t === 'dark' ? l : 1 - l;
+    const lit = !bgd && (t === 'dark' ? l > .3 : l < .72), size = bgd ? .22 : Math.max(.3, Math.min(.95, .25 + v * .85)), q = (lit ? 'a' : bgd ? 'b' : 'c') + Math.round(size * 7);
+    (lv[q] = lv[q] || []).push(`M${x} ${y}h0`);
+  });
+  const half = Object.entries(lv).map(([k, d]) => `<path stroke="${k[0] === 'a' ? (t === 'dark' ? c.acc : c.ink) : k[0] === 'b' ? c.dot : c.cool}" ${k[0] === 'c' ? 'opacity=".55"' : ''} stroke-width="${r1(+k.slice(1) / 7 * p)}" d="${d.join('')}"/>`).join('');
+  const k = m ? 18 : 30, o = m ? 5 : 8, L = px - o, R = px + P + o, U = py - o, D = py + P + o;
+  const corners = `M${L} ${U + k}V${U}H${L + k}M${R - k} ${U}H${R}V${U + k}M${R} ${D - k}V${D}H${R - k}M${L + k} ${D}H${L}V${D - k}`;
+  const dur = '14s', key = 'keyTimes="0;.07;.27;.94;1" repeatCount="indefinite"';
+  const ph = `<image href="${data('portrait.jpg')}" x="${px}" y="${py}" width="${P}" height="${P}"/>`;
+  const tw = m ? 46 : 62, tag = `<rect x="${L - (m ? 1.5 : 2.5)}" y="${U - (m ? 22 : 31)}" width="${tw}" height="${m ? 20 : 28}" fill="${c.acc}"/>` + text(L - 2 + tw / 2, U - (m ? 7.5 : 11), 'face', m ? 13 : 18, 'bold', c.on, 'middle');
+  const box = `<path d="${corners}" fill="none" stroke="${c.acc}" stroke-width="${m ? 3 : 5}"/>${tag}`;
+  const defs = `<clipPath id="scan"><rect x="${px}" y="${py}" width="${P}" height="${P}"><animate attributeName="height" values="0;0;${P};${P};0" ${key} dur="${dur}"/></rect></clipPath>
+<pattern id="dots" width="${m ? 10 : 14}" height="${m ? 10 : 14}" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.1" fill="${c.dot}"/></pattern><linearGradient id="fade"><stop offset=".3" stop-color="#000"/><stop offset=".75" stop-color="#fff"/></linearGradient><mask id="mk"><rect width="${W}" height="${H}" fill="url(#fade)"/></mask>
+<radialGradient id="glow"><stop stop-color="${c.acc}" stop-opacity="${c.glow}"/><stop offset="1" stop-color="${c.acc}" stop-opacity="0"/></radialGradient><linearGradient id="beam" x2="0" y2="1"><stop stop-color="${c.acc}" stop-opacity="0"/><stop offset="1" stop-color="${c.acc}" stop-opacity=".5"/></linearGradient>`;
+  const bh = m ? 34 : 60, bx = m ? 205 : 470;
+  const words = m ? text(22, 92, 'Istiaque', 42, 'display', c.ink, 'start', -1) + text(22, 134, 'Ahmed', 42, 'display', c.ink, 'start', -1) + text(23, 166, 'Computer vision', 18, 'mid', c.mut) + text(23, 188, 'and data science', 18, 'mid', c.mut)
+    : text(46, 142, 'Istiaque', 84, 'display', c.ink, 'start', -2.4) + text(46, 222, 'Ahmed', 84, 'display', c.ink, 'start', -2.4) + text(49, 270, 'Computer vision and data science', 26, 'mid', c.mut);
+  return svg(W, H, 'Istiaque Ahmed, computer vision and data science', c, `<rect width="${W}" height="${H}" fill="url(#dots)" mask="url(#mk)"/><ellipse cx="${px + P / 2}" cy="${py + P / 2}" rx="${P * 1.25}" ry="${P}" fill="url(#glow)"/>
+<rect x="${px}" y="${py}" width="${P}" height="${P}" fill="${c.bg1}"/><g stroke-linecap="round" fill="none">${half}</g>
+<g class="move"><g clip-path="url(#scan)">${ph}</g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.065;.075;.262;.275;1" dur="${dur}" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 ${P};0 ${P}" keyTimes="0;.07;.27;1" dur="${dur}" repeatCount="indefinite"/><rect x="${bx}" y="${py - bh}" width="${W - bx}" height="${bh}" fill="url(#beam)"/><path d="M${bx} ${py}H${W}" stroke="${c.acc}" stroke-width="2.5"/></g></g>
+<g><animate attributeName="opacity" values="0;0;1;0;1;1;0" keyTimes="0;.27;.28;.29;.3;.94;1" dur="${dur}" repeatCount="indefinite"/>${box}</g></g>
+<g class="still">${ph}${box}</g>${words}`, defs);
+}
+function button(t, label, mark) {
+  const c = T[t], tw = F.semi.getAdvanceWidth(label, 15.5), w = Math.ceil(tw + (mark ? 28 : 0) + 36), x = 18 + (mark ? 28 : 0);
+  const g = mark === 'in' ? `<rect x="18" y="11.5" width="19" height="19" rx="3" fill="${c.acc}"/>` + text(27.5, 26, 'in', 13.5, 'bold', c.on, 'middle') : mark ? icon(mark, 17, 10.5, 21, c.acc) : '';
+  return svg(w, 42, label, c, g + text(x, 26.5, label, 15.5, 'semi', c.ink)).replace(/rx="1(6|5\.5)"/g, 'rx="9"');
+}
+const glowDefs = c => `<radialGradient id="p"><stop stop-color="${c.acc}"/><stop offset=".35" stop-color="${c.acc}" stop-opacity=".75"/><stop offset="1" stop-color="${c.acc}" stop-opacity="0"/></radialGradient>`;
+const pulse = (d, dur, begin, r = 7) => `<circle class="move" r="${r}" fill="url(#p)" opacity="0"><animateMotion path="${d}" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/></circle>`;
+
+function pipeline(t) {
+  const c = T[t], names = ['Raw image', 'EnlightenGAN', 'URetinex-Net', 'SCI', 'Zero-DCE', 'Zero-DCE++'];
+  const chip = (x, y, w, h, ls, hot) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="7" fill="${hot ? c.acc : c.chip}" stroke="${hot ? c.acc : c.line}" stroke-width="1.3"/>` + ls.map((l, i) => text(x + w / 2, y + h / 2 + 5 + (i - (ls.length - 1) / 2) * 17, l, 14, 'semi', hot ? c.on : c.ink, 'middle')).join('');
+  const ps = names.map((_, i) => `M150 ${37 + i * 38}C174 ${37 + i * 38} 166 132 192 132`);
+  return svg(410, 264, 'Design of AME-UniPrior: the raw image and five enhanced versions go through a gate and fusion step to the DSFD face detector', c,
+    `<circle cx="236" cy="132" r="95" fill="url(#p)" opacity="${c.glow * .6}"/><g fill="none" stroke="${c.trace}" stroke-width="1.6"><path d="${ps.join('')}"/><path d="M280 132H304"/></g>` + ps.map((d, i) => pulse(d, 2.4, i * .35)).join('') + pulse('M280 132H304', 1.2, .6) + names.map((e, i) => chip(20, 22 + i * 38, 130, 30, [e])).join('') + chip(192, 101, 88, 62, ['Gate and', 'fusion'], 1) + chip(304, 101, 88, 62, ['DSFD face', 'detector']), glowDefs(c));
+}
+const tools = [['python', 'Python'], ['pytorch', 'PyTorch'], ['pandas', 'Pandas'], ['cplusplus', 'C++'], ['c', 'C'], ['openjdk', 'Java'], ['react', 'React'], ['html5', 'HTML'], ['css', 'CSS'], ['mysql', 'MySQL'], ['git', 'Git'], ['linux', 'Linux']];
+function circuit(t, m) {
+  const c = T[t], W = m ? 400 : 846, H = m ? 498 : 290, chips = [], ps = [];
+  const core = m ? [165, 22, 70, 54] : [373, 105, 100, 80];
+  const pin = (x, y) => `<circle cx="${x}" cy="${y}" r="3" fill="${c.bg1}" stroke="${c.trace}" stroke-width="1.6"/>`; let pins = '';
+  tools.forEach(([ic, n], i) => {
+    if (m) {
+      const col = i % 2, row = i >> 1, x = col ? 242 : 20, y = 100 + row * 64, cy = y + 25, lane = 200 + (col ? 1 : -1) * (5 + (5 - row) * 5);
+      chips.push(`<rect x="${x}" y="${y}" width="138" height="50" rx="9" fill="${c.chip}" stroke="${c.line}" stroke-width="1.3"/>` + icon(ic, x + 15, y + 13, 24, c.ink) + text(x + 52, y + 31, n, 17, 'semi', c.ink));
+      const ex = col ? x : x + 138, dir = col ? -1 : 1; ps.push(`M${ex} ${cy}H${lane - dir * 8}L${lane} ${cy - 8}V76`); pins += pin(ex, cy);
+    } else {
+      const side = i < 6 ? 0 : 1, j = i % 6, col = j % 3, top = j < 3, x = (side ? 494 : 20) + col * 112, y = top ? 20 : 198, mx = x + 54;
+      chips.push(`<rect x="${x}" y="${y}" width="108" height="72" rx="10" fill="${c.chip}" stroke="${c.line}" stroke-width="1.3"/>` + icon(ic, mx - 13, y + 12, 26, c.ink) + text(mx, y + 59, n, 15, 'semi', c.ink, 'middle'));
+      const near = side ? col : 2 - col, lane = top ? 113 + near * 11 : 177 - near * 11, e = top ? 92 : 198, s = top ? 1 : -1, dir = side ? -1 : 1, end = side ? 473 : 373;
+      ps.push(`M${mx} ${e}V${lane - s * 8}L${mx + dir * 8} ${lane}H${end}`); pins += pin(mx, e);
+    }
+  });
+  const [x, y, w, h] = core, cx = x + w / 2, cy = y + h / 2, u = m ? 1 : 1.4;
+  const mark = `<path d="M${cx - 9 * u} ${cy - 8 * u}l${-9 * u} ${8 * u}l${9 * u} ${8 * u}M${cx + 9 * u} ${cy - 8 * u}l${9 * u} ${8 * u}l${-9 * u} ${8 * u}M${cx + 4 * u} ${cy - 11 * u}l${-8 * u} ${22 * u}" fill="none" stroke="${c.on}" stroke-width="${3.2 * u}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return svg(W, H, 'Tools I use: ' + tools.map(x => x[1]).join(', '), c, `<circle cx="${cx}" cy="${cy}" r="${m ? 120 : 190}" fill="url(#p)" opacity="${c.glow * .65}"/><path d="${ps.join('')}" fill="none" stroke="${c.trace}" stroke-width="1.6"/>` + ps.map((d, i) => pulse(d, 2.6 + (i % 3) * .5, (i * 5 % 12) * .45)).join('') + pins + `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="11" fill="${c.acc}"/>` + mark + chips.join(''), glowDefs(c));
+}
+const cards = [['break', 'Break Studio', 'Timers and layouts for livestream breaks', 'JavaScript · Node.js'], ['countdown', 'Countdown', 'Recurring deadlines in one calendar', 'HTML · CSS · JavaScript'], ['campus', 'Campus Connect', 'Skill exchange between students', 'PHP · MySQL'], ['craft', 'CraftCycle', 'Marketplace for handmade goods', 'Java Swing'], ['ticket', 'Online Ticket Booking', 'Bus seat booking and management', 'PHP · MySQL'], ['priority', 'Priority Ticket Booking', 'CPU scheduling shown as a ticket queue', 'C++17 · WebAssembly']];
+function cardHtml(t, id, h, imgW, title, desc, stack, flip) {
+  const c = T[t], a = flip ? 1 : -1;
+  const scene = `<div style="position:absolute;left:0;right:0;top:0;height:${title ? 226 : h}px;perspective:900px;display:flex;align-items:center;justify-content:center"><div style="position:absolute;width:420px;height:230px;background:radial-gradient(closest-side,${c.acc}${t === 'dark' ? '4d' : '40'},transparent)"></div><div style="position:relative;transform:rotateX(9deg) rotateY(${a * 15}deg) rotateZ(${-a * 1.5}deg);width:${imgW}px;padding:5px;border-radius:12px;background:${t === 'dark' ? 'linear-gradient(135deg,#ffffff59,#ffffff12 45%,#f7c93e66)' : 'linear-gradient(135deg,#ffffff,#ffffff80 45%,#dfa40066)'};box-shadow:0 26px 40px -12px ${t === 'dark' ? '#000000d9' : '#4b3f1a66'},0 0 0 1px ${t === 'dark' ? '#ffffff24' : '#bfb59a'}"><img src="${data(id + '.webp')}" style="display:block;width:100%;max-height:${h > 300 ? 190 : 215}px;object-fit:cover;object-position:top left;border-radius:8px"></div></div>`;
+  const info = title ? `<div style="position:absolute;left:22px;right:18px;top:236px"><div style="font:700 21px/1.2 'Inter Display'">${title}</div><div style="font:400 15.5px/1.4 Inter;color:${c.mut};margin-top:3px">${desc}</div><div style="font:600 13.5px/1.4 Inter;margin-top:5px;color:${t === 'dark' ? c.acc : '#805d00'}">${stack}</div></div>` : '';
+  return `<div id="${id}-${t}" style="position:relative;margin:12px;width:410px;height:${h}px;box-sizing:border-box;overflow:hidden;border-radius:16px;border:1.5px solid ${c.line};color:${c.ink};background:linear-gradient(160deg,${c.bg0},${c.bg1})">${scene}${info}</div>`;
+}
+(async () => {
+  fs.mkdirSync(OUT, { recursive: true });
+  const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 900, height: 3200 }, deviceScaleFactor: 2 });
+  const gray = await p.evaluate(async src => {
+    const im = new Image(); im.src = src; await im.decode(); const n = 46, cv = document.createElement('canvas'); cv.width = cv.height = n;
+    const x = cv.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(im, 0, 0, n, n); const d = x.getImageData(0, 0, n, n).data, px = [], bg = [d[0], d[1], d[2]];
+    for (let i = 0; i < d.length; i += 4) { const far = Math.hypot(d[i] - bg[0], d[i + 1] - bg[1], d[i + 2] - bg[2]), row = (i >> 2) / n | 0; px.push([(.3 * d[i] + .59 * d[i + 1] + .11 * d[i + 2]) / 255, far < 34 && row < n * .8 && !(row > n * .6 && Math.abs((i >> 2) % n - n / 2) < 8)]); } return { n, px };
+  }, data('portrait.jpg'));
+  const w = (n, s) => fs.writeFileSync(path.join(OUT, n), s);
+  for (const t of ['dark', 'light']) {
+    w(`hero-${t}.svg`, hero(t, gray)); w(`hero-mobile-${t}.svg`, hero(t, gray, 1)); w(`pipeline-${t}.svg`, pipeline(t)); w(`tools-${t}.svg`, circuit(t)); w(`tools-mobile-${t}.svg`, circuit(t, 1));
+    for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
+    await p.setContent(`<body style="margin:0;background:transparent">` + cardHtml(t, 'ghorer', 264, 300) + cardHtml(t, 'salary-by-experience', 264, 345, '', '', '', 1) + cards.map(([i, n, d, s], k) => cardHtml(t, i, 326, 318, n, d, s, k % 2)).join(''));
+    await p.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]));
+    for (const id of ['ghorer', 'salary-by-experience', ...cards.map(x => x[0])]) {
+      const buf = await p.locator(`#${id}-${t}`).screenshot({ omitBackground: true });
+      const u = await b.newPage(); const url = await u.evaluate(async s => { const i = new Image(); i.src = s; await i.decode(); const c = document.createElement('canvas'); c.width = i.width; c.height = i.height; c.getContext('2d').drawImage(i, 0, 0); return c.toDataURL('image/webp', .9); }, 'data:image/png;base64,' + buf.toString('base64')); await u.close();
+      fs.writeFileSync(path.join(OUT, `project-${id}-${t}.webp`), Buffer.from(url.split(',')[1], 'base64'));
+    }
+  }
+  // Glyphs for the daily activity graphic, so the refresh job needs no fonts.
+  const gl = {}; for (const [k, chars] of [['display', '0123456789,'], ['mid', ' 0123456789,abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ']]) { gl[k] = {}; for (const ch of chars) { const g = F[k].charToGlyph(ch); gl[k][ch] = [g.advanceWidth / F[k].unitsPerEm, g.getPath(0, 0, 100).toPathData(1)]; } }
+  fs.writeFileSync(path.join(__dirname, '../scripts/glyphs.json'), JSON.stringify(gl));
+  await b.close();
+})();

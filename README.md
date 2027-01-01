@@ -1,11 +1,10 @@
-![Istiaque Ahmed — Aspiring AI/ML Engineer and Researcher](assets/hero-profile-v3.svg)
+<a href="https://istiaque-ahmed-portfolio.vercel.app/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/hero-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/hero-dark.svg"><img src="assets/v5/hero-light.svg" alt="Istiaque Ahmed, computer vision and data science" width="846"></picture></a>
 
-<p align="center">
-  <a href="https://istiaque-ahmed-portfolio.vercel.app/"><strong>Portfolio</strong></a> ·
-  <a href="https://github.com/istiaque-ahmed-2026/Projects-2026">Projects</a> ·
-  <a href="https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/blob/main/research/README.md">Research journal</a> ·
-  <a href="https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg">Zero Days Code</a> ·
-  <a href="https://www.linkedin.com/in/istiaque-ahmed-rohit/">LinkedIn</a>
+<p>
+<a href="https://istiaque-ahmed-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-portfolio-dark.svg"><img src="assets/v5/link-portfolio-light.svg" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/istiaque-ahmed-rohit/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-linkedin-dark.svg"><img src="assets/v5/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-youtube-dark.svg"><img src="assets/v5/link-youtube-light.svg" alt="YouTube"></picture></a>
+<a href="https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/blob/main/research/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-research-dark.svg"><img src="assets/v5/link-research-light.svg" alt="Research journal"></picture></a>
 </p>
 
 I study Computer Science and Engineering at the **University of Liberal Arts Bangladesh**, where I major in Data Science. I build tools for everyday problems, from splitting rent with flatmates to timing breaks during a livestream.
@@ -14,23 +13,41 @@ I’m exploring computer vision and sustainability through Phitron’s AI/ML The
 
 ## Selected work
 
-[![Ghorer Hisab](assets/project-ghorer-hisab.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Ghorer-Hisab/)
+<a href="https://ghorer-hisab-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-ghorer-dark.webp"><img src="assets/v5/project-ghorer-light.webp" alt="Ghorer Hisab showing each person’s share of the monthly expenses" width="410" align="right"></picture></a>
 
-**ঘরের হিসাব 2.0** helps flatmates work out what each person owes for rent and shared expenses. It saves monthly records in Supabase and generates downloadable reports.
+### ঘরের হিসাব (Ghorer Hisab)
 
-[**Try the app**](https://ghorer-hisab-demo.vercel.app/) · [React and Supabase source](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Ghorer-Hisab/)
+Helps flatmates work out what each person owes for rent and shared expenses. It saves monthly records in Supabase and generates downloadable reports.
 
-[![Low-Light Face Detection](assets/project-low-light-face-detection.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection/)
+React · Supabase
 
-**Can combining several enhanced views help a detector find faces in dark images?** My AME-UniPrior project explores this question with PyTorch, DSFD and DarkFace. The archived notebook lacks final metrics, so any improvement remains unverified.
+[**Try the app**](https://ghorer-hisab-demo.vercel.app/) · [Source](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Ghorer-Hisab/)
 
-[**Open the notebook**](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/Low-Light-Face-Detection/notebooks/AME_UniPrior_DarkFace.ipynb) · [Project notes](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection/) · [Original paper](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Generalized_Representations_for_Low-Light_Understanding_When_Signal_Constancy_Meets_CVPR_2026_paper.html)
+<br clear="both">
 
-[![AI Job Salary Analysis](assets/project-ai-salary.svg)](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/AI-Job-Salary-Analysis/)
+<a href="https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/pipeline-dark.svg"><img src="assets/v5/pipeline-light.svg" alt="AME-UniPrior design: the raw image and five enhanced versions go through a gate and fusion step to the DSFD face detector" width="410" align="right"></picture></a>
 
-**How does pay vary across AI roles?** Our ULAB statistics group examined 151,445 records from 2020–2025. I used Python, Pandas, Matplotlib and Seaborn to compare salary ranges across job titles.
+### Low-Light Face Detection
 
-[**Read the case study**](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [Notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb) · [18 figures and findings](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md)
+Can combining several enhanced views help a detector find faces in dark images? My AME-UniPrior project explores this with the DarkFace benchmark. The archived notebook lacks final metrics, so any improvement remains unverified.
+
+PyTorch · DSFD
+
+[**Open the notebook**](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/Low-Light-Face-Detection/notebooks/AME_UniPrior_DarkFace.ipynb) · [Notes](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection/) · [Original paper](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Generalized_Representations_for_Low-Light_Understanding_When_Signal_Constancy_Meets_CVPR_2026_paper.html)
+
+<br clear="both">
+
+<a href="https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-salary-by-experience-dark.webp"><img src="assets/v5/project-salary-by-experience-light.webp" alt="Box plot of yearly salary in USD by experience level" width="410" align="right"></picture></a>
+
+### AI Job Salary Analysis
+
+How does pay vary across AI roles? Our ULAB statistics group examined 151,445 records from 2020–2025. I compared salary ranges across job titles.
+
+Python · Pandas · Matplotlib · Seaborn
+
+[**Read the case study**](https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis) · [Notebook](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/notebooks/AI-Job-Salary-Analysis.ipynb) · [18 figures](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/findings/RESEARCH-FINDINGS.md)
+
+<br clear="both">
 
 <details>
 <summary><strong>Study methods and limitations</strong></summary>
@@ -43,45 +60,29 @@ The original sample had a median annual salary of $146,100 USD. This figure desc
 
 ## More projects
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| [Break Studio](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Zero-Days-Code-Break-Studio/) | Run livestream breaks with timers and broadcast layouts. | [Demo](https://zero-days-code-break-studio-rohit-8086.vercel.app) |
-| [Countdown](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Countdown/) | Track recurring deadlines in a calendar. | [Demo](https://countdown-demo-kappa.vercel.app) |
-| [Campus Connect](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Campus-Connect/) | Match students with mentors for skill exchanges. | [Demo](https://campus-connect-demo-orcin.vercel.app) |
-| [CraftCycle](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/CraftCycle/) | Browse handmade and secondhand goods in a Java Swing prototype. | [Demo](https://craftcycle-java-demo.vercel.app/) |
-| [Online Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Online-Ticket-Booking-System/) | Reserve bus seats in a browser demo of a PHP and MySQL project. | [Demo](https://online-ticket-booking-demo.vercel.app/) |
-| [Priority Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System/) | Simulate priority scheduling, arrival order and aging in C++17. | [Demo](https://priority-ticket-booking.vercel.app/) |
-| [ESP32 Smart Home](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/ESP32-Smart-Home-Automation/) | Explore rain and water sensors in a group hardware prototype. | [Evidence](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/ESP32-Smart-Home-Automation/docs/EVIDENCE.md) |
+Select a card to open its demo.
+
+<p>
+<a href="https://zero-days-code-break-studio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-break-dark.webp"><img src="assets/v5/project-break-light.webp" alt="Break Studio: timers and layouts for livestream breaks" width="410"></picture></a>
+<a href="https://countdown-demo-kappa.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-countdown-dark.webp"><img src="assets/v5/project-countdown-light.webp" alt="Countdown: recurring deadlines in one calendar" width="410"></picture></a>
+<a href="https://campus-connect-demo-orcin.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-campus-dark.webp"><img src="assets/v5/project-campus-light.webp" alt="Campus Connect: skill exchange between students" width="410"></picture></a>
+<a href="https://craftcycle-java-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-craft-dark.webp"><img src="assets/v5/project-craft-light.webp" alt="CraftCycle: marketplace for handmade goods, in Java Swing" width="410"></picture></a>
+<a href="https://online-ticket-booking-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-ticket-dark.webp"><img src="assets/v5/project-ticket-light.webp" alt="Online Ticket Booking: bus seat booking and management" width="410"></picture></a>
+<a href="https://priority-ticket-booking.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-priority-dark.webp"><img src="assets/v5/project-priority-light.webp" alt="Priority Ticket Booking: CPU scheduling shown as a ticket queue, in C++17" width="410"></picture></a>
+</p>
+
+**Source code:** [Break Studio](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Zero-Days-Code-Break-Studio/) · [Countdown](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Countdown/) · [Campus Connect](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Campus-Connect/) · [CraftCycle](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/CraftCycle/) · [Online Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Online-Ticket-Booking-System/) · [Priority Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System/)
+
+I also worked on [ESP32 Smart Home](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/ESP32-Smart-Home-Automation/), a group hardware prototype with rain and water sensors. Its [evidence notes](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/ESP32-Smart-Home-Automation/docs/EVIDENCE.md) list what still needs verification.
 
 [All projects](https://github.com/istiaque-ahmed-2026/Projects-2026) · [Portfolio source](https://github.com/istiaque-ahmed-2026/Personal-Portfolio) · [AI prompts](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) · [Video experiments](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-)
 
-<details>
-<summary>Project notes</summary>
+## Tools I use
 
-The ESP32 prototype is documented from a team member’s account. Individual features and performance still need verification. Documentation for the Smart Waste Collection & Recycling Tracking System is pending.
-
-</details>
-
-## Teaching in Bangla
-
-[![Zero Days Code](assets/channel.svg)](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg)
-
-I teach programming as a Coding Instructor Intern at **KishorCoder**. On **Zero Days Code**, I answer questions from CSE students and show how I use AI in everyday tasks.
-
-- [CSE পড়তে চাইলে আগে থেকে কী জানতে হবে?](https://www.youtube.com/watch?v=OBxLPOzUDv0)
-- [ChatGPT দিয়ে দৈনিক খরচের হিসাব রাখুন](https://www.youtube.com/watch?v=P3XPik_Song)
-
-[All videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos) · [Instagram](https://www.instagram.com/zero_days_code/)
-
-## Skills and coursework
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/tools-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/tools-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/tools-dark.svg"><img src="assets/v5/tools-light.svg" alt="Python, PyTorch, Pandas, C++, C, Java, React, HTML, CSS, MySQL, Git and Linux" width="846"></picture>
 
 <details>
-<summary><strong>Programming, tools and hardware</strong></summary>
-
-![Engineering Toolkit: Python, C, C++, Java, RISC-V Assembly, HTML, CSS, SQL, AI, machine learning, deep learning, computer vision, Git, GitHub, Linux, Vercel, microprocessors, microcontrollers, Canva, YouTube SEO, educational content creation, ElevenLabs, vidIQ, ChatGPT, Claude and Notion](assets/engineering-toolkit-v4.svg)
-
-<details>
-<summary><strong>Read the toolkit as text</strong> · Mobile-friendly view</summary>
+<summary>Full toolkit</summary>
 
 - **Programming:** Python, C, C++, Java, RISC-V Assembly
 - **AI and Data Science:** Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision
@@ -91,25 +92,43 @@ I teach programming as a Coding Instructor Intern at **KishorCoder**. On **Zero 
 - **Content and Design:** Canva, YouTube SEO, Content Creation, ElevenLabs, vidIQ
 - **AI and Productivity:** ChatGPT, Claude, Notion
 
-I use these tools in coursework, personal projects and teaching.
+</details>
+
+## Teaching in Bangla
+
+I teach programming as a Coding Instructor Intern at **KishorCoder**. On **Zero Days Code**, I answer questions from CSE students and show how I use AI in everyday tasks.
+
+<p>
+<a href="https://www.youtube.com/watch?v=OBxLPOzUDv0"><img src="assets/v5/video-OBxLPOzUDv0.webp" alt="CSE পড়তে চাইলে আগে থেকে কী জানতে হবে?" width="410"></a>
+<a href="https://www.youtube.com/watch?v=P3XPik_Song"><img src="assets/v5/video-P3XPik_Song.webp" alt="ChatGPT দিয়ে দৈনিক খরচের হিসাব রাখুন" width="410"></a>
+</p>
+
+[All videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos) · [Instagram](https://www.instagram.com/zero_days_code/)
+
+## GitHub activity
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/activity-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/activity-dark.svg"><img src="assets/v5/activity-light.svg" alt="GitHub contributions over the last 30 days, updated daily" width="846"></picture>
+
+<details>
+<summary>More charts</summary>
+
+![Monthly contributions, recent activity, longest streak and 90-day heatmap](assets/matrix.svg)
+
+![Contributions, public repositories, stars, languages and repository categories](assets/analytics.svg)
+
+A [daily workflow](https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/actions/workflows/refresh.yml) updates these charts from GitHub’s contribution calendar and my public repositories. The language chart counts repositories that contain each language, which is different from proficiency.
 
 </details>
 
-</details>
+## Studies and credentials
 
 <details>
 <summary><strong>ULAB coursework and Phitron studies</strong></summary>
 
-![ULAB B.Sc. in CSE, Major in Data Science; current semester 10 of 12. Phitron AI/ML Batch 2: AI Programming with Python, Machine Learning, Deep Learning and Advanced Deep Learning completed; Thesis Track in progress.](assets/academic-journey-v4.svg)
+Status as of December 2026:
 
-**University education (ULAB)** · [View academic work](https://github.com/istiaque-ahmed-2026/University-Academic-Works)
-
-**Phitron AI/ML learning journey** · [View my research journal](research/README.md)
-
-*The academic progress shown above is a December 2026 snapshot.*
-
-
-
+- **ULAB:** B.Sc. in CSE, major in Data Science. Semester 10 of 12.
+- **Phitron AI/ML, Batch 2:** completed AI Programming with Python, Machine Learning, Deep Learning and Advanced Deep Learning. The Thesis Track is in progress. [Research journal](research/README.md)
 
 [Browse coursework by semester](https://github.com/istiaque-ahmed-2026/University-Academic-Works)
 
@@ -179,33 +198,6 @@ Select a category to see the credential, issuer and issue date. The LinkedIn and
 [Explore certifications on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/details/certifications/) · [Portfolio credentials](https://istiaque-ahmed-portfolio.vercel.app/education)
 
 </details>
-
-## GitHub activity
-
-![GitHub contributions in the last 30 and 90 days, with the reporting date](assets/activity-summary.svg)
-
-<details>
-<summary><strong>View activity charts</strong></summary>
-
-![Development growth: monthly contributions, recent activity, longest streak and 90-day heatmap](assets/matrix.svg)
-
-</details>
-
-<details>
-<summary><strong>Detailed developer overview</strong> · Repository metrics, stars, language footprint and categories</summary>
-
-![Developer overview: contributions, public repositories, stars, language footprint and repository categories](assets/analytics.svg)
-
-</details>
-
-<details>
-<summary>How these metrics are measured</summary>
-
-Contribution statistics use GitHub's rolling calendar. Repository metrics cover public owned repositories only; the portfolio categories group original repositories by purpose, not the number of individual projects. The language footprint counts original public repositories containing each language, not code byte sizes or proficiency. The reporting date is shown in UTC on the summary. A daily GitHub Actions workflow refreshes the summary and both detailed graphics. Contributions reflect recorded activity, not hours worked or proficiency.
-
-</details>
-
-[View contribution activity](https://github.com/istiaque-ahmed-2026?tab=overview) · [Browse public repositories](https://github.com/istiaque-ahmed-2026?tab=repositories) · [Check analytics refresh history](https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/actions/workflows/refresh.yml)
 
 ---
 

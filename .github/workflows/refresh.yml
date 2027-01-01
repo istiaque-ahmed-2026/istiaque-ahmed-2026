@@ -6,6 +6,7 @@ on:
     paths:
       - 'scripts/refresh.py'
       - 'scripts/render-analytics.js'
+      - 'scripts/glyphs.json'
       - '.github/workflows/refresh.yml'
   schedule:
     - cron: '17 1 * * *'
@@ -30,7 +31,7 @@ jobs:
         run: python3 scripts/refresh.py
       - name: Save changed graphics
         run: |
-          git add assets/analytics.svg assets/matrix.svg assets/activity-summary.svg
+          git add assets/analytics.svg assets/matrix.svg assets/v5/activity-*.svg
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

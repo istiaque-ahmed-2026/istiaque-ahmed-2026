@@ -1,6 +1,12 @@
 Publish the files at the root of the public istiaque-ahmed-2026/istiaque-ahmed-2026 repository on its default branch. If the repository already has a README, preserve the original in Git history before replacing it.
 
-Keep the profile hero, color palette and individual project banners. Every published project in section 05 must retain its purpose in English and Bangla, a working Live Demo link when available, and its actual Source Code link. Never invent missing demos. Preserve the credentials' full titles, issuers and dates in expandable categories. Keep section numbers in SVG labels consistent with README headings. The YouTube links point to the stable channel ID. The 30/90-day activity summary is visible by default; both detailed activity charts and the developer overview are expandable. The toolkit includes a text alternative for narrow displays.
+Visuals live in `assets/v5`, each with a dark and a light version. `design/build.js` generates all of them except the activity graphic and the two video thumbnails. To rebuild after changing a screenshot in `design/sources` or some text in the script:
+
+1. Install the Inter and Inter Display fonts. Set `INTER_DIR` if they are not in `/usr/share/fonts/opentype/inter`.
+2. Run `npm install --no-save playwright opentype.js@1.3.4`, then `npx playwright install chromium`.
+3. Run `node design/build.js`.
+
+The Ghorer Hisab screenshot uses sample amounts. Animations stop for visitors who ask for reduced motion. Keep demo links working without a login, never invent missing demos, and keep credential titles, issuers and dates unchanged.
 
 Run Actions → Refresh profile activity → Run workflow after publishing. The workflow also runs daily. The repository must allow the workflow to write contents. If the first run has not succeeded, the generated graphics may show a waiting message. Failed refreshes preserve existing graphics.
 
