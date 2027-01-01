@@ -17,9 +17,23 @@ I’m exploring computer vision and sustainability through Phitron’s AI/ML The
 
 ## Projects
 
+Newest first.
+
+<a href="https://basa-bhara-hisab-demo.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-basa-dark.webp"><img src="assets/v5/project-basa-light.webp" alt="Basa Bhara Hisab showing the rent status of each flat" width="410" align="right"></picture></a>
+
+### বাসা ভাড়ার হিসাব (Basa Bhara Hisab) · Jan 2027
+
+Tracks rent, bills and advances for a 13-flat building on one page. When a tenant moves out, it works out whether the owner or the tenant is owed money.
+
+HTML · CSS · JavaScript
+
+[**Try the app**](https://basa-bhara-hisab-demo.vercel.app) · [Source](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Basa-Bhara-Hisab/)
+
+<br clear="both">
+
 <a href="https://ghorer-hisab-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-ghorer-dark.webp"><img src="assets/v5/project-ghorer-light.webp" alt="Ghorer Hisab showing each person’s share of the monthly expenses" width="410" align="right"></picture></a>
 
-### ঘরের হিসাব (Ghorer Hisab)
+### ঘরের হিসাব (Ghorer Hisab) · Dec 2026
 
 Helps flatmates work out what each person owes for rent and shared expenses. It saves monthly records in Supabase and generates downloadable reports.
 
@@ -29,9 +43,30 @@ React · Supabase
 
 <br clear="both">
 
+### More projects
+
+Select a card to open its demo.
+
+<p>
+<a href="https://zero-days-code-break-studio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-break-dark.webp"><img src="assets/v5/project-break-light.webp" alt="Break Studio: timers and layouts for livestream breaks, Dec 2026" width="410"></picture></a>
+<a href="https://countdown-demo-kappa.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-countdown-dark.webp"><img src="assets/v5/project-countdown-light.webp" alt="Countdown: recurring deadlines in one calendar, Dec 2026" width="410"></picture></a>
+<a href="https://campus-connect-demo-orcin.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-campus-dark.webp"><img src="assets/v5/project-campus-light.webp" alt="Campus Connect: skill exchange between students, Aug 2026" width="410"></picture></a>
+<a href="https://online-ticket-booking-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-ticket-dark.webp"><img src="assets/v5/project-ticket-light.webp" alt="Online Ticket Booking: bus seat booking and management, Nov 2025" width="410"></picture></a>
+<a href="https://priority-ticket-booking.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-priority-dark.webp"><img src="assets/v5/project-priority-light.webp" alt="Priority Ticket Booking: CPU scheduling shown as a ticket queue, in C++17, Fall 2025" width="410"></picture></a>
+<a href="https://craftcycle-java-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-craft-dark.webp"><img src="assets/v5/project-craft-light.webp" alt="CraftCycle: marketplace for handmade goods, in Java Swing, Summer 2025" width="410"></picture></a>
+</p>
+
+**Source code:** [Break Studio](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Zero-Days-Code-Break-Studio/) · [Countdown](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Countdown/) · [Campus Connect](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Campus-Connect/) · [Online Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Online-Ticket-Booking-System/) · [Priority Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System/) · [CraftCycle](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/CraftCycle/)
+
+I also worked on [ESP32 Smart Home](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/ESP32-Smart-Home-Automation/), a 2026 group hardware prototype with rain and water sensors. Its [evidence notes](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/ESP32-Smart-Home-Automation/docs/EVIDENCE.md) list what still needs verification.
+
+[All projects](https://github.com/istiaque-ahmed-2026/Projects-2026) · [Portfolio source](https://github.com/istiaque-ahmed-2026/Personal-Portfolio) · [AI prompts](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) · [Video experiments](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-)
+
+## Research
+
 <a href="https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Low-Light-Face-Detection/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/pipeline-dark.svg"><img src="assets/v5/pipeline-light.svg" alt="AME-UniPrior design: the raw image and five enhanced versions go through a gate and fusion step to the DSFD face detector" width="410" align="right"></picture></a>
 
-### Low-Light Face Detection
+### Low-Light Face Detection · Aug 2026
 
 Can combining several enhanced views help a detector find faces in dark images? My AME-UniPrior project explores this with the DarkFace benchmark. The archived notebook lacks final metrics, so any improvement remains unverified.
 
@@ -43,7 +78,7 @@ PyTorch · DSFD
 
 <a href="https://istiaque-ahmed-portfolio.vercel.app/research/ai-job-salary-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-salary-by-experience-dark.webp"><img src="assets/v5/project-salary-by-experience-light.webp" alt="Box plot of yearly salary in USD by experience level" width="410" align="right"></picture></a>
 
-### AI Job Salary Analysis
+### AI Job Salary Analysis · Summer 2025
 
 How does pay vary across AI roles? Our ULAB statistics group examined 151,445 records from 2020–2025. I compared salary ranges across job titles.
 
@@ -61,26 +96,6 @@ The original sample had a median annual salary of $146,100 USD. This figure desc
 [Group report overview](https://github.com/istiaque-ahmed-2026/University-Academic-Works/blob/main/Semester-06/Course-Unverified/Statistics-and-Data-Analysis/Group-Project/Salary-Patterns-Group-Report-Overview.txt) · [Dataset record](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/dataset/SOURCE.md) · [Preprocessing](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/AI-Job-Salary-Analysis/methodology/DATA-PREPROCESSING.md)
 
 </details>
-
-## More projects
-
-Select a card to open its demo.
-
-<p>
-<a href="https://basa-bhara-hisab-demo.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-basa-dark.webp"><img src="assets/v5/project-basa-light.webp" alt="Basa Bhara Hisab: rent records for a 13-flat building" width="410"></picture></a>
-<a href="https://zero-days-code-break-studio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-break-dark.webp"><img src="assets/v5/project-break-light.webp" alt="Break Studio: timers and layouts for livestream breaks" width="410"></picture></a>
-<a href="https://countdown-demo-kappa.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-countdown-dark.webp"><img src="assets/v5/project-countdown-light.webp" alt="Countdown: recurring deadlines in one calendar" width="410"></picture></a>
-<a href="https://campus-connect-demo-orcin.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-campus-dark.webp"><img src="assets/v5/project-campus-light.webp" alt="Campus Connect: skill exchange between students" width="410"></picture></a>
-<a href="https://craftcycle-java-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-craft-dark.webp"><img src="assets/v5/project-craft-light.webp" alt="CraftCycle: marketplace for handmade goods, in Java Swing" width="410"></picture></a>
-<a href="https://online-ticket-booking-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-ticket-dark.webp"><img src="assets/v5/project-ticket-light.webp" alt="Online Ticket Booking: bus seat booking and management" width="410"></picture></a>
-<a href="https://priority-ticket-booking.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-priority-dark.webp"><img src="assets/v5/project-priority-light.webp" alt="Priority Ticket Booking: CPU scheduling shown as a ticket queue, in C++17" width="410"></picture></a>
-</p>
-
-**Source code:** [Basa Bhara Hisab](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Basa-Bhara-Hisab/) · [Break Studio](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Zero-Days-Code-Break-Studio/) · [Countdown](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Countdown/) · [Campus Connect](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Campus-Connect/) · [CraftCycle](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/CraftCycle/) · [Online Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Online-Ticket-Booking-System/) · [Priority Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System/)
-
-I also worked on [ESP32 Smart Home](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/ESP32-Smart-Home-Automation/), a group hardware prototype with rain and water sensors. Its [evidence notes](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/ESP32-Smart-Home-Automation/docs/EVIDENCE.md) list what still needs verification.
-
-[All projects](https://github.com/istiaque-ahmed-2026/Projects-2026) · [Portfolio source](https://github.com/istiaque-ahmed-2026/Personal-Portfolio) · [AI prompts](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) · [Video experiments](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-)
 
 ## Skills
 

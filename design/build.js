@@ -95,11 +95,19 @@ function circuit(t, m) {
   const mark = `<path d="M${cx - 9 * u} ${cy - 8 * u}l${-9 * u} ${8 * u}l${9 * u} ${8 * u}M${cx + 9 * u} ${cy - 8 * u}l${9 * u} ${8 * u}l${-9 * u} ${8 * u}M${cx + 4 * u} ${cy - 11 * u}l${-8 * u} ${22 * u}" fill="none" stroke="${c.on}" stroke-width="${3.2 * u}" stroke-linecap="round" stroke-linejoin="round"/>`;
   return svg(W, H, 'Tools I use: ' + tools.map(x => x[1]).join(', '), c, `<circle cx="${cx}" cy="${cy}" r="${m ? 120 : 190}" fill="url(#p)" opacity="${c.glow * .65}"/><path d="${ps.join('')}" fill="none" stroke="${c.trace}" stroke-width="1.6"/>` + ps.map((d, i) => pulse(d, 2.6 + (i % 3) * .5, (i * 5 % 12) * .45)).join('') + pins + `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="11" fill="${c.acc}"/>` + mark + chips.join(''), glowDefs(c));
 }
-const cards = [['basa', 'Basa Bhara Hisab', 'Rent records for a 13-flat building', 'HTML · CSS · JavaScript'], ['break', 'Break Studio', 'Timers and layouts for livestream breaks', 'JavaScript · Node.js'], ['countdown', 'Countdown', 'Recurring deadlines in one calendar', 'HTML · CSS · JavaScript'], ['campus', 'Campus Connect', 'Skill exchange between students', 'PHP · MySQL'], ['craft', 'CraftCycle', 'Marketplace for handmade goods', 'Java Swing'], ['ticket', 'Online Ticket Booking', 'Bus seat booking and management', 'PHP · MySQL'], ['priority', 'Priority Ticket Booking', 'CPU scheduling shown as a ticket queue', 'C++17 · WebAssembly']];
-function cardHtml(t, id, h, imgW, title, desc, stack, flip) {
+// Newest first. Keep the same order in README.md.
+const cards = [
+  ['break', 'Break Studio', 'Timers and layouts for livestream breaks', 'JavaScript · Node.js', 'Dec 2026'],
+  ['countdown', 'Countdown', 'Recurring deadlines in one calendar', 'HTML · CSS · JavaScript', 'Dec 2026'],
+  ['campus', 'Campus Connect', 'Skill exchange between students', 'PHP · MySQL', 'Aug 2026'],
+  ['ticket', 'Online Ticket Booking', 'Bus seat booking and management', 'PHP · MySQL', 'Nov 2025'],
+  ['priority', 'Priority Ticket Booking', 'CPU scheduling shown as a ticket queue', 'C++17 · WebAssembly', 'Fall 2025'],
+  ['craft', 'CraftCycle', 'Marketplace for handmade goods', 'Java Swing', 'Summer 2025'],
+];
+function cardHtml(t, id, h, imgW, title, desc, stack, flip, date) {
   const c = T[t], a = flip ? 1 : -1;
   const scene = `<div style="position:absolute;left:0;right:0;top:0;height:${title ? 226 : h}px;perspective:900px;display:flex;align-items:center;justify-content:center"><div style="position:absolute;width:420px;height:230px;background:radial-gradient(closest-side,${c.acc}${t === 'dark' ? '4d' : '40'},transparent)"></div><div style="position:relative;transform:rotateX(9deg) rotateY(${a * 15}deg) rotateZ(${-a * 1.5}deg);width:${imgW}px;padding:5px;border-radius:12px;background:${t === 'dark' ? 'linear-gradient(135deg,#ffffff59,#ffffff12 45%,#f7c93e66)' : 'linear-gradient(135deg,#ffffff,#ffffff80 45%,#dfa40066)'};box-shadow:0 26px 40px -12px ${t === 'dark' ? '#000000d9' : '#4b3f1a66'},0 0 0 1px ${t === 'dark' ? '#ffffff24' : '#bfb59a'}"><img src="${data(id + '.webp')}" style="display:block;width:100%;max-height:${h > 300 ? 190 : 215}px;object-fit:cover;object-position:top left;border-radius:8px"></div></div>`;
-  const info = title ? `<div style="position:absolute;left:22px;right:18px;top:236px"><div style="font:700 21px/1.2 'Inter Display'">${title}</div><div style="font:400 15.5px/1.4 Inter;color:${c.mut};margin-top:3px">${desc}</div><div style="font:600 13.5px/1.4 Inter;margin-top:5px;color:${t === 'dark' ? c.acc : '#805d00'}">${stack}</div></div>` : '';
+  const info = title ? `<div style="position:absolute;left:22px;right:18px;top:236px"><div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font:700 21px/1.2 'Inter Display'">${title}</span><span style="font:600 14px/1.2 Inter;color:${c.mut};white-space:nowrap">${date}</span></div><div style="font:400 15.5px/1.4 Inter;color:${c.mut};margin-top:3px">${desc}</div><div style="font:600 13.5px/1.4 Inter;margin-top:5px;color:${t === 'dark' ? c.acc : '#805d00'}">${stack}</div></div>` : '';
   return `<div id="${id}-${t}" style="position:relative;margin:12px;width:410px;height:${h}px;box-sizing:border-box;overflow:hidden;border-radius:16px;border:1.5px solid ${c.line};color:${c.ink};background:linear-gradient(160deg,${c.bg0},${c.bg1})">${scene}${info}</div>`;
 }
 (async () => {
@@ -115,9 +123,9 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip) {
     w(`hero-${t}.svg`, hero(t, gray)); w(`hero-mobile-${t}.svg`, hero(t, gray, 1)); w(`pipeline-${t}.svg`, pipeline(t)); w(`tools-${t}.svg`, circuit(t)); w(`tools-mobile-${t}.svg`, circuit(t, 1));
     MENU.forEach((l, i) => { w(`menu-${l.toLowerCase()}-${t}.svg`, menu(t, i)); w(`menu-${l.toLowerCase()}-mobile-${t}.svg`, menu(t, i, 1)); });
     for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
-    await p.setContent(`<body style="margin:0;background:transparent">` + cardHtml(t, 'ghorer', 264, 300) + cardHtml(t, 'salary-by-experience', 264, 345, '', '', '', 1) + cards.map(([i, n, d, s], k) => cardHtml(t, i, 326, 318, n, d, s, k % 2)).join(''));
+    await p.setContent(`<body style="margin:0;background:transparent">` + cardHtml(t, 'basa', 264, 300, '', '', '', 1) + cardHtml(t, 'ghorer', 264, 300) + cardHtml(t, 'salary-by-experience', 264, 345, '', '', '', 1) + cards.map(([i, n, d, s, m], k) => cardHtml(t, i, 326, 318, n, d, s, k % 2, m)).join(''));
     await p.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]));
-    for (const id of ['ghorer', 'salary-by-experience', ...cards.map(x => x[0])]) {
+    for (const id of ['basa', 'ghorer', 'salary-by-experience', ...cards.map(x => x[0])]) {
       const buf = await p.locator(`#${id}-${t}`).screenshot({ omitBackground: true });
       const u = await b.newPage(); const url = await u.evaluate(async s => { const i = new Image(); i.src = s; await i.decode(); const c = document.createElement('canvas'); c.width = i.width; c.height = i.height; c.getContext('2d').drawImage(i, 0, 0); return c.toDataURL('image/webp', .9); }, 'data:image/png;base64,' + buf.toString('base64')); await u.close();
       fs.writeFileSync(path.join(OUT, `project-${id}-${t}.webp`), Buffer.from(url.split(',')[1], 'base64'));
