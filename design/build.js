@@ -55,6 +55,15 @@ function button(t, label, mark) {
   const g = mark === 'in' ? `<rect x="18" y="11.5" width="19" height="19" rx="3" fill="${c.acc}"/>` + text(27.5, 26, 'in', 13.5, 'bold', c.on, 'middle') : mark ? icon(mark, 17, 10.5, 21, c.acc) : '';
   return svg(w, 42, label, c, g + text(x, 26.5, label, 15.5, 'semi', c.ink)).replace(/rx="1(6|5\.5)"/g, 'rx="9"');
 }
+// Menu: one joined bar on wide screens, separate chips that can wrap on small ones.
+const MENU = ['About', 'Projects', 'Skills', 'Achievements', 'Certificates', 'Contact'];
+function menu(t, i, chip) {
+  const c = T[t], l = MENU[i], W = chip ? 96 : 141, H = chip ? 42 : 54, tw = F.semi.getAdvanceWidth(l, 16);
+  const head = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img"><title>${l}</title>`;
+  if (chip) return head + `<rect x="2.75" y="2.75" width="${W - 5.5}" height="${H - 5.5}" rx="8" fill="${c.bg0}" stroke="${c.line}" stroke-width="1.5"/>` + text(W / 2, 25.5, l, 12.5, 'semi', c.ink, 'middle') + '</svg>';
+  const x = i ? -20 : .75, w = i && i < 5 ? W + 40 : W + 19.25;
+  return head + `<rect x="${x}" y=".75" width="${w}" height="${H - 1.5}" rx="13" fill="${c.bg0}" stroke="${c.line}" stroke-width="1.5"/>` + text(W / 2, 32, l, 16, 'semi', c.ink, 'middle') + `<rect x="${r1(W / 2 - tw / 2)}" y="40" width="16" height="2.5" rx="1.25" fill="${c.acc}"/></svg>`;
+}
 const glowDefs = c => `<radialGradient id="p"><stop stop-color="${c.acc}"/><stop offset=".35" stop-color="${c.acc}" stop-opacity=".75"/><stop offset="1" stop-color="${c.acc}" stop-opacity="0"/></radialGradient>`;
 const pulse = (d, dur, begin, r = 7) => `<circle class="move" r="${r}" fill="url(#p)" opacity="0"><animateMotion path="${d}" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/></circle>`;
 
@@ -104,6 +113,7 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip) {
   const w = (n, s) => fs.writeFileSync(path.join(OUT, n), s);
   for (const t of ['dark', 'light']) {
     w(`hero-${t}.svg`, hero(t, gray)); w(`hero-mobile-${t}.svg`, hero(t, gray, 1)); w(`pipeline-${t}.svg`, pipeline(t)); w(`tools-${t}.svg`, circuit(t)); w(`tools-mobile-${t}.svg`, circuit(t, 1));
+    MENU.forEach((l, i) => { w(`menu-${l.toLowerCase()}-${t}.svg`, menu(t, i)); w(`menu-${l.toLowerCase()}-mobile-${t}.svg`, menu(t, i, 1)); });
     for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
     await p.setContent(`<body style="margin:0;background:transparent">` + cardHtml(t, 'ghorer', 264, 300) + cardHtml(t, 'salary-by-experience', 264, 345, '', '', '', 1) + cards.map(([i, n, d, s], k) => cardHtml(t, i, 326, 318, n, d, s, k % 2)).join(''));
     await p.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]));
