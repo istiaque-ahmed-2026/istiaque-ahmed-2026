@@ -114,39 +114,44 @@ I teach programming as a Coding Instructor Intern at **KishorCoder**. On **Zero 
 | Event | From | Date |
 | --- | --- | --- |
 | **UCPC Club Week Challenge Hackathon 2026**<br>Certificate of Participation | ULAB Computer Programming Club | Aug&nbsp;2026 |
-| **CoderHunt 3.0: Step Into the World of Competitive Programming**<br>Certificate | Shohoj Coding | Jul&nbsp;2025 |
+| **CoderHunt 3.0: Step Into the World of Competitive Programming**<br>Certificate of Completion | Shohoj Coding | Jul&nbsp;2025 |
 | **Winter Camp**<br>Certificate of Achievement | ULAB Adventure Club & Duke of Edinburgh's Award | Dec&nbsp;2024 |
 
 ## Certificates
 
-Select a category to see each certificate. These entries are self-reported, and direct issuer verification links are pending.
+<!-- certificates:start -->
+Newest first. Select a certificate to see it full size.
+
+<p align="center">
+<a href="certifications/images/ucpc-hackathon-2026.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/certificates/ucpc-hackathon-2026-dark.svg"><img src="assets/v5/certificates/ucpc-hackathon-2026-light.svg" alt="UCPC Club Week Challenge Hackathon 2026, ULAB Computer Programming Club, Aug 2026" width="276"></picture></a>
+<a href="certifications/images/generative-ai-for-beginners.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/certificates/generative-ai-for-beginners-dark.svg"><img src="assets/v5/certificates/generative-ai-for-beginners-light.svg" alt="Generative AI for Beginners: Build AI Chatbot, Jennys Lectures, Mar 2026" width="276"></picture></a>
+<a href="certifications/images/career-launchpad.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/certificates/career-launchpad-dark.svg"><img src="assets/v5/certificates/career-launchpad-light.svg" alt="Career Launchpad, Grameenphone Ltd, Sep 2025" width="276"></picture></a>
+<a href="certifications/images/linkedin-101.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/certificates/linkedin-101-dark.svg"><img src="assets/v5/certificates/linkedin-101-light.svg" alt="LinkedIn 101, Grameenphone Ltd, Sep 2025" width="276"></picture></a>
+<a href="certifications/images/career-with-ai.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/certificates/career-with-ai-dark.svg"><img src="assets/v5/certificates/career-with-ai-light.svg" alt="Career with AI, Grameenphone Ltd, Sep 2025" width="276"></picture></a>
+<a href="certifications/images/art-of-communication.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/certificates/art-of-communication-dark.svg"><img src="assets/v5/certificates/art-of-communication-light.svg" alt="Art of Communication, Grameenphone Ltd, Aug 2025" width="276"></picture></a>
+</p>
 
 <details>
-<summary><strong>AI &amp; Technology</strong> · 5 credentials</summary>
+<summary><strong>View 8 more certificates</strong></summary>
 
-| Credential | Issuer | Issued |
+<p align="center">
+<a href="certifications/images/coderhunt-3.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/certificates/coderhunt-3-dark.svg"><img src="assets/v5/certificates/coderhunt-3-light.svg" alt="CoderHunt 3.0: Step Into the World of Competitive Programming, Shohoj Coding, Jul 2025" width="276"></picture></a>
+<a href="certifications/images/winter-camp-2024.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/certificates/winter-camp-2024-dark.svg"><img src="assets/v5/certificates/winter-camp-2024-light.svg" alt="Winter Camp, ULAB Adventure Club &amp; Duke of Edinburgh&#x27;s Award, Dec 2024" width="276"></picture></a>
+</p>
+
+These are self-reported, without an image here yet.
+
+| Certificate | Issuer | Issued |
 | --- | --- | --- |
 | AI Fundamentals | Google | Jun 2026 |
 | Prompt Engineering with GPT: Programming for Custom Content | Coursera | Jun 2026 |
-| Generative AI for Beginners: Build AI Chatbot | Jennys Lectures | Mar 2026 |
 | Master ChatGPT with Prompt Engineering Hacks | Interactive Cares | Sep 2025 |
 | Getting Started with Microsoft Excel | Coursera | Sep 2025 |
-
-</details>
-
-<details>
-<summary><strong>Career &amp; Professional Development</strong> · 6 credentials</summary>
-
-| Credential | Issuer | Issued |
-| --- | --- | --- |
 | Unleash Your True Potential | 10 Minute School | Sep 2025 |
 | Career Guidance | 10 Minute School | Sep 2025 |
-| Career Launchpad | Grameenphone Ltd | Sep 2025 |
-| LinkedIn 101 | Grameenphone Ltd | Sep 2025 |
-| Career with AI | Grameenphone Ltd | Sep 2025 |
-| Art of Communication | Grameenphone Ltd | Aug 2025 |
 
 </details>
+<!-- certificates:end -->
 
 [Explore certifications on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/details/certifications/) · [Portfolio credentials](https://istiaque-ahmed-portfolio.vercel.app/education)
 

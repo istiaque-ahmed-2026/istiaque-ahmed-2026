@@ -124,7 +124,7 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip) {
     }
   }
   // Glyphs for the daily activity graphic, so the refresh job needs no fonts.
-  const gl = {}; for (const [k, chars] of [['display', '0123456789,'], ['mid', ' 0123456789,abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ']]) { gl[k] = {}; for (const ch of chars) { const g = F[k].charToGlyph(ch); gl[k][ch] = [g.advanceWidth / F[k].unitsPerEm, g.getPath(0, 0, 100).toPathData(1)]; } }
+  const gl = {}; for (const k of ['display', 'mid']) { gl[k] = {}; for (const ch of [...Array(95)].map((_, i) => String.fromCharCode(32 + i)).concat(['–', '’', '·', '&'])) { const g = F[k].charToGlyph(ch); gl[k][ch] = [g.advanceWidth / F[k].unitsPerEm, g.getPath(0, 0, 100).toPathData(1)]; } }
   fs.writeFileSync(path.join(__dirname, '../scripts/glyphs.json'), JSON.stringify(gl));
   await b.close();
 })();

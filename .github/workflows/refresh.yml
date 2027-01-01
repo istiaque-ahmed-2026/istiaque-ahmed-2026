@@ -7,6 +7,8 @@ on:
       - 'scripts/refresh.py'
       - 'scripts/render-analytics.js'
       - 'scripts/glyphs.json'
+      - 'scripts/certificates.py'
+      - 'certifications/credentials.json'
       - '.github/workflows/refresh.yml'
   schedule:
     - cron: '17 1 * * *'
@@ -29,12 +31,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/refresh.py
+      - name: Build certificate cards
+        env:
+          DRIVE_FOLDER_ID: ${{ secrets.CERTIFICATES_FOLDER_ID }}
+        run: python3 scripts/certificates.py
       - name: Save changed graphics
         run: |
-          git add assets/analytics.svg assets/matrix.svg assets/v5/activity-*.svg
+          git add assets/analytics.svg assets/matrix.svg assets/v5/activity-*.svg README.md certifications assets/v5/certificates
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Refresh public activity graphics"
+            git commit -m "Refresh activity graphics and certificates"
             git push
           fi

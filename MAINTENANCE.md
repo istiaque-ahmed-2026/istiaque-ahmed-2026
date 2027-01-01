@@ -8,6 +8,12 @@ Visuals live in `assets/v5`, each with a dark and a light version. `design/build
 
 The Ghorer Hisab screenshot uses sample amounts. Animations stop for visitors who ask for reduced motion. Keep demo links working without a login, never invent missing demos, and keep credential titles, issuers and dates unchanged.
 
+## Certificates
+
+`scripts/certificates.py` builds the Certificates section, newest first, from `certifications/credentials.json`. The daily workflow also adds new files from the shared Drive folder whose ID is in the repository secret `CERTIFICATES_FOLDER_ID`. Name each new file `YYYY-MM-DD - Title - Issuer.pdf` (PDF, PNG or JPG); other names are ignored. The name and image become public. To change or remove a certificate, edit `credentials.json`; the cards rebuild on push. A removed file that is still in Drive under that name format comes back, so rename or delete it there too. Do not edit between the `certificates` markers in the README.
+
+## Activity refresh
+
 Run Actions → Refresh profile activity → Run workflow after publishing. The workflow also runs daily. The repository must allow the workflow to write contents. If the first run has not succeeded, the generated graphics may show a waiting message. Failed refreshes preserve existing graphics.
 
 Commit contributions and daily counts follow GitHub’s contribution calendar for the displayed rolling UTC window. Repository counts and stars cover owned public repositories; original repositories exclude forks. Language footprint counts the original public repositories with each detected language; counts may overlap. Categories group repositories by curated purpose. Monthly counts include partial boundary months. The 90-day heatmap and recent contribution totals use the same calendar data. The daily schedule and manual dispatch remain enabled; source changes on main also trigger validation and refresh. Generated SVG-only commits do not trigger the push workflow. The renderer requires Python 3 and Node.js, available on the GitHub-hosted Ubuntu runner.
