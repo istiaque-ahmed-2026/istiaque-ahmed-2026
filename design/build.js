@@ -55,11 +55,35 @@ function button(t, label, mark) {
   const g = mark === 'in' ? `<rect x="18" y="11.5" width="19" height="19" rx="3" fill="${c.acc}"/>` + text(27.5, 26, 'in', 13.5, 'bold', c.on, 'middle') : mark ? icon(mark, 17, 10.5, 21, c.acc) : '';
   return svg(w, 42, label, c, g + text(x, 26.5, label, 15.5, 'semi', c.ink)).replace(/rx="1(6|5\.5)"/g, 'rx="9"');
 }
-function contact(t, kind, label, value, action) {
-  const c = T[t], a = `fill="none" stroke="${c.on}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"`;
-  const mark = { email: `<rect x="29" y="32" width="26" height="20" rx="3.5" ${a}/><path d="M30 35.5l12 9 12-9" ${a}/>`, location: `<path d="M42 56c-6-6.2-10-10.8-10-15.5a10 10 0 0 1 20 0c0 4.7-4 9.3-10 15.5z" ${a}/><circle cx="42" cy="40.5" r="3.5" ${a}/>`, linkedin: text(42, 51, 'in', 25, 'bold', c.on, 'middle') }[kind];
-  const acc = t === 'dark' ? c.acc : '#805d00', aw = F.semi.getAdvanceWidth(action, 14), size = Math.min(17, 17 * 238 / F.display.getAdvanceWidth(value, 17));
-  return svg(276, 164, `${label}: ${value}`, c, `<circle cx="42" cy="42" r="110" fill="url(#p)" opacity="${c.glow * .5}"/><rect x="18" y="18" width="48" height="48" rx="12" fill="${c.acc}"/>${mark}` + text(18, 91, label, 14, 'mid', c.mut) + text(18, 114, value, size, 'display', c.ink) + text(18, 145, action, 14, 'semi', acc) + `<path d="M${r1(25 + aw)} 144l7.500-7.500m-6 0h6v6" fill="none" stroke="${acc}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`, glowDefs(c));
+// Contact: a dotted globe with Dhaka detected on it, and four matching cards.
+const C = {
+  dark: { bg0: '#101a30', bg1: '#05070d', ink: '#f4f7ff', mut: '#9fb0cf', line: '#263552', land: '#7fb2ff', acc: '#f7c93e', on: '#15130a', sea: '#3d6fd0' },
+  light: { bg0: '#ffffff', bg1: '#e6eefb', ink: '#111a2e', mut: '#50607d', line: '#c3d1ea', land: '#3b6fc4', acc: '#eab000', on: '#17140a', sea: '#9dbcf0' }
+};
+const globeData = JSON.parse(fs.readFileSync(path.join(SRC, 'globe.json')));
+function contactPanel(t, m) {
+  const c = C[t], W = m ? 400 : 846, H = m ? 400 : 300, R = m ? 165 : 225, gx = m ? 200 : 612, gy = m ? 345 : 262;
+  const at = ([x, y]) => [r1(gx + x * R), r1(gy + y * R)], bands = [[], [], []];
+  globeData.dots.forEach(([x, y, z]) => { const [px, py] = at([x, y]); if (py < H + 2) bands[z > .7 ? 2 : z > .35 ? 1 : 0].push(`M${px} ${py}h0`); });
+  const land = bands.map((d, i) => `<path d="${d.join('')}" stroke="${c.land}" stroke-width="${(m ? .72 : 1) * [2, 2.8, 3.5][i]}" stroke-linecap="round" opacity="${[.35, .6, .95][i]}"/>`).join('');
+  const [dx, dy] = at(globeData.places.dhaka);
+  const arcs = ['a', 'b', 'c', 'd'].map(k => { const [x, y] = at(globeData.places[k]), mx = (x + dx) / 2, my = (y + dy) / 2, l = Math.hypot(x - dx, y - dy); return `M${x} ${y}Q${r1(mx)} ${r1(my - l * .42)} ${dx} ${dy}`; });
+  const b = m ? 15 : 20, q = b * .5;
+  const box = `M${dx - b} ${dy - q}V${dy - b}H${dx - q}M${dx + q} ${dy - b}H${dx + b}V${dy - q}M${dx + b} ${dy + q}V${dy + b}H${dx + q}M${dx - q} ${dy + b}H${dx - b}V${dy + q}`;
+  const tw = m ? 52 : 62, th = m ? 20 : 24;
+  const ping = [0, 1.5].map(d => `<circle class="move" cx="${dx}" cy="${dy}" r="4" fill="none" stroke="${c.acc}" stroke-width="1.5" opacity="0"><animate attributeName="r" values="4;${b * 2.4}" dur="3s" begin="${d}s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="${d}s" repeatCount="indefinite"/></circle>`).join('');
+  const globe = `<circle cx="${gx}" cy="${gy}" r="${R * 1.35}" fill="url(#halo)"/><circle cx="${gx}" cy="${gy}" r="${R}" fill="url(#sea)" stroke="${c.land}" stroke-opacity=".5"/>${land}<path d="${arcs.join('')}" fill="none" stroke="${c.acc}" stroke-opacity="${t === 'dark' ? .5 : .85}" stroke-width="1.4"/>` + arcs.map((d, i) => pulse(d, 3 + i * .4, i * .8, m ? 5 : 7)).join('') + ping + `<circle cx="${dx}" cy="${dy}" r="${m ? 3.5 : 4.5}" fill="${c.acc}"/><path d="${box}" fill="none" stroke="${c.acc}" stroke-width="${m ? 2.5 : 3}"/><rect x="${dx - b - 1.5}" y="${dy - b - th - 2}" width="${tw}" height="${th}" fill="${c.acc}"/>` + text(dx - b - 1.5 + tw / 2, dy - b - (m ? 8 : 9.5), 'Dhaka', m ? 13 : 15.5, 'bold', c.on, 'middle');
+  const words = m ? text(24, 60, 'Let’s work together', 34, 'display', c.ink, 'start', -.6) + text(25, 91, 'Computer vision or environmental', 17.5, 'mid', c.mut) + text(25, 115, 'research in Bangladesh? Write to me.', 17.5, 'mid', c.mut)
+    : text(40, 118, 'Let’s work', 54, 'display', c.ink, 'start', -1.2) + text(40, 174, 'together', 54, 'display', c.ink, 'start', -1.2) + text(42, 217, 'Computer vision or environmental', 19, 'mid', c.mut) + text(42, 243, 'research in Bangladesh? Write to me.', 19, 'mid', c.mut);
+  const defs = glowDefs(c) + `<radialGradient id="halo"><stop offset=".6" stop-color="${c.sea}" stop-opacity="${t === 'dark' ? .55 : .5}"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient><radialGradient id="sea" cx=".6" cy=".25" r=".9"><stop stop-color="${t === 'dark' ? '#17305f' : '#ffffff'}"/><stop offset="1" stop-color="${t === 'dark' ? '#060b17' : '#d3e2fb'}"/></radialGradient>`;
+  return svg(W, H, 'Let’s work together. Computer vision or environmental research in Bangladesh? Write to me.', c, globe + words, defs);
+}
+function contact(t, kind, label, value, delay) {
+  const c = C[t], W = 410, H = 104, col = t === 'dark' ? c.acc : '#8a6500', a = `fill="none" stroke="${col}" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"`;
+  const mark = { email: `<rect x="39" y="42" width="26" height="20" rx="3.500" ${a}/><path d="M40 45.500l12 9 12-9" ${a}/>`, location: `<path d="M52 66c-6-6.200-10-10.800-10-15.500a10 10 0 0 1 20 0c0 4.700-4 9.300-10 15.500z" ${a}/><circle cx="52" cy="50.500" r="3.500" ${a}/>`, linkedin: text(52, 61, 'in', 25, 'bold', col, 'middle'), portfolio: `<circle cx="52" cy="52" r="13" ${a}/><path d="M39 52h26M52 39c8 7.500 8 18.500 0 26M52 39c-8 7.500-8 18.500 0 26" ${a}/>` }[kind];
+  const size = Math.min(19, 19 * 258 / F.display.getAdvanceWidth(value, 19));
+  const edge = `<rect class="move" x="1" y="1" width="${W - 2}" height="${H - 2}" rx="15" fill="none" stroke="${c.acc}" stroke-width="2.500" stroke-linecap="round" pathLength="100" stroke-dasharray="9 91"><animate attributeName="stroke-dashoffset" values="100;0" dur="7s" begin="-${delay}s" repeatCount="indefinite"/></rect>`;
+  return svg(W, H, `${label}: ${value}`, c, `<circle cx="${W}" cy="0" r="190" fill="url(#h)"/><path d="M26 36V26H36M68 26H78V36M78 68V78H68M36 78H26V68" fill="none" stroke="${c.land}" stroke-width="2"/>${mark}` + text(98, 43, label, 14.5, 'mid', c.mut) + text(98, 69, value, size, 'display', c.ink) + `<path d="M374 56l9-9m-7.500 0h7.500v7.500" ${a}/>` + edge, `<radialGradient id="h"><stop stop-color="${c.sea}" stop-opacity=".38"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient>`);
 }
 // Menu: one joined bar on wide screens, separate chips that can wrap on small ones.
 const MENU = ['About', 'Projects', 'Skills', 'Achievements', 'Certificates', 'Contact'];
@@ -129,9 +153,8 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip, date) {
     w(`hero-${t}.svg`, hero(t, gray)); w(`hero-mobile-${t}.svg`, hero(t, gray, 1)); w(`pipeline-${t}.svg`, pipeline(t)); w(`tools-${t}.svg`, circuit(t)); w(`tools-mobile-${t}.svg`, circuit(t, 1));
     MENU.forEach((l, i) => { w(`menu-${l.toLowerCase()}-${t}.svg`, menu(t, i)); w(`menu-${l.toLowerCase()}-mobile-${t}.svg`, menu(t, i, 1)); });
     for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
-    w(`contact-location-${t}.svg`, contact(t, 'location', 'Location', 'Mohammadpur, Dhaka, Bangladesh', 'View on map'));
-    w(`contact-email-${t}.svg`, contact(t, 'email', 'Email', 'istiaquearohit11@gmail.com', 'Send an email'));
-    w(`contact-linkedin-${t}.svg`, contact(t, 'linkedin', 'LinkedIn', 'istiaque-ahmed-rohit', 'View profile'));
+    w(`contact-${t}.svg`, contactPanel(t)); w(`contact-mobile-${t}.svg`, contactPanel(t, 1));
+    [['email', 'Email', 'istiaquearohit11@gmail.com'], ['linkedin', 'LinkedIn', 'istiaque-ahmed-rohit'], ['location', 'Location', 'Mohammadpur, Dhaka, Bangladesh'], ['portfolio', 'Portfolio', 'istiaque-ahmed-portfolio']].forEach((x, i) => w(`contact-${x[0]}-${t}.svg`, contact(t, ...x, i * 1.75)));
     await p.setContent(`<body style="margin:0;background:transparent">` + cardHtml(t, 'basa', 264, 300, '', '', '', 1) + cardHtml(t, 'ghorer', 264, 300) + cardHtml(t, 'salary-by-experience', 264, 345, '', '', '', 1) + cards.map(([i, n, d, s, m], k) => cardHtml(t, i, 326, 318, n, d, s, k % 2, m)).join(''));
     await p.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]));
     for (const id of ['basa', 'ghorer', 'salary-by-experience', ...cards.map(x => x[0])]) {

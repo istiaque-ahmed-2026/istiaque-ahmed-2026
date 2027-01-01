@@ -212,12 +212,11 @@ A [daily workflow](https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/ac
 
 ## Contact
 
-Interested in collaborating on computer vision or environmental research in Bangladesh? Email me at [istiaquearohit11@gmail.com](mailto:istiaquearohit11@gmail.com).
+<a href="mailto:istiaquearohit11@gmail.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/contact-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/contact-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-dark.svg"><img src="assets/v5/contact-light.svg" alt="Let’s work together. Computer vision or environmental research in Bangladesh? Write to me." width="100%"></picture></a>
 
 <p align="center">
-<a href="https://www.google.com/maps/search/?api=1&amp;query=Mohammadpur%2C+Dhaka%2C+Bangladesh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-location-dark.svg"><img src="assets/v5/contact-location-light.svg" alt="Location: Mohammadpur, Dhaka, Bangladesh" width="276"></picture></a>
-<a href="mailto:istiaquearohit11@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-email-dark.svg"><img src="assets/v5/contact-email-light.svg" alt="Email: istiaquearohit11@gmail.com" width="276"></picture></a>
-<a href="https://www.linkedin.com/in/istiaque-ahmed-rohit/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-linkedin-dark.svg"><img src="assets/v5/contact-linkedin-light.svg" alt="LinkedIn: istiaque-ahmed-rohit" width="276"></picture></a>
+<a href="mailto:istiaquearohit11@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-email-dark.svg"><img src="assets/v5/contact-email-light.svg" alt="Email: istiaquearohit11@gmail.com" width="410"></picture></a>
+<a href="https://www.linkedin.com/in/istiaque-ahmed-rohit/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-linkedin-dark.svg"><img src="assets/v5/contact-linkedin-light.svg" alt="LinkedIn: istiaque-ahmed-rohit" width="410"></picture></a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Mohammadpur%2C+Dhaka%2C+Bangladesh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-location-dark.svg"><img src="assets/v5/contact-location-light.svg" alt="Location: Mohammadpur, Dhaka, Bangladesh" width="410"></picture></a>
+<a href="https://istiaque-ahmed-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-portfolio-dark.svg"><img src="assets/v5/contact-portfolio-light.svg" alt="Portfolio: istiaque-ahmed-portfolio" width="410"></picture></a>
 </p>
-
-You can also [visit my portfolio](https://istiaque-ahmed-portfolio.vercel.app/).
