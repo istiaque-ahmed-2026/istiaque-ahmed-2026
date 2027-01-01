@@ -212,4 +212,11 @@ A [daily workflow](https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/ac
 
 ## Contact
 
-Interested in collaborating on computer vision or environmental research in Bangladesh? [Connect on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) or [visit my portfolio](https://istiaque-ahmed-portfolio.vercel.app/).
+Interested in collaborating on computer vision or environmental research in Bangladesh? Email me at [istiaquearohit11@gmail.com](mailto:istiaquearohit11@gmail.com).
+
+<p>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Mohammadpur%2C+Dhaka%2C+Bangladesh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-location-dark.svg"><img src="assets/v5/contact-location-light.svg" alt="Location: Mohammadpur, Dhaka, Bangladesh" width="410"></picture></a>
+<a href="mailto:istiaquearohit11@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-email-dark.svg"><img src="assets/v5/contact-email-light.svg" alt="Email: istiaquearohit11@gmail.com" width="410"></picture></a>
+</p>
+
+You can also [connect on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) or [visit my portfolio](https://istiaque-ahmed-portfolio.vercel.app/).
