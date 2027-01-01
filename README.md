@@ -1,3 +1,5 @@
+<p><a href="#about"><picture><source media="(max-width: 1320px) and (prefers-color-scheme: dark)" srcset="assets/v5/menu-about-mobile-dark.svg"><source media="(max-width: 1320px)" srcset="assets/v5/menu-about-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/menu-about-dark.svg"><img src="assets/v5/menu-about-light.svg" alt="About"></picture></a><a href="#projects"><picture><source media="(max-width: 1320px) and (prefers-color-scheme: dark)" srcset="assets/v5/menu-projects-mobile-dark.svg"><source media="(max-width: 1320px)" srcset="assets/v5/menu-projects-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/menu-projects-dark.svg"><img src="assets/v5/menu-projects-light.svg" alt="Projects"></picture></a><a href="#skills"><picture><source media="(max-width: 1320px) and (prefers-color-scheme: dark)" srcset="assets/v5/menu-skills-mobile-dark.svg"><source media="(max-width: 1320px)" srcset="assets/v5/menu-skills-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/menu-skills-dark.svg"><img src="assets/v5/menu-skills-light.svg" alt="Skills"></picture></a><a href="#achievements"><picture><source media="(max-width: 1320px) and (prefers-color-scheme: dark)" srcset="assets/v5/menu-achievements-mobile-dark.svg"><source media="(max-width: 1320px)" srcset="assets/v5/menu-achievements-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/menu-achievements-dark.svg"><img src="assets/v5/menu-achievements-light.svg" alt="Achievements"></picture></a><a href="#certificates"><picture><source media="(max-width: 1320px) and (prefers-color-scheme: dark)" srcset="assets/v5/menu-certificates-mobile-dark.svg"><source media="(max-width: 1320px)" srcset="assets/v5/menu-certificates-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/menu-certificates-dark.svg"><img src="assets/v5/menu-certificates-light.svg" alt="Certificates"></picture></a><a href="#contact"><picture><source media="(max-width: 1320px) and (prefers-color-scheme: dark)" srcset="assets/v5/menu-contact-mobile-dark.svg"><source media="(max-width: 1320px)" srcset="assets/v5/menu-contact-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/menu-contact-dark.svg"><img src="assets/v5/menu-contact-light.svg" alt="Contact"></picture></a></p>
+
 <a href="https://istiaque-ahmed-portfolio.vercel.app/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/hero-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/hero-dark.svg"><img src="assets/v5/hero-light.svg" alt="Istiaque Ahmed, computer vision and data science" width="846"></picture></a>
 
 <p>
@@ -7,11 +9,13 @@
 <a href="https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/blob/main/research/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/link-research-dark.svg"><img src="assets/v5/link-research-light.svg" alt="Research journal"></picture></a>
 </p>
 
+## About
+
 I study Computer Science and Engineering at the **University of Liberal Arts Bangladesh**, where I major in Data Science. I build tools for everyday problems, from splitting rent with flatmates to timing breaks during a livestream.
 
 I’m exploring computer vision and sustainability through Phitron’s AI/ML Thesis Track. For my ULAB capstone, I’m comparing environmental problems in Bangladesh based on the data available and how I could test a solution.
 
-## Selected work
+## Projects
 
 <a href="https://ghorer-hisab-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-ghorer-dark.webp"><img src="assets/v5/project-ghorer-light.webp" alt="Ghorer Hisab showing each person’s share of the monthly expenses" width="410" align="right"></picture></a>
 
@@ -77,7 +81,7 @@ I also worked on [ESP32 Smart Home](https://github.com/istiaque-ahmed-2026/Proje
 
 [All projects](https://github.com/istiaque-ahmed-2026/Projects-2026) · [Portfolio source](https://github.com/istiaque-ahmed-2026/Personal-Portfolio) · [AI prompts](https://github.com/istiaque-ahmed-2026/Prompts-Created-by-me) · [Video experiments](https://github.com/istiaque-ahmed-2026/Video-Created-by-claude-free-version-)
 
-## Tools I use
+## Skills
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/tools-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/tools-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/tools-dark.svg"><img src="assets/v5/tools-light.svg" alt="Python, PyTorch, Pandas, C++, C, Java, React, HTML, CSS, MySQL, Git and Linux" width="846"></picture>
 
@@ -105,22 +109,48 @@ I teach programming as a Coding Instructor Intern at **KishorCoder**. On **Zero 
 
 [All videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos) · [Instagram](https://www.instagram.com/zero_days_code/)
 
-## GitHub activity
+## Achievements
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/activity-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/activity-dark.svg"><img src="assets/v5/activity-light.svg" alt="GitHub contributions over the last 30 days, updated daily" width="846"></picture>
+| Event | From | Date |
+| --- | --- | --- |
+| **UCPC Club Week Challenge Hackathon 2026**<br>Certificate of Participation | ULAB Computer Programming Club | Aug&nbsp;2026 |
+| **CoderHunt 3.0: Step Into the World of Competitive Programming**<br>Certificate | Shohoj Coding | Jul&nbsp;2025 |
+| **Winter Camp**<br>Certificate of Achievement | ULAB Adventure Club & Duke of Edinburgh's Award | Dec&nbsp;2024 |
+
+## Certificates
+
+Select a category to see each certificate. These entries are self-reported, and direct issuer verification links are pending.
 
 <details>
-<summary>More charts</summary>
+<summary><strong>AI &amp; Technology</strong> · 5 credentials</summary>
 
-![Monthly contributions, recent activity, longest streak and 90-day heatmap](assets/matrix.svg)
-
-![Contributions, public repositories, stars, languages and repository categories](assets/analytics.svg)
-
-A [daily workflow](https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/actions/workflows/refresh.yml) updates these charts from GitHub’s contribution calendar and my public repositories. The language chart counts repositories that contain each language, which is different from proficiency.
+| Credential | Issuer | Issued |
+| --- | --- | --- |
+| AI Fundamentals | Google | Jun 2026 |
+| Prompt Engineering with GPT: Programming for Custom Content | Coursera | Jun 2026 |
+| Generative AI for Beginners: Build AI Chatbot | Jennys Lectures | Mar 2026 |
+| Master ChatGPT with Prompt Engineering Hacks | Interactive Cares | Sep 2025 |
+| Getting Started with Microsoft Excel | Coursera | Sep 2025 |
 
 </details>
 
-## Studies and credentials
+<details>
+<summary><strong>Career &amp; Professional Development</strong> · 6 credentials</summary>
+
+| Credential | Issuer | Issued |
+| --- | --- | --- |
+| Unleash Your True Potential | 10 Minute School | Sep 2025 |
+| Career Guidance | 10 Minute School | Sep 2025 |
+| Career Launchpad | Grameenphone Ltd | Sep 2025 |
+| LinkedIn 101 | Grameenphone Ltd | Sep 2025 |
+| Career with AI | Grameenphone Ltd | Sep 2025 |
+| Art of Communication | Grameenphone Ltd | Aug 2025 |
+
+</details>
+
+[Explore certifications on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/details/certifications/) · [Portfolio credentials](https://istiaque-ahmed-portfolio.vercel.app/education)
+
+## Coursework
 
 <details>
 <summary><strong>ULAB coursework and Phitron studies</strong></summary>
@@ -144,61 +174,21 @@ Status as of December 2026:
 
 </details>
 
+## GitHub activity
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/activity-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/activity-dark.svg"><img src="assets/v5/activity-light.svg" alt="GitHub contributions over the last 30 days, updated daily" width="846"></picture>
+
 <details>
-<summary><strong>14 credentials and activities by category</strong></summary>
+<summary>More charts</summary>
 
-Select a category to see the credential, issuer and issue date. The LinkedIn and portfolio entries are self-reported. Direct issuer verification links are pending.
+![Monthly contributions, recent activity, longest streak and 90-day heatmap](assets/matrix.svg)
 
-<details>
-<summary><strong>AI &amp; Technology</strong> · 5 credentials</summary>
+![Contributions, public repositories, stars, languages and repository categories](assets/analytics.svg)
 
-| Credential | Issuer | Issued |
-| --- | --- | --- |
-| AI Fundamentals | Google | Jun 2026 |
-| Prompt Engineering with GPT: Programming for Custom Content | Coursera | Jun 2026 |
-| Generative AI for Beginners: Build AI Chatbot | Jennys Lectures | Mar 2026 |
-| Master ChatGPT with Prompt Engineering Hacks | Interactive Cares | Sep 2025 |
-| Getting Started with Microsoft Excel | Coursera | Sep 2025 |
+A [daily workflow](https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/actions/workflows/refresh.yml) updates these charts from GitHub’s contribution calendar and my public repositories. The language chart counts repositories that contain each language, which is different from proficiency.
 
 </details>
 
-<details>
-<summary><strong>Hackathons &amp; Competitive Programming</strong> · 2 credentials</summary>
-
-| Credential | Issuer | Issued |
-| --- | --- | --- |
-| UCPC Club Week Challenge Hackathon 2026 – Certificate of Participation | ULAB Computer Programming Club | Aug 2026 |
-| CoderHunt 3.0: Step Into the World of Competitive Programming | Shohoj Coding | Jul 2025 |
-
-</details>
-
-<details>
-<summary><strong>Career &amp; Professional Development</strong> · 6 credentials</summary>
-
-| Credential | Issuer | Issued |
-| --- | --- | --- |
-| Unleash Your True Potential | 10 Minute School | Sep 2025 |
-| Career Guidance | 10 Minute School | Sep 2025 |
-| Career Launchpad | Grameenphone Ltd | Sep 2025 |
-| LinkedIn 101 | Grameenphone Ltd | Sep 2025 |
-| Career with AI | Grameenphone Ltd | Sep 2025 |
-| Art of Communication | Grameenphone Ltd | Aug 2025 |
-
-</details>
-
-<details>
-<summary><strong>Extracurricular Achievements</strong> · 1 credential</summary>
-
-| Credential | Issuer | Issued |
-| --- | --- | --- |
-| Certificate of Achievement – Winter Camp | ULAB Adventure Club & Duke of Edinburgh's Award | Dec 2024 |
-
-</details>
-
-[Explore certifications on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/details/certifications/) · [Portfolio credentials](https://istiaque-ahmed-portfolio.vercel.app/education)
-
-</details>
-
----
+## Contact
 
 Interested in collaborating on computer vision or environmental research in Bangladesh? [Connect on LinkedIn](https://www.linkedin.com/in/istiaque-ahmed-rohit/) or [visit my portfolio](https://istiaque-ahmed-portfolio.vercel.app/).
