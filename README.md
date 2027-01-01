@@ -99,8 +99,8 @@ I also worked on [ESP32 Smart Home](https://github.com/istiaque-ahmed-2026/Proje
 I teach programming as a Coding Instructor Intern at **KishorCoder**. On **Zero Days Code**, I answer questions from CSE students and show how I use AI in everyday tasks.
 
 <p>
-<a href="https://www.youtube.com/watch?v=OBxLPOzUDv0"><img src="assets/v5/video-OBxLPOzUDv0.jpg" alt="CSE পড়তে চাইলে আগে থেকে কী জানতে হবে?" width="410"></a>
-<a href="https://www.youtube.com/watch?v=P3XPik_Song"><img src="assets/v5/video-P3XPik_Song.jpg" alt="ChatGPT দিয়ে দৈনিক খরচের হিসাব রাখুন" width="410"></a>
+<a href="https://www.youtube.com/watch?v=OBxLPOzUDv0"><img src="assets/v5/video-OBxLPOzUDv0.webp" alt="CSE পড়তে চাইলে আগে থেকে কী জানতে হবে?" width="410"></a>
+<a href="https://www.youtube.com/watch?v=P3XPik_Song"><img src="assets/v5/video-P3XPik_Song.webp" alt="ChatGPT দিয়ে দৈনিক খরচের হিসাব রাখুন" width="410"></a>
 </p>
 
 [All videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos) · [Instagram](https://www.instagram.com/zero_days_code/)
