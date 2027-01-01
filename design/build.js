@@ -62,7 +62,7 @@ const C = {
 };
 const globeData = JSON.parse(fs.readFileSync(path.join(SRC, 'globe.json')));
 function contactPanel(t, m) {
-  const c = C[t], W = m ? 400 : 846, H = m ? 400 : 300, R = m ? 165 : 225, gx = m ? 200 : 612, gy = m ? 345 : 262;
+  const c = C[t], W = m ? 400 : 846, H = m ? 440 : 300, R = m ? 165 : 225, gx = m ? 200 : 640, gy = m ? 385 : 262;
   const at = ([x, y]) => [r1(gx + x * R), r1(gy + y * R)], bands = [[], [], []];
   globeData.dots.forEach(([x, y, z]) => { const [px, py] = at([x, y]); if (py < H + 2) bands[z > .7 ? 2 : z > .35 ? 1 : 0].push(`M${px} ${py}h0`); });
   const land = bands.map((d, i) => `<path d="${d.join('')}" stroke="${c.land}" stroke-width="${(m ? .72 : 1) * [2, 2.8, 3.5][i]}" stroke-linecap="round" opacity="${[.35, .6, .95][i]}"/>`).join('');
@@ -73,10 +73,10 @@ function contactPanel(t, m) {
   const tw = m ? 52 : 62, th = m ? 20 : 24;
   const ping = [0, 1.5].map(d => `<circle class="move" cx="${dx}" cy="${dy}" r="4" fill="none" stroke="${c.acc}" stroke-width="1.5" opacity="0"><animate attributeName="r" values="4;${b * 2.4}" dur="3s" begin="${d}s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="${d}s" repeatCount="indefinite"/></circle>`).join('');
   const globe = `<circle cx="${gx}" cy="${gy}" r="${R * 1.35}" fill="url(#halo)"/><circle cx="${gx}" cy="${gy}" r="${R}" fill="url(#sea)" stroke="${c.land}" stroke-opacity=".5"/>${land}<path d="${arcs.join('')}" fill="none" stroke="${c.acc}" stroke-opacity="${t === 'dark' ? .5 : .85}" stroke-width="1.4"/>` + arcs.map((d, i) => pulse(d, 3 + i * .4, i * .8, m ? 5 : 7)).join('') + ping + `<circle cx="${dx}" cy="${dy}" r="${m ? 3.5 : 4.5}" fill="${c.acc}"/><path d="${box}" fill="none" stroke="${c.acc}" stroke-width="${m ? 2.5 : 3}"/><rect x="${dx - b - 1.5}" y="${dy - b - th - 2}" width="${tw}" height="${th}" fill="${c.acc}"/>` + text(dx - b - 1.5 + tw / 2, dy - b - (m ? 8 : 9.5), 'Dhaka', m ? 13 : 15.5, 'bold', c.on, 'middle');
-  const words = m ? text(24, 60, 'Let’s work together', 34, 'display', c.ink, 'start', -.6) + text(25, 91, 'Computer vision or environmental', 17.5, 'mid', c.mut) + text(25, 115, 'research in Bangladesh? Write to me.', 17.5, 'mid', c.mut)
-    : text(40, 118, 'Let’s work', 54, 'display', c.ink, 'start', -1.2) + text(40, 174, 'together', 54, 'display', c.ink, 'start', -1.2) + text(42, 217, 'Computer vision or environmental', 19, 'mid', c.mut) + text(42, 243, 'research in Bangladesh? Write to me.', 19, 'mid', c.mut);
+  const words = m ? text(24, 56, 'Have a unique idea', 34, 'display', c.ink, 'start', -.6) + text(24, 95, 'or an opportunity?', 34, 'display', c.ink, 'start', -.6) + text(25, 128, 'Tell me about it. If it’s a good fit,', 17.5, 'mid', c.mut) + text(25, 152, 'I’d love to work on it with you.', 17.5, 'mid', c.mut)
+    : text(40, 112, 'Have a unique idea', 43, 'display', c.ink, 'start', -.9) + text(40, 162, 'or an opportunity?', 43, 'display', c.ink, 'start', -.9) + text(42, 207, 'Tell me about it. If it’s a good fit,', 19, 'mid', c.mut) + text(42, 234, 'I’d love to work on it with you.', 19, 'mid', c.mut);
   const defs = glowDefs(c) + `<radialGradient id="halo"><stop offset=".6" stop-color="${c.sea}" stop-opacity="${t === 'dark' ? .55 : .5}"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient><radialGradient id="sea" cx=".6" cy=".25" r=".9"><stop stop-color="${t === 'dark' ? '#17305f' : '#ffffff'}"/><stop offset="1" stop-color="${t === 'dark' ? '#060b17' : '#d3e2fb'}"/></radialGradient>`;
-  return svg(W, H, 'Let’s work together. Computer vision or environmental research in Bangladesh? Write to me.', c, globe + words, defs);
+  return svg(W, H, 'Have a unique idea or an opportunity? Tell me about it. If it’s a good fit, I’d love to work on it with you.', c, globe + words, defs);
 }
 function contact(t, kind, label, value, delay) {
   const c = C[t], W = 410, H = 104, col = t === 'dark' ? c.acc : '#8a6500', a = `fill="none" stroke="${col}" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"`;
