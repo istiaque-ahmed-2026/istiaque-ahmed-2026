@@ -67,6 +67,7 @@ The original sample had a median annual salary of $146,100 USD. This figure desc
 Select a card to open its demo.
 
 <p>
+<a href="https://basa-bhara-hisab-demo.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-basa-dark.webp"><img src="assets/v5/project-basa-light.webp" alt="Basa Bhara Hisab: rent records for a 13-flat building" width="410"></picture></a>
 <a href="https://zero-days-code-break-studio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-break-dark.webp"><img src="assets/v5/project-break-light.webp" alt="Break Studio: timers and layouts for livestream breaks" width="410"></picture></a>
 <a href="https://countdown-demo-kappa.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-countdown-dark.webp"><img src="assets/v5/project-countdown-light.webp" alt="Countdown: recurring deadlines in one calendar" width="410"></picture></a>
 <a href="https://campus-connect-demo-orcin.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-campus-dark.webp"><img src="assets/v5/project-campus-light.webp" alt="Campus Connect: skill exchange between students" width="410"></picture></a>
@@ -75,7 +76,7 @@ Select a card to open its demo.
 <a href="https://priority-ticket-booking.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/project-priority-dark.webp"><img src="assets/v5/project-priority-light.webp" alt="Priority Ticket Booking: CPU scheduling shown as a ticket queue, in C++17" width="410"></picture></a>
 </p>
 
-**Source code:** [Break Studio](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Zero-Days-Code-Break-Studio/) · [Countdown](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Countdown/) · [Campus Connect](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Campus-Connect/) · [CraftCycle](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/CraftCycle/) · [Online Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Online-Ticket-Booking-System/) · [Priority Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System/)
+**Source code:** [Basa Bhara Hisab](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Basa-Bhara-Hisab/) · [Break Studio](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Zero-Days-Code-Break-Studio/) · [Countdown](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Countdown/) · [Campus Connect](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Campus-Connect/) · [CraftCycle](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/CraftCycle/) · [Online Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Online-Ticket-Booking-System/) · [Priority Ticket Booking](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/Priority-Ticket-Booking-System/)
 
 I also worked on [ESP32 Smart Home](https://github.com/istiaque-ahmed-2026/Projects-2026/tree/main/ESP32-Smart-Home-Automation/), a group hardware prototype with rain and water sensors. Its [evidence notes](https://github.com/istiaque-ahmed-2026/Projects-2026/blob/main/ESP32-Smart-Home-Automation/docs/EVIDENCE.md) list what still needs verification.
 
