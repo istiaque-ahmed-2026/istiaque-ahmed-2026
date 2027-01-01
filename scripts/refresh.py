@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 ASSETS = Path(__file__).resolve().parents[1] / 'assets'
+NAMES = ('analytics', 'matrix', 'v5/activity-dark', 'v5/activity-mobile-dark', 'v5/activity-light', 'v5/activity-mobile-light')
 
 
 def query(document, variables):
@@ -58,10 +59,12 @@ def self_test():
     days = [{'date':'2026-01-01','contributionCount':2}, {'date':'2026-01-02','contributionCount':0}]
     repos = [{'name':'Projects-2026','isFork':False,'stargazerCount':1,
               'languages':{'totalCount':1,'edges':[{'size':3,'node':{'name':'Python'}}]}}]
-    a,b,summary = graphics(days,2,repos)
-    for svg in (a,b,summary):
+    a,b,*summary = graphics(days,2,repos)
+    assert len(summary) == len(NAMES) - 2
+    for svg in (a,b,*summary):
         ET.fromstring(svg)
-    assert '2 in 30 days, 2 in 90 days, through 2026-01-02' in summary
+    for svg in summary:
+        assert '2 in 30 days, 2 in 90 days, through 2026-01-02' in svg
     assert 'Python' in a and '1/1' in a and 'Monthly contribution growth' in b
     for svg in graphics(days,0,[]):
         ET.fromstring(svg)
@@ -72,7 +75,7 @@ if __name__ == '__main__':
     import xml.etree.ElementTree as ET
     self_test()
     if '--self-test' not in sys.argv:
-        generated = dict(zip(('analytics','matrix','activity-summary'), graphics(*fetch())))
+        generated = dict(zip(NAMES, graphics(*fetch())))
         for svg in generated.values():
             ET.fromstring(svg)
         for name,svg in generated.items():
