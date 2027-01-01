@@ -55,6 +55,12 @@ function button(t, label, mark) {
   const g = mark === 'in' ? `<rect x="18" y="11.5" width="19" height="19" rx="3" fill="${c.acc}"/>` + text(27.5, 26, 'in', 13.5, 'bold', c.on, 'middle') : mark ? icon(mark, 17, 10.5, 21, c.acc) : '';
   return svg(w, 42, label, c, g + text(x, 26.5, label, 15.5, 'semi', c.ink)).replace(/rx="1(6|5\.5)"/g, 'rx="9"');
 }
+function contact(t, kind, label, value, action) {
+  const c = T[t], a = `fill="none" stroke="${c.on}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"`;
+  const mark = { email: `<rect x="29" y="32" width="26" height="20" rx="3.5" ${a}/><path d="M30 35.5l12 9 12-9" ${a}/>`, location: `<path d="M42 56c-6-6.2-10-10.8-10-15.5a10 10 0 0 1 20 0c0 4.7-4 9.3-10 15.5z" ${a}/><circle cx="42" cy="40.5" r="3.5" ${a}/>`, linkedin: text(42, 51, 'in', 25, 'bold', c.on, 'middle') }[kind];
+  const acc = t === 'dark' ? c.acc : '#805d00', aw = F.semi.getAdvanceWidth(action, 14), size = Math.min(17, 17 * 238 / F.display.getAdvanceWidth(value, 17));
+  return svg(276, 164, `${label}: ${value}`, c, `<circle cx="42" cy="42" r="110" fill="url(#p)" opacity="${c.glow * .5}"/><rect x="18" y="18" width="48" height="48" rx="12" fill="${c.acc}"/>${mark}` + text(18, 91, label, 14, 'mid', c.mut) + text(18, 114, value, size, 'display', c.ink) + text(18, 145, action, 14, 'semi', acc) + `<path d="M${r1(25 + aw)} 144l7.500-7.500m-6 0h6v6" fill="none" stroke="${acc}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`, glowDefs(c));
+}
 // Menu: one joined bar on wide screens, separate chips that can wrap on small ones.
 const MENU = ['About', 'Projects', 'Skills', 'Achievements', 'Certificates', 'Contact'];
 function menu(t, i, chip) {
@@ -123,6 +129,9 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip, date) {
     w(`hero-${t}.svg`, hero(t, gray)); w(`hero-mobile-${t}.svg`, hero(t, gray, 1)); w(`pipeline-${t}.svg`, pipeline(t)); w(`tools-${t}.svg`, circuit(t)); w(`tools-mobile-${t}.svg`, circuit(t, 1));
     MENU.forEach((l, i) => { w(`menu-${l.toLowerCase()}-${t}.svg`, menu(t, i)); w(`menu-${l.toLowerCase()}-mobile-${t}.svg`, menu(t, i, 1)); });
     for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
+    w(`contact-location-${t}.svg`, contact(t, 'location', 'Location', 'Mohammadpur, Dhaka, Bangladesh', 'View on map'));
+    w(`contact-email-${t}.svg`, contact(t, 'email', 'Email', 'istiaquearohit11@gmail.com', 'Send an email'));
+    w(`contact-linkedin-${t}.svg`, contact(t, 'linkedin', 'LinkedIn', 'istiaque-ahmed-rohit', 'View profile'));
     await p.setContent(`<body style="margin:0;background:transparent">` + cardHtml(t, 'basa', 264, 300, '', '', '', 1) + cardHtml(t, 'ghorer', 264, 300) + cardHtml(t, 'salary-by-experience', 264, 345, '', '', '', 1) + cards.map(([i, n, d, s, m], k) => cardHtml(t, i, 326, 318, n, d, s, k % 2, m)).join(''));
     await p.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]));
     for (const id of ['basa', 'ghorer', 'salary-by-experience', ...cards.map(x => x[0])]) {
