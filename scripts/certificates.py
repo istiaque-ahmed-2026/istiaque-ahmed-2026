@@ -127,8 +127,14 @@ def sync(entries, folder):
             continue
         (IMAGES / f'{slug}.jpg').write_bytes(full)
         (IMAGES / f'{slug}-card.jpg').write_bytes(small)
-        entries.append(dict(title=name, issuer=issuer, issuedDate=issued, category='Certificates',
-                            credentialUrl=None, certificateImage=slug, sourceKey=key))
+        # A listed certificate that had no image gets this one instead of a second entry.
+        plain = lambda text: re.sub(r'\W+', '', text).casefold()
+        entry = next((e for e in entries if not e['certificateImage'] and plain(e['title']) == plain(name)), None)
+        if entry is None:
+            entry = dict(title=name, issuer=issuer, category='Certificates', credentialUrl=None)
+            entries.append(entry)
+        entry.update(issuedDate=issued, certificateImage=slug, sourceKey=key)
+        known.add(key)
         print('Added', name)
 
 
