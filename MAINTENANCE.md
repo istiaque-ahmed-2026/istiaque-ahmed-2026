@@ -1,6 +1,6 @@
 Publish the files at the root of the public istiaque-ahmed-2026/istiaque-ahmed-2026 repository on its default branch. If the repository already has a README, preserve the original in Git history before replacing it.
 
-Visuals live in `assets/v5`, each with a dark and a light version. `design/build.js` generates all of them except the activity graphic and the two video thumbnails. To rebuild after changing a screenshot in `design/sources` or some text in the script:
+Visuals live in `assets/v5`, each with a dark and a light version. `design/build.js` generates all of them except the activity graphic, the certificate cards and the two video cards. To rebuild after changing a screenshot in `design/sources` or some text in the script:
 
 1. Install the Inter and Inter Display fonts. Set `INTER_DIR` if they are not in `/usr/share/fonts/opentype/inter`.
 2. Run `npm install --no-save playwright opentype.js@1.3.4`, then `npx playwright install chromium`.
@@ -11,6 +11,10 @@ The Ghorer Hisab screenshot uses sample amounts. Animations stop for visitors wh
 ## Projects
 
 Projects and Research are listed newest first, each with the month it was finished. To add one, put a screenshot in `design/sources/`, add it in date order to `design/build.js` and `README.md`, then run the build. Feature the two newest with a large image and move the older one into `cards`. Where no month is on record, the semester is shown.
+
+## Videos
+
+`scripts/videos.py` runs in the daily workflow and shows the two newest videos from the Zero Days Code feed. It skips Shorts and any title containing "live". If YouTube cannot be reached, the current videos stay. Do not edit between the `videos` markers in the README.
 
 ## Certificates
 

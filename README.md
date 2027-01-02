@@ -114,16 +114,18 @@ The original sample had a median annual salary of $146,100 USD. This figure desc
 
 </details>
 
-## Teaching in Bangla
+## YouTube
 
-I teach programming as a Coding Instructor Intern at **KishorCoder**. On **Zero Days Code**, I answer questions from CSE students and show how I use AI in everyday tasks.
+<a href="https://www.youtube.com/@Zero_Days_Code"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/youtube-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/youtube-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/youtube-dark.svg"><img src="assets/v5/youtube-light.svg" alt="Zero Days Code, my YouTube channel. I make videos in Bangla about CSE, science, technology and AI." width="100%"></picture></a>
 
-<p>
-<a href="https://www.youtube.com/watch?v=OBxLPOzUDv0"><img src="assets/v5/video-OBxLPOzUDv0.webp" alt="CSE পড়তে চাইলে আগে থেকে কী জানতে হবে?" width="410"></a>
-<a href="https://www.youtube.com/watch?v=P3XPik_Song"><img src="assets/v5/video-P3XPik_Song.webp" alt="ChatGPT দিয়ে দৈনিক খরচের হিসাব রাখুন" width="410"></a>
+<!-- videos:start -->
+<p align="center">
+<a href="https://www.youtube.com/watch?v=iI_XV8cjZWE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/video-iI_XV8cjZWE-dark.svg"><img src="assets/v5/video-iI_XV8cjZWE-light.svg" alt="Thesis-এর Research Topic কীভাবে নির্বাচন করবেন? | Research Topic Selection Bangla" width="410"></picture></a>
+<a href="https://www.youtube.com/watch?v=9YLEXw_wRtk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/video-9YLEXw_wRtk-dark.svg"><img src="assets/v5/video-9YLEXw_wRtk-light.svg" alt="Give Me 11 minutes, I&#x27;ll Give You 10,000 hours of Claude Knowledge" width="410"></picture></a>
 </p>
+<!-- videos:end -->
 
-[All videos](https://www.youtube.com/channel/UChwWRD1sNtxCV0RG2gePamg/videos) · [Instagram](https://www.instagram.com/zero_days_code/)
+See [all videos](https://www.youtube.com/@Zero_Days_Code/videos) or follow along on [Instagram](https://www.instagram.com/zero_days_code/). I also teach programming as a Coding Instructor Intern at **KishorCoder**.
 
 ## Achievements
 
