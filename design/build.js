@@ -87,7 +87,7 @@ function contact(t, kind, label, value, delay) {
 }
 // YouTube: the channel, its subjects and a play button made of dots.
 function channel(t, m) {
-  const c = C[t], W = m ? 400 : 846, H = m ? 446 : 300, step = m ? 9 : 11, cols = 27, rows = 18, x0 = m ? 200 - 13 * step : 522, y0 = m ? 276 : 57;
+  const c = C[t], W = m ? 400 : 846, H = m ? 472 : 300, step = m ? 9 : 11, cols = 27, rows = 18, x0 = m ? 200 - 13 * step : 522, y0 = m ? 276 : 57;
   const body = [], tri = [];
   for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
     const u = Math.min(i, cols - 1 - i), v = Math.min(j, rows - 1 - j);
@@ -107,8 +107,8 @@ function channel(t, m) {
   const marks = { CSE: 'M6 5l-5 5 5 5M14 5l5 5-5 5', Science: 'M7 2h6M8 2v6L3 16.500q-.6 1.500 1 1.500h12q1.600 0 1-1.500L12 8V2M5.500 13h9', Technology: 'M5 5h10v10H5zM8 5V2M12 5V2M8 18v-3M12 18v-3M5 8H2M5 12H2M18 8h-3M18 12h-3', AI: 'M10 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' };
   let x = m ? 24 : 40, y = m ? 196 : 218;
   const chips = Object.entries(marks).map(([l, p]) => { const fs = m ? 13 : 15, cw = (m ? 36 : 42) + F.semi.getAdvanceWidth(l, fs) + (m ? 9 : 13), ch = m ? 32 : 38, s = m ? .8 : .9, q = `<rect x="${r1(x)}" y="${y}" width="${r1(cw)}" height="${ch}" rx="${ch / 2}" fill="${c.bg1}" stroke="${c.line}" stroke-width="1.5"/><path transform="translate(${r1(x + (m ? 11 : 14))} ${y + ch / 2 - 10 * s}) scale(${s})" d="${p}" ${a}/>` + text(x + (m ? 33 : 40), y + ch / 2 + (m ? 4.7 : 5.400), l, fs, 'semi', c.ink); x += cw + (m ? 5 : 8); return q; }).join('');
-  const words = m ? text(nx, 60, 'Zero Days Code', 29, 'display', c.ink, 'start', -.5) + text(nx + 1, 84, 'My YouTube channel', 16.5, 'mid', c.mut) + text(24, 139, 'I make videos in Bangla about CSE,', 18.5, 'mid', c.ink) + text(24, 165, 'science, technology and AI.', 18.5, 'mid', c.ink)
-    : text(nx, 80, 'Zero Days Code', 39, 'display', c.ink, 'start', -.8) + text(nx + 1, 110, 'My YouTube channel', 19, 'mid', c.mut) + text(40, 165, 'I make videos in Bangla about CSE,', 21.5, 'mid', c.ink) + text(40, 194, 'science, technology and AI.', 21.5, 'mid', c.ink);
+  const words = m ? text(nx, 60, 'Zero Days Code', 29, 'display', c.ink, 'start', -.5) + text(nx + 1, 84, '@Zero_Days_Code · 770+ videos', 16, 'mid', c.mut) + text(24, 139, 'I make videos in Bangla about CSE,', 18.5, 'mid', c.ink) + text(24, 165, 'science, technology and AI.', 18.5, 'mid', c.ink)
+    : text(nx, 80, 'Zero Days Code', 39, 'display', c.ink, 'start', -.8) + text(nx + 1, 110, '@Zero_Days_Code · 770+ videos', 19, 'mid', c.mut) + text(40, 165, 'I make videos in Bangla about CSE,', 21.5, 'mid', c.ink) + text(40, 194, 'science, technology and AI.', 21.5, 'mid', c.ink);
   const defs = `<radialGradient id="halo"><stop stop-color="${c.sea}" stop-opacity="${t === 'dark' ? .6 : .55}"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient><linearGradient id="beam" x2="0" y2="1"><stop stop-color="${c.acc}" stop-opacity="0"/><stop offset="1" stop-color="${c.acc}" stop-opacity=".35"/></linearGradient><clipPath id="box"><rect x="${L}" y="${U}" width="${R - L}" height="${D - U}"/></clipPath>`;
   return svg(W, H, 'Zero Days Code, my YouTube channel. I make videos in Bangla about CSE, science, technology and AI.', c, `<ellipse cx="${cx}" cy="${cy}" rx="${w * .85}" ry="${h * 1.05}" fill="url(#halo)"/><path d="${d(body)}" stroke="${c.land}" stroke-width="${step * .42}" stroke-linecap="round" opacity=".8"/><path d="${d(tri)}" stroke="${c.acc}" stroke-width="${step * .66}" stroke-linecap="round"/><g clip-path="url(#box)">${scan}</g><path d="${corners}" fill="none" stroke="${c.acc}" stroke-width="${m ? 2.5 : 3}"/>${avatar}${words}${chips}`, defs);
 }
