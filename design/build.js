@@ -115,7 +115,7 @@ function channel(t, m) {
 // About: the three things happening now, leading to the research goal.
 const NOW = [
   ['10th semester', 'CSE at ULAB', 'Major in Data Science', 'M2 8l10-5 10 5-10 5zM6 10.500v5.500c3 3 9 3 12 0v-5.500M22 8v6'],
-  ['Thesis Track', 'Phitron AI/ML course', 'Batch 2', 'M12 5a2.500 2.500 0 1 0 0-.1M5 19a2.500 2.500 0 1 0 0-.1M19 19a2.500 2.500 0 1 0 0-.1M11 7l-5 9.500M13 7l5 9.500M7.500 19h9'],
+  ['Thesis Track', 'Phitron AI/ML course', 'Batch 2', 'M9.5 5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M2.5 18a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M16.5 18a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M10.8 7.2L6.2 15.8M13.2 7.2l4.6 8.6M7.5 18h9'],
   ['Coding Instructor', 'Kishor Coder', 'Internship, remote', 'M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 4.500l-3 15'],
 ];
 function now(t, m) {
