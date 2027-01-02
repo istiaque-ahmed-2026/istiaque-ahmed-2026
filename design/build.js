@@ -85,6 +85,33 @@ function contact(t, kind, label, value, delay) {
   const edge = `<rect class="move" x="1" y="1" width="${W - 2}" height="${H - 2}" rx="15" fill="none" stroke="${c.acc}" stroke-width="2.500" stroke-linecap="round" pathLength="100" stroke-dasharray="9 91"><animate attributeName="stroke-dashoffset" values="100;0" dur="7s" begin="-${delay}s" repeatCount="indefinite"/></rect>`;
   return svg(W, H, `${label}: ${value}`, c, `<circle cx="${W}" cy="0" r="190" fill="url(#h)"/><path d="M26 36V26H36M68 26H78V36M78 68V78H68M36 78H26V68" fill="none" stroke="${c.land}" stroke-width="2"/>${mark}` + text(98, 43, label, 14.5, 'mid', c.mut) + text(98, 69, value, size, 'display', c.ink) + `<path d="M374 56l9-9m-7.500 0h7.500v7.500" ${a}/>` + edge, `<radialGradient id="h"><stop stop-color="${c.sea}" stop-opacity=".38"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient>`);
 }
+// YouTube: the channel, its subjects and a play button made of dots.
+function channel(t, m) {
+  const c = C[t], W = m ? 400 : 846, H = m ? 446 : 300, step = m ? 9 : 11, cols = 27, rows = 18, x0 = m ? 200 - 13 * step : 522, y0 = m ? 276 : 57;
+  const body = [], tri = [];
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+    const u = Math.min(i, cols - 1 - i), v = Math.min(j, rows - 1 - j);
+    if (u + v < 3) continue;
+    const a = i - 10, inTri = a >= 0 && a <= 8.5 && Math.abs(j - 8.5) <= 4.8 * (1 - a / 8.5) + .2;
+    const near = a >= -1.5 && a <= 10 && Math.abs(j - 8.5) <= 6.6 * (1 - a / 11);
+    if (inTri) tri.push([i, j]); else if (!near) body.push([i, j]);
+  }
+  const d = l => l.map(([i, j]) => `M${r1(x0 + i * step)} ${r1(y0 + j * step)}h0`).join(''), w = (cols - 1) * step, h = (rows - 1) * step;
+  const L = x0 - 17, R = x0 + w + 17, U = y0 - 17, D = y0 + h + 17, k = m ? 18 : 26;
+  const corners = `M${L} ${U + k}V${U}H${L + k}M${R - k} ${U}H${R}V${U + k}M${R} ${D - k}V${D}H${R - k}M${L + k} ${D}H${L}V${D - k}`;
+  const cx = x0 + w / 2, cy = y0 + h / 2;
+  const scan = `<g class="move"><rect x="${L}" y="${U}" width="${R - L}" height="44" fill="url(#beam)"><animate attributeName="y" values="${U - 44};${D - 44};${U - 44}" dur="6s" repeatCount="indefinite"/></rect></g>`;
+  const ax = m ? 58 : 84, ay = m ? 62 : 82, ar = m ? 34 : 42, nx = ax + ar + (m ? 16 : 22);
+  const avatar = `<clipPath id="av"><circle cx="${ax}" cy="${ay}" r="${ar}"/></clipPath><image href="${data('channel.jpg')}" x="${ax - ar}" y="${ay - ar}" width="${ar * 2}" height="${ar * 2}" clip-path="url(#av)"/><circle cx="${ax}" cy="${ay}" r="${ar + 3.5}" fill="none" stroke="${c.acc}" stroke-width="2.5"/>`;
+  const a = `fill="none" stroke="${t === 'dark' ? c.acc : '#8a6500'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"`;
+  const marks = { CSE: 'M6 5l-5 5 5 5M14 5l5 5-5 5', Science: 'M7 2h6M8 2v6L3 16.500q-.6 1.500 1 1.500h12q1.600 0 1-1.500L12 8V2M5.500 13h9', Technology: 'M5 5h10v10H5zM8 5V2M12 5V2M8 18v-3M12 18v-3M5 8H2M5 12H2M18 8h-3M18 12h-3', AI: 'M10 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' };
+  let x = m ? 24 : 40, y = m ? 196 : 218;
+  const chips = Object.entries(marks).map(([l, p]) => { const fs = m ? 13 : 15, cw = (m ? 36 : 42) + F.semi.getAdvanceWidth(l, fs) + (m ? 9 : 13), ch = m ? 32 : 38, s = m ? .8 : .9, q = `<rect x="${r1(x)}" y="${y}" width="${r1(cw)}" height="${ch}" rx="${ch / 2}" fill="${c.bg1}" stroke="${c.line}" stroke-width="1.5"/><path transform="translate(${r1(x + (m ? 11 : 14))} ${y + ch / 2 - 10 * s}) scale(${s})" d="${p}" ${a}/>` + text(x + (m ? 33 : 40), y + ch / 2 + (m ? 4.7 : 5.400), l, fs, 'semi', c.ink); x += cw + (m ? 5 : 8); return q; }).join('');
+  const words = m ? text(nx, 60, 'Zero Days Code', 29, 'display', c.ink, 'start', -.5) + text(nx + 1, 84, 'My YouTube channel', 16.5, 'mid', c.mut) + text(24, 139, 'I make videos in Bangla about CSE,', 18.5, 'mid', c.ink) + text(24, 165, 'science, technology and AI.', 18.5, 'mid', c.ink)
+    : text(nx, 80, 'Zero Days Code', 39, 'display', c.ink, 'start', -.8) + text(nx + 1, 110, 'My YouTube channel', 19, 'mid', c.mut) + text(40, 165, 'I make videos in Bangla about CSE,', 21.5, 'mid', c.ink) + text(40, 194, 'science, technology and AI.', 21.5, 'mid', c.ink);
+  const defs = `<radialGradient id="halo"><stop stop-color="${c.sea}" stop-opacity="${t === 'dark' ? .6 : .55}"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient><linearGradient id="beam" x2="0" y2="1"><stop stop-color="${c.acc}" stop-opacity="0"/><stop offset="1" stop-color="${c.acc}" stop-opacity=".35"/></linearGradient><clipPath id="box"><rect x="${L}" y="${U}" width="${R - L}" height="${D - U}"/></clipPath>`;
+  return svg(W, H, 'Zero Days Code, my YouTube channel. I make videos in Bangla about CSE, science, technology and AI.', c, `<ellipse cx="${cx}" cy="${cy}" rx="${w * .85}" ry="${h * 1.05}" fill="url(#halo)"/><path d="${d(body)}" stroke="${c.land}" stroke-width="${step * .42}" stroke-linecap="round" opacity=".8"/><path d="${d(tri)}" stroke="${c.acc}" stroke-width="${step * .66}" stroke-linecap="round"/><g clip-path="url(#box)">${scan}</g><path d="${corners}" fill="none" stroke="${c.acc}" stroke-width="${m ? 2.5 : 3}"/>${avatar}${words}${chips}`, defs);
+}
 // Menu: one joined bar on wide screens, separate chips that can wrap on small ones.
 const MENU = ['About', 'Projects', 'Skills', 'Achievements', 'Certificates', 'Contact'];
 function menu(t, i, chip) {
@@ -153,6 +180,7 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip, date) {
     w(`hero-${t}.svg`, hero(t, gray)); w(`hero-mobile-${t}.svg`, hero(t, gray, 1)); w(`pipeline-${t}.svg`, pipeline(t)); w(`tools-${t}.svg`, circuit(t)); w(`tools-mobile-${t}.svg`, circuit(t, 1));
     MENU.forEach((l, i) => { w(`menu-${l.toLowerCase()}-${t}.svg`, menu(t, i)); w(`menu-${l.toLowerCase()}-mobile-${t}.svg`, menu(t, i, 1)); });
     for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
+    w(`youtube-${t}.svg`, channel(t)); w(`youtube-mobile-${t}.svg`, channel(t, 1));
     w(`contact-${t}.svg`, contactPanel(t)); w(`contact-mobile-${t}.svg`, contactPanel(t, 1));
     [['email', 'Email', 'istiaquearohit11@gmail.com'], ['linkedin', 'LinkedIn', 'istiaque-ahmed-rohit'], ['location', 'Location', 'Mohammadpur, Dhaka, Bangladesh'], ['portfolio', 'Portfolio', 'istiaque-ahmed-portfolio']].forEach((x, i) => w(`contact-${x[0]}-${t}.svg`, contact(t, ...x, i * 1.75)));
     await p.setContent(`<body style="margin:0;background:transparent">` + cardHtml(t, 'basa', 264, 300, '', '', '', 1) + cardHtml(t, 'ghorer', 264, 300) + cardHtml(t, 'salary-by-experience', 264, 345, '', '', '', 1) + cards.map(([i, n, d, s, m], k) => cardHtml(t, i, 326, 318, n, d, s, k % 2, m)).join(''));
