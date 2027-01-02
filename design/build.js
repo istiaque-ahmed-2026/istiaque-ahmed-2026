@@ -118,19 +118,19 @@ const NOW = [
   ['Thesis Track', 'Phitron AI/ML course', 'Batch 2', 'M9.5 5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M2.5 18a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M16.5 18a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M10.8 7.2L6.2 15.8M13.2 7.2l4.6 8.6M7.5 18h9'],
   ['Coding Instructor', 'Kishor Coder', 'Internship, remote', 'M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 4.500l-3 15'],
 ];
-function now(t, m) {
-  const c = C[t], W = m ? 400 : 846, H = m ? 462 : 300, acc = t === 'dark' ? c.acc : '#8a6500';
-  const gw = m ? 352 : 470, gh = m ? 66 : 54, gx = (W - gw) / 2, gy = m ? 372 : 224, w = m ? 352 : 254, h = m ? 92 : 148;
-  const at = i => m ? [24, 24 + i * 108] : [24 + i * 272, 24];
-  const paths = NOW.map((_, i) => { const [x, y] = at(i); return m ? (i < 2 ? `M${x + 42} ${y + h}V${y + 108}` : `M${x + 42} ${y + h}V${gy}`) : i === 1 ? `M423 ${y + h}V${gy}` : `M${x + w / 2} ${y + h}V${y + h + 14}Q${x + w / 2} ${y + h + 24} ${x + w / 2 + (i ? -10 : 10)} ${y + h + 24}H${i ? 433 : 413}Q423 ${y + h + 24} 423 ${y + h + 34}V${gy}`; });
+function now(t) {
+  const c = C[t], W = 846, H = 300, acc = t === 'dark' ? c.acc : '#8a6500';
+  const gw = 470, gh = 54, gx = (W - gw) / 2, gy = 224, w = 254, h = 148;
+  const at = i => [24 + i * 272, 24];
+  const paths = NOW.map((_, i) => { const [x, y] = at(i); return i === 1 ? `M423 ${y + h}V${gy}` : `M${x + w / 2} ${y + h}V${y + h + 14}Q${x + w / 2} ${y + h + 24} ${x + w / 2 + (i ? -10 : 10)} ${y + h + 24}H${i ? 433 : 413}Q423 ${y + h + 24} 423 ${y + h + 34}V${gy}`; });
   const cards = NOW.map(([a, b, d, p], i) => {
-    const [x, y] = at(i), ix = x + 20, iy = m ? y + 22 : y + 18, tx = m ? x + 84 : x + 20, ty = m ? y + 34 : y + 90;
-    return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="13" fill="${t === 'dark' ? '#0a1122' : '#ffffff'}" stroke="${c.line}" stroke-width="1.5"/><path d="M${ix} ${iy + 11}V${iy}H${ix + 11}M${ix + 35} ${iy}H${ix + 46}V${iy + 11}M${ix + 46} ${iy + 35}V${iy + 46}H${ix + 35}M${ix + 11} ${iy + 46}H${ix}V${iy + 35}" fill="none" stroke="${c.land}" stroke-width="2"/><path transform="translate(${ix + 11} ${iy + 11})" d="${p}" fill="none" stroke="${acc}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>` + text(tx, ty, a, m ? 19 : 21, 'display', c.ink) + text(tx, ty + (m ? 22 : 23), b, 15, 'semi', acc) + text(tx, ty + (m ? 42 : 43), d, 14, 'mid', c.mut);
+    const [x, y] = at(i), ix = x + 20, iy = y + 18, tx = x + 20, ty = y + 90;
+    return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="13" fill="${t === 'dark' ? '#0a1122' : '#ffffff'}" stroke="${c.line}" stroke-width="1.5"/><path d="M${ix} ${iy + 11}V${iy}H${ix + 11}M${ix + 35} ${iy}H${ix + 46}V${iy + 11}M${ix + 46} ${iy + 35}V${iy + 46}H${ix + 35}M${ix + 11} ${iy + 46}H${ix}V${iy + 35}" fill="none" stroke="${c.land}" stroke-width="2"/><path transform="translate(${ix + 11} ${iy + 11})" d="${p}" fill="none" stroke="${acc}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>` + text(tx, ty, a, 21, 'display', c.ink) + text(tx, ty + (23), b, 15, 'semi', acc) + text(tx, ty + (43), d, 14, 'mid', c.mut);
   }).join('');
-  const goal = `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="${m ? 14 : 27}" fill="${c.acc}"/>` + (m ? text(W / 2, gy + 27, 'Where I want to go next', 14, 'semi', c.on, 'middle') + text(W / 2, gy + 50, 'AI and sustainability research', 18.5, 'display', c.on, 'middle') : text(W / 2, gy + 34, 'Next: research in AI and sustainability', 20, 'display', c.on, 'middle'));
+  const goal = `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="${27}" fill="${c.acc}"/>` + text(W / 2, gy + 34, 'Next: research in AI and sustainability', 20, 'display', c.on, 'middle');
   return svg(W, H, 'Now: 10th semester of CSE at ULAB, major in Data Science. Thesis Track, Phitron AI/ML course, Batch 2. Coding Instructor intern at Kishor Coder. Next: research in AI and sustainability.', c, `<ellipse cx="${W / 2}" cy="${H}" rx="${W * .6}" ry="${H * .7}" fill="url(#h)"/><path d="${paths.join('')}" fill="none" stroke="${c.land}" stroke-opacity=".7" stroke-width="1.8"/>` + paths.map((d, i) => pulse(d, 2.6, i * .6, 7)).join('') + cards + goal, glowDefs(c) + `<radialGradient id="h"><stop stop-color="${c.sea}" stop-opacity=".5"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient>`);
 }
-// The same three cards side by side for small windows; only phones get the stacked version.
+// The same three cards side by side for small windows, and with wrapped titles for phones.
 function nowCompact(t) {
   const c = C[t], W = 560, H = 236, acc = t === 'dark' ? c.acc : '#8a6500', w = 168, h = 128, gy = 176, y = 16;
   const at = i => 16 + i * 180;
@@ -140,6 +140,16 @@ function nowCompact(t) {
     return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="11" fill="${t === 'dark' ? '#0a1122' : '#ffffff'}" stroke="${c.line}" stroke-width="1.4"/><path d="M${ix} ${iy + 9}V${iy}H${ix + 9}M${ix + 29} ${iy}H${ix + 38}V${iy + 9}M${ix + 38} ${iy + 29}V${iy + 38}H${ix + 29}M${ix + 9} ${iy + 38}H${ix}V${iy + 29}" fill="none" stroke="${c.land}" stroke-width="1.8"/><path transform="translate(${ix + 9} ${iy + 9}) scale(.83)" d="${p}" fill="none" stroke="${acc}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>` + text(x + 13, y + 75, a, 16.5, 'display', c.ink) + text(x + 13, y + 95, b, 13.5, 'semi', acc) + text(x + 13, y + 113, d, 12.5, 'mid', c.mut);
   }).join('');
   return svg(W, H, 'Now: 10th semester of CSE at ULAB, major in Data Science. Thesis Track, Phitron AI/ML course, Batch 2. Coding Instructor intern at Kishor Coder. Next: research in AI and sustainability.', c, `<ellipse cx="280" cy="${H}" rx="336" ry="165" fill="url(#h)"/><path d="${paths.join('')}" fill="none" stroke="${c.land}" stroke-opacity=".7" stroke-width="1.6"/>` + paths.map((d, i) => pulse(d, 2.6, i * .6, 6)).join('') + cards + `<rect x="95" y="${gy}" width="370" height="44" rx="22" fill="${c.acc}"/>` + text(280, gy + 28, 'Next: research in AI and sustainability', 16.5, 'display', c.on, 'middle'), glowDefs(c) + `<radialGradient id="h"><stop stop-color="${c.sea}" stop-opacity=".5"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient>`);
+}
+const PHONE = [[['10th', 'semester'], 'CSE at ULAB', 'Data Science'], [['Thesis', 'Track'], 'Phitron AI/ML', 'Batch 2'], [['Coding', 'Instructor'], 'Kishor Coder', 'Internship']];
+function nowPhone(t) {
+  const c = C[t], W = 400, H = 246, acc = t === 'dark' ? c.acc : '#8a6500', w = 120, h = 148, y = 12, gy = 190, at = i => 12 + i * 128;
+  const paths = [0, 1, 2].map(i => i === 1 ? `M200 ${y + h}V${gy}` : `M${at(i) + 60} ${y + h}V${y + h + 7}Q${at(i) + 60} ${y + h + 14} ${at(i) + 60 + (i ? -7 : 7)} ${y + h + 14}H${i ? 207 : 193}Q200 ${y + h + 14} 200 ${y + h + 21}V${gy}`);
+  const cards = PHONE.map(([a, b, d], i) => {
+    const x = at(i), ix = x + 11, iy = y + 12;
+    return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${t === 'dark' ? '#0a1122' : '#ffffff'}" stroke="${c.line}" stroke-width="1.3"/><path d="M${ix} ${iy + 8}V${iy}H${ix + 8}M${ix + 26} ${iy}H${ix + 34}V${iy + 8}M${ix + 34} ${iy + 26}V${iy + 34}H${ix + 26}M${ix + 8} ${iy + 34}H${ix}V${iy + 26}" fill="none" stroke="${c.land}" stroke-width="1.7"/><path transform="translate(${ix + 7.5} ${iy + 7.5}) scale(.79)" d="${NOW[i][3]}" fill="none" stroke="${acc}" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>` + text(x + 11, y + 70, a[0], 16.5, 'display', c.ink) + text(x + 11, y + 89, a[1], 16.5, 'display', c.ink) + text(x + 11, y + 111, b, 13.5, 'semi', acc) + text(x + 11, y + 131, d, 13, 'mid', c.mut);
+  }).join('');
+  return svg(W, H, 'Now: 10th semester of CSE at ULAB, major in Data Science. Thesis Track, Phitron AI/ML course, Batch 2. Coding Instructor intern at Kishor Coder. Next: research in AI and sustainability.', c, `<ellipse cx="200" cy="${H}" rx="240" ry="172" fill="url(#h)"/><path d="${paths.join('')}" fill="none" stroke="${c.land}" stroke-opacity=".7" stroke-width="1.6"/>` + paths.map((d, i) => pulse(d, 2.6, i * .6, 6)).join('') + cards + `<rect x="22" y="${gy}" width="356" height="42" rx="21" fill="${c.acc}"/>` + text(200, gy + 27, 'Next: research in AI and sustainability', 16.5, 'display', c.on, 'middle'), glowDefs(c) + `<radialGradient id="h"><stop stop-color="${c.sea}" stop-opacity=".5"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient>`);
 }
 // Experience: role, organisation and dates beside the organisation's logo.
 function role(t, logo, title, org, when, delay) {
@@ -223,7 +233,7 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip, date) {
     w(`theme-${t}.svg`, themeSwitch(t));
     MENU.forEach((l, i) => { w(`nav-${l.toLowerCase()}-${t}.svg`, menu(t, i)); w(`nav-${l.toLowerCase()}-mobile-${t}.svg`, menu(t, i, 1)); });
     for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
-    w(`about-${t}.svg`, now(t)); w(`about-mobile-${t}.svg`, now(t, 1)); w(`about-compact-${t}.svg`, nowCompact(t));
+    w(`about-${t}.svg`, now(t)); w(`about-phone-${t}.svg`, nowPhone(t)); w(`about-compact-${t}.svg`, nowCompact(t));
     w(`experience-kishorcoder-${t}.svg`, role(t, 'kishorcoder', 'Coding Instructor', 'Kishor Coder · Internship', 'Nov 2026 – Present · Remote', 0));
     w(`experience-phitron-${t}.svg`, role(t, 'phitron', 'AI and Machine Learning Learner', 'Phitron · Batch 2', 'Mar 2026 – Present', 3.5));
     w(`experience-youtube-${t}.svg`, channel(t)); w(`experience-youtube-mobile-${t}.svg`, channel(t, 1));
