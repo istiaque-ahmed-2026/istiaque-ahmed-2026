@@ -10,6 +10,8 @@ The Ghorer Hisab screenshot uses sample amounts. Animations stop for visitors wh
 
 Browsers can keep showing an old image after it changes. When the text in an image changes, give the file a new name in `design/build.js` and `README.md`.
 
+In a `<picture>`, put the wide dark source first. When a visitor has chosen Dark in GitHub's settings instead of following the system, the first dark source seems to be used at every width, so a phone version listed first appears enlarged on a computer.
+
 ## Projects
 
 Projects and Research are listed newest first, each with the month it was finished. To add one, put a screenshot in `design/sources/`, add it in date order to `design/build.js` and `README.md`, then run the build. Feature the two newest with a large image and move the older one into `cards`. Where no month is on record, the semester is shown.
