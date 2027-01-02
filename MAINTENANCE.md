@@ -20,7 +20,9 @@ Projects and Research are listed newest first, each with the month it was finish
 
 ## Certificates
 
-`scripts/certificates.py` builds the Certificates section, newest first, from `certifications/credentials.json`. The daily workflow also adds new files from the shared Drive folder whose ID is in the repository secret `CERTIFICATES_FOLDER_ID`. Name each new file `YYYY-MM-DD - Title - Issuer.pdf` (PDF, PNG or JPG); other names are ignored. The name and image become public. To change or remove a certificate, edit `credentials.json`; the cards rebuild on push. A removed file that is still in Drive under that name format comes back, so rename or delete it there too. Do not edit between the `certificates` markers in the README.
+`.github/workflows/certificates.yml` runs every hour. It asks the portfolio (`/api/certificates`) which files are in the shared Drive folder, adds new ones to `certifications/credentials.json` and rebuilds the Certificates section. The portfolio reads the same `credentials.json`, so both show the same list. The latest added certificate comes first. The folder ID is the environment variable `CERTIFICATES_FOLDER_ID` in the portfolio's Vercel project, and the folder must stay shared with anyone who has the link.
+
+Any PDF, PNG, JPG or WebP works, and everything put in the folder becomes public. `Title - Issuer.pdf` or `2027-02-10 - Title - Issuer.pdf` gives the best card. If a file name says nothing, such as `IMG_2041.jpg`, the name of its subfolder is used. Renaming the file in Drive updates a certificate that was added this way. Deleting it in Drive does not remove it: delete the file there first, then its entry in `credentials.json`. Do not edit between the `certificates` markers in the README.
 
 ## Activity refresh
 

@@ -1,8 +1,8 @@
-"""Build the certificate cards and the Certificates section of README.md, newest first.
+"""Build the certificate cards and the Certificates section of README.md, latest added first.
 
-Certificates live in certifications/credentials.json. When DRIVE_FOLDER_ID is set, new
-files in that shared folder are added too, if they are named like:
-    2027-02-10 - Certificate title - Issuer.pdf
+Certificates live in certifications/credentials.json. New files from the shared Drive
+folder are added too. The portfolio lists that folder at CERTIFICATES_URL. Any PDF or image
+works; a name like "Title - Issuer.pdf" or "2027-02-10 - Title - Issuer.pdf" gives the best card.
 """
 import base64
 import hashlib
@@ -10,8 +10,8 @@ import json
 import os
 import re
 import sys
-from datetime import date
-from html import escape, unescape
+from datetime import date, datetime, timezone
+from html import escape
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -22,7 +22,11 @@ CARDS = ROOT / 'assets/v5/certificates'
 README = ROOT / 'README.md'
 START, END = '<!-- certificates:start -->', '<!-- certificates:end -->'
 VISIBLE = 6
-NAME = re.compile(r'(\d{4}-\d{2}-\d{2}) - (.+) - (.+?)(?:\.(?:pdf|png|jpe?g|webp))?$', re.I)
+FILE = re.compile(r'(.+)\.(?:pdf|png|jpe?g|webp)', re.I)
+DATED = re.compile(r'(\d{4}-\d{2}-\d{2})\s+-\s+(.+)')
+# Words that say nothing about which certificate a file is.
+PLAIN = set('certificate certificates cert certification of completion participation img image photo picture scan scanned '
+            'screenshot whatsapp at am pm document doc file download final copy new untitled istiaque ahmed rohit'.split())
 GLYPHS = json.loads((ROOT / 'scripts/glyphs.json').read_text())
 THEMES = {
     'dark': dict(bg0='#16181d', bg1='#08090b', ink='#f6f3ea', mut='#a7aab1', line='#2b2f37', acc='#f7c93e'),
@@ -67,8 +71,10 @@ def wrap(text, size, font, limit, lines):
 
 
 def month(entry):
-    year, number = entry['issuedDate'].split('-')[:2]
-    return f"{'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()[int(number) - 1]} {year}"
+    value = entry['issuedDate'] or entry['added']
+    year, number = value.split('-')[:2]
+    label = f"{'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()[int(number) - 1]} {year}"
+    return label if entry['issuedDate'] else f'Added {label}'
 
 
 def card(entry, theme):
@@ -77,8 +83,10 @@ def card(entry, theme):
     rows = wrap(entry['title'], 16, 'display', w - 32, 2)
     y = 225 + 20 * len(rows)
     body = ''.join(draw(16, 225 + i * 20, row, 16, 'display', c['ink']) for i, row in enumerate(rows))
-    body += draw(16, y, wrap(entry['issuer'], 13, 'mid', w - 32, 1)[0], 13, 'mid', c['mut'])
-    body += draw(16, y + 18, month(entry), 13, 'mid', c['acc'])
+    if entry['issuer']:
+        body += draw(16, y, wrap(entry['issuer'], 13, 'mid', w - 32, 1)[0], 13, 'mid', c['mut'])
+        y += 18
+    body += draw(16, y, month(entry), 13, 'mid', c['acc'])
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img">'
             f'<title>{escape(entry["title"])}</title><defs><linearGradient id="bg" x2=".6" y2="1"><stop stop-color="{c["bg0"]}"/>'
             f'<stop offset="1" stop-color="{c["bg1"]}"/></linearGradient><clipPath id="p"><rect x="12" y="12" width="252" height="186" rx="8"/></clipPath></defs>'
@@ -92,15 +100,23 @@ def fetch(url):
         return response.read()
 
 
-def drive_files(folder, depth=0):
-    page = fetch(f'https://drive.google.com/embeddedfolderview?id={folder}').decode('utf-8', 'replace')
-    found = re.findall(r'id="entry-([\w-]+)".*?<a href="([^"]+)".*?flip-entry-title">(.*?)</div>', page, re.S)
-    for item, link, title in found:
-        if '/folders/' in link:
-            if depth < 2:
-                yield from drive_files(item, depth + 1)
-        else:
-            yield item, unescape(title).strip()
+def describe(name, folder):
+    """Return (issued date or None, title, issuer) for a file name."""
+    stem, issued = ' '.join(FILE.fullmatch(name)[1].split()), None
+    dated = DATED.fullmatch(stem)
+    if dated:
+        try:
+            issued, stem = date.fromisoformat(dated[1]).isoformat(), dated[2]
+        except ValueError:
+            stem = dated[2]
+    title, issuer = stem.rsplit(' - ', 1) if ' - ' in stem else (stem, '')
+    if not issuer and ' ' not in title:
+        title = re.sub(r'[-_]+', ' ', title)
+    title = re.sub(r'^(?:\d{6,}\s*)?(?:certificate\s+(?:of\s+)?)?', '', title, flags=re.I).strip(' -_')
+    words = [w for w in re.findall(r'[^\W\d_]+', title.casefold()) if len(w) > 1 and w not in PLAIN]
+    if not words:
+        title = folder or 'Certificate'
+    return issued, title[0].upper() + title[1:120], issuer.strip()[:80]
 
 
 def thumbnail(item, size):
@@ -110,32 +126,37 @@ def thumbnail(item, size):
     return data
 
 
-def sync(entries, folder):
-    known = {e.get('sourceKey') for e in entries}
-    for item, title in drive_files(folder):
-        match = NAME.fullmatch(title)
+def sync(entries, url):
+    known = {e['sourceKey']: e for e in entries if e.get('sourceKey')}
+    for file in json.loads(fetch(url)):
+        item, name = file['id'], file['name']
+        if not re.fullmatch(r'[\w-]{10,}', item) or not FILE.fullmatch(name):
+            continue
         key = hashlib.sha256(item.encode()).hexdigest()[:16]
-        if not match or key in known:
+        issued, title, issuer = describe(name, file.get('folder'))
+        if key in known:
+            # Renaming the file in Drive renames a certificate that was added from there.
+            if known[key].get('auto'):
+                known[key].update(title=title, issuer=issuer, issuedDate=issued)
             continue
         try:
-            issued, name, issuer = match.groups()
-            date.fromisoformat(issued)
-            slug = f"{issued}-{re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')[:50] or key}"
             full, small = thumbnail(item, 1600), thumbnail(item, 640)
         except (ValueError, OSError) as error:
-            print(f'::warning::Skipped one certificate: {error}')
+            print(f'::warning::One certificate is not ready yet, trying again next time: {error}')
             continue
+        slug = f"{re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')[:50] or 'certificate'}-{key[:6]}"
         (IMAGES / f'{slug}.jpg').write_bytes(full)
         (IMAGES / f'{slug}-card.jpg').write_bytes(small)
         # A listed certificate that had no image gets this one instead of a second entry.
         plain = lambda text: re.sub(r'\W+', '', text).casefold()
-        entry = next((e for e in entries if not e['certificateImage'] and plain(e['title']) == plain(name)), None)
+        entry = next((e for e in entries if not e['certificateImage'] and plain(e['title']) == plain(title)), None)
         if entry is None:
-            entry = dict(title=name, issuer=issuer, category='Certificates', credentialUrl=None)
+            entry = dict(title=title, issuer=issuer, issuedDate=issued, category='Certificates', credentialUrl=None, auto=True)
             entries.append(entry)
-        entry.update(issuedDate=issued, certificateImage=slug, sourceKey=key)
-        known.add(key)
-        print('Added', name)
+        entry.update(issuedDate=issued or entry['issuedDate'], certificateImage=slug, sourceKey=key,
+                     added=datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))
+        known[key] = entry
+        print('Added', title)
 
 
 def section(entries):
@@ -145,7 +166,7 @@ def section(entries):
     def cards(items):
         def one(e):
             base = f"assets/v5/certificates/{e['certificateImage']}"
-            alt = escape(f"{e['title']}, {e['issuer']}, {month(e)}", quote=True)
+            alt = escape(', '.join(filter(None, [e['title'], e['issuer'], month(e)])), quote=True)
             return (f'<a href="certifications/images/{e["certificateImage"]}.jpg"><picture><source media="(prefers-color-scheme: dark)" '
                     f'srcset="{base}-dark.svg"><img src="{base}-light.svg" alt="{alt}" width="276"></picture></a>')
         return '<p align="center">\n' + '\n'.join(map(one, items)) + '\n</p>'
@@ -153,7 +174,7 @@ def section(entries):
     def cell(text):
         return re.sub(r'([\\|*_`\[\]])', r'\\\1', escape(text, quote=False))
 
-    out = ['Newest first. Select a certificate to see it full size.', cards(shown[:VISIBLE])]
+    out = ['Latest first. Select a certificate to see it full size.', cards(shown[:VISIBLE])]
     more = []
     if shown[VISIBLE:]:
         more.append(cards(shown[VISIBLE:]))
@@ -168,13 +189,14 @@ def section(entries):
 
 def main():
     entries = json.loads(DATA.read_text(encoding='utf-8'))
-    folder = os.environ.get('DRIVE_FOLDER_ID', '').strip()
-    if folder:
+    url = os.environ.get('CERTIFICATES_URL', '').strip()
+    if url:
         try:
-            sync(entries, folder)
-        except OSError as error:
+            sync(entries, url)
+        except (OSError, ValueError, KeyError, TypeError) as error:
             print(f'::warning::Could not read the certificate folder: {error}')
-    entries.sort(key=lambda e: e['issuedDate'], reverse=True)
+    # Certificates added from Drive come first, the latest on top. The rest follow by issue date.
+    entries.sort(key=lambda e: (e.get('added') or '', e['issuedDate'] or ''), reverse=True)
     CARDS.mkdir(parents=True, exist_ok=True)
     for entry in entries:
         if entry['certificateImage']:

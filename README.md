@@ -147,7 +147,7 @@ The original sample had a median annual salary of $146,100 USD. This figure desc
 ## Certificates
 
 <!-- certificates:start -->
-Newest first. Select a certificate to see it full size.
+Latest first. Select a certificate to see it full size.
 
 <p align="center">
 <a href="certifications/images/ucpc-hackathon-2026.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/certificates/ucpc-hackathon-2026-dark.svg"><img src="assets/v5/certificates/ucpc-hackathon-2026-light.svg" alt="UCPC Club Week Challenge Hackathon 2026, ULAB Computer Programming Club, Aug 2026" width="276"></picture></a>

@@ -1,0 +1,39 @@
+name: Update certificates
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/certificates.py'
+      - 'scripts/glyphs.json'
+      - 'certifications/credentials.json'
+      - '.github/workflows/certificates.yml'
+  schedule:
+    - cron: '41 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Add new certificates and build the cards
+        env:
+          CERTIFICATES_URL: https://istiaque-ahmed-portfolio.vercel.app/api/certificates
+        run: python3 scripts/certificates.py
+      - name: Save changes
+        run: |
+          git add README.md certifications assets/v5/certificates
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update certificates"
+            git pull -q --rebase
+            git push
+          fi
