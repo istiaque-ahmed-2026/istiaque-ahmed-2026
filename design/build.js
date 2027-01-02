@@ -145,6 +145,13 @@ function menu(t, i, chip) {
   const x = i ? -20 : .75, w = i && i < MENU.length - 1 ? W + 40 : W + 19.25;
   return head + `<rect x="${x}" y=".75" width="${w}" height="${H - 1.5}" rx="13" fill="${c.bg0}" stroke="${c.line}" stroke-width="1.5"/>` + text(W / 2, 32, l, 15, 'semi', c.ink, 'middle') + `<rect x="${r1(W / 2 - tw / 2)}" y="40" width="16" height="2.5" rx="1.25" fill="${c.acc}"/></svg>`;
 }
+// Light/Dark switch above the menu. A README cannot run scripts, so it links to GitHub's own theme settings; the filled side is the theme in use.
+function themeSwitch(t) {
+  const c = T[t], on = t === 'light' ? 0 : 1;
+  const sun = '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>', moon = '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>';
+  const part = (i, d, l) => { const x = 4 + i * 82, col = i === on ? c.on : c.ink; return (i === on ? `<rect x="${x}" y="4" width="80" height="34" rx="17" fill="${c.acc}"/>` : '') + `<g transform="translate(${x + 12} 12.5) scale(.71)" fill="none" stroke="${col}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${d}</g>` + text(x + 35, 26, l, 14, 'semi', col); };
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42" role="img"><title>Light or dark: opens GitHub theme settings</title><rect x=".75" y=".75" width="168.5" height="40.5" rx="20.25" fill="${c.bg0}" stroke="${c.line}" stroke-width="1.5"/>${part(0, sun, 'Light')}${part(1, moon, 'Dark')}</svg>`;
+}
 const glowDefs = c => `<radialGradient id="p"><stop stop-color="${c.acc}"/><stop offset=".35" stop-color="${c.acc}" stop-opacity=".75"/><stop offset="1" stop-color="${c.acc}" stop-opacity="0"/></radialGradient>`;
 const pulse = (d, dur, begin, r = 7) => `<circle class="move" r="${r}" fill="url(#p)" opacity="0"><animateMotion path="${d}" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/></circle>`;
 
@@ -202,6 +209,7 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip, date) {
   const w = (n, s) => fs.writeFileSync(path.join(OUT, n), s);
   for (const t of ['dark', 'light']) {
     w(`hero-${t}.svg`, hero(t, gray)); w(`hero-mobile-${t}.svg`, hero(t, gray, 1)); w(`pipeline-${t}.svg`, pipeline(t)); w(`tools-${t}.svg`, circuit(t)); w(`tools-mobile-${t}.svg`, circuit(t, 1));
+    w(`theme-${t}.svg`, themeSwitch(t));
     MENU.forEach((l, i) => { w(`nav-${l.toLowerCase()}-${t}.svg`, menu(t, i)); w(`nav-${l.toLowerCase()}-mobile-${t}.svg`, menu(t, i, 1)); });
     for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
     w(`about-${t}.svg`, now(t)); w(`about-mobile-${t}.svg`, now(t, 1));
