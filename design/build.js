@@ -112,6 +112,24 @@ function channel(t, m) {
   const defs = `<radialGradient id="halo"><stop stop-color="${c.sea}" stop-opacity="${t === 'dark' ? .6 : .55}"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient><linearGradient id="beam" x2="0" y2="1"><stop stop-color="${c.acc}" stop-opacity="0"/><stop offset="1" stop-color="${c.acc}" stop-opacity=".35"/></linearGradient><clipPath id="box"><rect x="${L}" y="${U}" width="${R - L}" height="${D - U}"/></clipPath>`;
   return svg(W, H, 'Zero Days Code, my YouTube channel, May 2024 to present. I make videos in Bangla about CSE, science, technology and AI.', c, `<ellipse cx="${cx}" cy="${cy}" rx="${w * .85}" ry="${h * 1.05}" fill="url(#halo)"/><path d="${d(body)}" stroke="${c.land}" stroke-width="${step * .42}" stroke-linecap="round" opacity=".8"/><path d="${d(tri)}" stroke="${c.acc}" stroke-width="${step * .66}" stroke-linecap="round"/><g clip-path="url(#box)">${scan}</g><path d="${corners}" fill="none" stroke="${c.acc}" stroke-width="${m ? 2.5 : 3}"/>${avatar}${words}${chips}`, defs);
 }
+// About: the three things happening now, leading to the research goal.
+const NOW = [
+  ['10th semester', 'CSE at ULAB', 'Major in Data Science', 'M2 8l10-5 10 5-10 5zM6 10.500v5.500c3 3 9 3 12 0v-5.500M22 8v6'],
+  ['Thesis Track', 'Phitron AI/ML course', 'Batch 2', 'M12 5a2.500 2.500 0 1 0 0-.1M5 19a2.500 2.500 0 1 0 0-.1M19 19a2.500 2.500 0 1 0 0-.1M11 7l-5 9.500M13 7l5 9.500M7.500 19h9'],
+  ['Coding Instructor', 'Kishor Coder', 'Internship, remote', 'M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 4.500l-3 15'],
+];
+function now(t, m) {
+  const c = C[t], W = m ? 400 : 846, H = m ? 462 : 300, acc = t === 'dark' ? c.acc : '#8a6500';
+  const gw = m ? 352 : 470, gh = m ? 66 : 54, gx = (W - gw) / 2, gy = m ? 372 : 224, w = m ? 352 : 254, h = m ? 92 : 148;
+  const at = i => m ? [24, 24 + i * 108] : [24 + i * 272, 24];
+  const paths = NOW.map((_, i) => { const [x, y] = at(i); return m ? (i < 2 ? `M${x + 42} ${y + h}V${y + 108}` : `M${x + 42} ${y + h}V${gy}`) : i === 1 ? `M423 ${y + h}V${gy}` : `M${x + w / 2} ${y + h}V${y + h + 14}Q${x + w / 2} ${y + h + 24} ${x + w / 2 + (i ? -10 : 10)} ${y + h + 24}H${i ? 433 : 413}Q423 ${y + h + 24} 423 ${y + h + 34}V${gy}`; });
+  const cards = NOW.map(([a, b, d, p], i) => {
+    const [x, y] = at(i), ix = x + 20, iy = m ? y + 22 : y + 18, tx = m ? x + 84 : x + 20, ty = m ? y + 34 : y + 90;
+    return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="13" fill="${t === 'dark' ? '#0a1122' : '#ffffff'}" stroke="${c.line}" stroke-width="1.5"/><path d="M${ix} ${iy + 11}V${iy}H${ix + 11}M${ix + 35} ${iy}H${ix + 46}V${iy + 11}M${ix + 46} ${iy + 35}V${iy + 46}H${ix + 35}M${ix + 11} ${iy + 46}H${ix}V${iy + 35}" fill="none" stroke="${c.land}" stroke-width="2"/><path transform="translate(${ix + 11} ${iy + 11})" d="${p}" fill="none" stroke="${acc}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>` + text(tx, ty, a, m ? 19 : 21, 'display', c.ink) + text(tx, ty + (m ? 22 : 23), b, 15, 'semi', acc) + text(tx, ty + (m ? 42 : 43), d, 14, 'mid', c.mut);
+  }).join('');
+  const goal = `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="${m ? 14 : 27}" fill="${c.acc}"/>` + (m ? text(W / 2, gy + 27, 'Where I want to go next', 14, 'semi', c.on, 'middle') + text(W / 2, gy + 50, 'AI and sustainability research', 18.5, 'display', c.on, 'middle') : text(W / 2, gy + 34, 'Next: research in AI and sustainability', 20, 'display', c.on, 'middle'));
+  return svg(W, H, 'Now: 10th semester of CSE at ULAB, major in Data Science. Thesis Track, Phitron AI/ML course, Batch 2. Coding Instructor intern at Kishor Coder. Next: research in AI and sustainability.', c, `<ellipse cx="${W / 2}" cy="${H}" rx="${W * .6}" ry="${H * .7}" fill="url(#h)"/><path d="${paths.join('')}" fill="none" stroke="${c.land}" stroke-opacity=".7" stroke-width="1.8"/>` + paths.map((d, i) => pulse(d, 2.6, i * .6, 7)).join('') + cards + goal, glowDefs(c) + `<radialGradient id="h"><stop stop-color="${c.sea}" stop-opacity=".5"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient>`);
+}
 // Experience: role, organisation and dates beside the organisation's logo.
 function role(t, logo, title, org, when, delay) {
   const c = C[t], W = 410, H = 128, acc = t === 'dark' ? c.acc : '#8a6500', size = Math.min(19, 19 * 268 / F.display.getAdvanceWidth(title, 19));
@@ -186,6 +204,7 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip, date) {
     w(`hero-${t}.svg`, hero(t, gray)); w(`hero-mobile-${t}.svg`, hero(t, gray, 1)); w(`pipeline-${t}.svg`, pipeline(t)); w(`tools-${t}.svg`, circuit(t)); w(`tools-mobile-${t}.svg`, circuit(t, 1));
     MENU.forEach((l, i) => { w(`nav-${l.toLowerCase()}-${t}.svg`, menu(t, i)); w(`nav-${l.toLowerCase()}-mobile-${t}.svg`, menu(t, i, 1)); });
     for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
+    w(`about-${t}.svg`, now(t)); w(`about-mobile-${t}.svg`, now(t, 1));
     w(`experience-kishorcoder-${t}.svg`, role(t, 'kishorcoder', 'Coding Instructor', 'Kishor Coder · Internship', 'Nov 2026 – Present · Remote', 0));
     w(`experience-phitron-${t}.svg`, role(t, 'phitron', 'AI and Machine Learning Learner', 'Phitron · Batch 2', 'Mar 2026 – Present', 3.5));
     w(`experience-youtube-${t}.svg`, channel(t)); w(`experience-youtube-mobile-${t}.svg`, channel(t, 1));

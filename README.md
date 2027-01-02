@@ -11,9 +11,11 @@
 
 ## About
 
-I study Computer Science and Engineering at the **University of Liberal Arts Bangladesh**, where I major in Data Science. I build tools for everyday problems, from splitting rent with flatmates to timing breaks during a livestream.
+I’m a Computer Science and Engineering student at the **University of Liberal Arts Bangladesh**, majoring in **Data Science**. AI and machine learning interest me most, and I want to do research that applies them to sustainability.
 
-I’m exploring computer vision and sustainability through Phitron’s AI/ML Thesis Track. For my ULAB capstone, I’m comparing environmental problems in Bangladesh based on the data available and how I could test a solution.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/about-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/about-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/about-dark.svg"><img src="assets/v5/about-light.svg" alt="Now: 10th semester of CSE at ULAB, major in Data Science. Thesis Track, Phitron AI/ML course, Batch 2. Coding Instructor intern at Kishor Coder. Next: research in AI and sustainability." width="100%"></picture>
+
+For my ULAB capstone, I’m comparing environmental problems in Bangladesh based on the data available and how I could test a solution.
 
 ## Experience
 
