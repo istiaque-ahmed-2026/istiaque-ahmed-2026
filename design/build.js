@@ -181,7 +181,7 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip, date) {
     MENU.forEach((l, i) => { w(`menu-${l.toLowerCase()}-${t}.svg`, menu(t, i)); w(`menu-${l.toLowerCase()}-mobile-${t}.svg`, menu(t, i, 1)); });
     for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
     w(`youtube-${t}.svg`, channel(t)); w(`youtube-mobile-${t}.svg`, channel(t, 1));
-    w(`contact-${t}.svg`, contactPanel(t)); w(`contact-mobile-${t}.svg`, contactPanel(t, 1));
+    w(`contact-idea-${t}.svg`, contactPanel(t)); w(`contact-idea-mobile-${t}.svg`, contactPanel(t, 1));
     [['email', 'Email', 'istiaquearohit11@gmail.com'], ['linkedin', 'LinkedIn', 'istiaque-ahmed-rohit'], ['location', 'Location', 'Mohammadpur, Dhaka, Bangladesh'], ['portfolio', 'Portfolio', 'istiaque-ahmed-portfolio']].forEach((x, i) => w(`contact-${x[0]}-${t}.svg`, contact(t, ...x, i * 1.75)));
     await p.setContent(`<body style="margin:0;background:transparent">` + cardHtml(t, 'basa', 264, 300, '', '', '', 1) + cardHtml(t, 'ghorer', 264, 300) + cardHtml(t, 'salary-by-experience', 264, 345, '', '', '', 1) + cards.map(([i, n, d, s, m], k) => cardHtml(t, i, 326, 318, n, d, s, k % 2, m)).join(''));
     await p.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]));

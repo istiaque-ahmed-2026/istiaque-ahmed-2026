@@ -8,6 +8,8 @@ Visuals live in `assets/v5`, each with a dark and a light version. `design/build
 
 The Ghorer Hisab screenshot uses sample amounts. Animations stop for visitors who ask for reduced motion. Keep demo links working without a login, never invent missing demos, and keep credential titles, issuers and dates unchanged.
 
+Browsers can keep showing an old image after it changes. When the text in an image changes, give the file a new name in `design/build.js` and `README.md`.
+
 ## Projects
 
 Projects and Research are listed newest first, each with the month it was finished. To add one, put a screenshot in `design/sources/`, add it in date order to `design/build.js` and `README.md`, then run the build. Feature the two newest with a large image and move the older one into `cards`. Where no month is on record, the semester is shown.
