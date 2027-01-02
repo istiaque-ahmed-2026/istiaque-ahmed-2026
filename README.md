@@ -15,6 +15,24 @@ I study Computer Science and Engineering at the **University of Liberal Arts Ban
 
 I’m exploring computer vision and sustainability through Phitron’s AI/ML Thesis Track. For my ULAB capstone, I’m comparing environmental problems in Bangladesh based on the data available and how I could test a solution.
 
+## Experience
+
+<p align="center">
+<a href="https://www.kishorcoder.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/experience-kishorcoder-dark.svg"><img src="assets/v5/experience-kishorcoder-light.svg" alt="Coding Instructor, Kishor Coder, internship, November 2026 to present, remote" width="410"></picture></a>
+<a href="https://phitron.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/experience-phitron-dark.svg"><img src="assets/v5/experience-phitron-light.svg" alt="AI and Machine Learning Learner, Phitron Batch 2, March 2026 to present" width="410"></picture></a>
+</p>
+
+<a href="https://www.youtube.com/@Zero_Days_Code"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/experience-youtube-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/experience-youtube-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/experience-youtube-dark.svg"><img src="assets/v5/experience-youtube-light.svg" alt="Zero Days Code, my YouTube channel, May 2024 to present. I make videos in Bangla about CSE, science, technology and AI." width="100%"></picture></a>
+
+<!-- videos:start -->
+<p align="center">
+<a href="https://www.youtube.com/watch?v=iI_XV8cjZWE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/video-iI_XV8cjZWE-dark.svg"><img src="assets/v5/video-iI_XV8cjZWE-light.svg" alt="Thesis-এর Research Topic কীভাবে নির্বাচন করবেন? | Research Topic Selection Bangla" width="410"></picture></a>
+<a href="https://www.youtube.com/watch?v=9YLEXw_wRtk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/video-9YLEXw_wRtk-dark.svg"><img src="assets/v5/video-9YLEXw_wRtk-light.svg" alt="Give Me 11 minutes, I&#x27;ll Give You 10,000 hours of Claude Knowledge" width="410"></picture></a>
+</p>
+<!-- videos:end -->
+
+See [all videos](https://www.youtube.com/@Zero_Days_Code/videos) or follow along on [Instagram](https://www.instagram.com/zero_days_code/).
+
 ## Projects
 
 Newest first.
@@ -113,19 +131,6 @@ The original sample had a median annual salary of $146,100 USD. This figure desc
 - **AI and Productivity:** ChatGPT, Claude, Notion
 
 </details>
-
-## YouTube
-
-<a href="https://www.youtube.com/@Zero_Days_Code"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/youtube-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/youtube-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/youtube-dark.svg"><img src="assets/v5/youtube-light.svg" alt="Zero Days Code, my YouTube channel. I make videos in Bangla about CSE, science, technology and AI." width="100%"></picture></a>
-
-<!-- videos:start -->
-<p align="center">
-<a href="https://www.youtube.com/watch?v=iI_XV8cjZWE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/video-iI_XV8cjZWE-dark.svg"><img src="assets/v5/video-iI_XV8cjZWE-light.svg" alt="Thesis-এর Research Topic কীভাবে নির্বাচন করবেন? | Research Topic Selection Bangla" width="410"></picture></a>
-<a href="https://www.youtube.com/watch?v=9YLEXw_wRtk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/video-9YLEXw_wRtk-dark.svg"><img src="assets/v5/video-9YLEXw_wRtk-light.svg" alt="Give Me 11 minutes, I&#x27;ll Give You 10,000 hours of Claude Knowledge" width="410"></picture></a>
-</p>
-<!-- videos:end -->
-
-See [all videos](https://www.youtube.com/@Zero_Days_Code/videos) or follow along on [Instagram](https://www.instagram.com/zero_days_code/). I also teach programming as a Coding Instructor Intern at **KishorCoder**.
 
 ## Achievements
 
