@@ -130,6 +130,17 @@ function now(t, m) {
   const goal = `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="${m ? 14 : 27}" fill="${c.acc}"/>` + (m ? text(W / 2, gy + 27, 'Where I want to go next', 14, 'semi', c.on, 'middle') + text(W / 2, gy + 50, 'AI and sustainability research', 18.5, 'display', c.on, 'middle') : text(W / 2, gy + 34, 'Next: research in AI and sustainability', 20, 'display', c.on, 'middle'));
   return svg(W, H, 'Now: 10th semester of CSE at ULAB, major in Data Science. Thesis Track, Phitron AI/ML course, Batch 2. Coding Instructor intern at Kishor Coder. Next: research in AI and sustainability.', c, `<ellipse cx="${W / 2}" cy="${H}" rx="${W * .6}" ry="${H * .7}" fill="url(#h)"/><path d="${paths.join('')}" fill="none" stroke="${c.land}" stroke-opacity=".7" stroke-width="1.8"/>` + paths.map((d, i) => pulse(d, 2.6, i * .6, 7)).join('') + cards + goal, glowDefs(c) + `<radialGradient id="h"><stop stop-color="${c.sea}" stop-opacity=".5"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient>`);
 }
+// The same three cards side by side for small windows; only phones get the stacked version.
+function nowCompact(t) {
+  const c = C[t], W = 560, H = 236, acc = t === 'dark' ? c.acc : '#8a6500', w = 168, h = 128, gy = 176, y = 16;
+  const at = i => 16 + i * 180;
+  const paths = [0, 1, 2].map(i => i === 1 ? `M280 ${y + h}V${gy}` : `M${at(i) + w / 2} ${y + h}V${y + h + 6}Q${at(i) + w / 2} ${y + h + 14} ${at(i) + w / 2 + (i ? -8 : 8)} ${y + h + 14}H${i ? 288 : 272}Q280 ${y + h + 14} 280 ${y + h + 22}V${gy}`);
+  const cards = NOW.map(([a, b, d, p], i) => {
+    const x = at(i), ix = x + 13, iy = y + 13;
+    return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="11" fill="${t === 'dark' ? '#0a1122' : '#ffffff'}" stroke="${c.line}" stroke-width="1.4"/><path d="M${ix} ${iy + 9}V${iy}H${ix + 9}M${ix + 29} ${iy}H${ix + 38}V${iy + 9}M${ix + 38} ${iy + 29}V${iy + 38}H${ix + 29}M${ix + 9} ${iy + 38}H${ix}V${iy + 29}" fill="none" stroke="${c.land}" stroke-width="1.8"/><path transform="translate(${ix + 9} ${iy + 9}) scale(.83)" d="${p}" fill="none" stroke="${acc}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>` + text(x + 13, y + 75, a, 16.5, 'display', c.ink) + text(x + 13, y + 95, b, 13.5, 'semi', acc) + text(x + 13, y + 113, d, 12.5, 'mid', c.mut);
+  }).join('');
+  return svg(W, H, 'Now: 10th semester of CSE at ULAB, major in Data Science. Thesis Track, Phitron AI/ML course, Batch 2. Coding Instructor intern at Kishor Coder. Next: research in AI and sustainability.', c, `<ellipse cx="280" cy="${H}" rx="336" ry="165" fill="url(#h)"/><path d="${paths.join('')}" fill="none" stroke="${c.land}" stroke-opacity=".7" stroke-width="1.6"/>` + paths.map((d, i) => pulse(d, 2.6, i * .6, 6)).join('') + cards + `<rect x="95" y="${gy}" width="370" height="44" rx="22" fill="${c.acc}"/>` + text(280, gy + 28, 'Next: research in AI and sustainability', 16.5, 'display', c.on, 'middle'), glowDefs(c) + `<radialGradient id="h"><stop stop-color="${c.sea}" stop-opacity=".5"/><stop offset="1" stop-color="${c.sea}" stop-opacity="0"/></radialGradient>`);
+}
 // Experience: role, organisation and dates beside the organisation's logo.
 function role(t, logo, title, org, when, delay) {
   const c = C[t], W = 410, H = 128, acc = t === 'dark' ? c.acc : '#8a6500', size = Math.min(19, 19 * 268 / F.display.getAdvanceWidth(title, 19));
@@ -212,7 +223,7 @@ function cardHtml(t, id, h, imgW, title, desc, stack, flip, date) {
     w(`theme-${t}.svg`, themeSwitch(t));
     MENU.forEach((l, i) => { w(`nav-${l.toLowerCase()}-${t}.svg`, menu(t, i)); w(`nav-${l.toLowerCase()}-mobile-${t}.svg`, menu(t, i, 1)); });
     for (const [n, l, k] of [['portfolio', 'Portfolio'], ['linkedin', 'LinkedIn', 'in'], ['youtube', 'YouTube', 'youtube'], ['research', 'Research journal']]) w(`link-${n}-${t}.svg`, button(t, l, k));
-    w(`about-${t}.svg`, now(t)); w(`about-mobile-${t}.svg`, now(t, 1));
+    w(`about-${t}.svg`, now(t)); w(`about-mobile-${t}.svg`, now(t, 1)); w(`about-compact-${t}.svg`, nowCompact(t));
     w(`experience-kishorcoder-${t}.svg`, role(t, 'kishorcoder', 'Coding Instructor', 'Kishor Coder · Internship', 'Nov 2026 – Present · Remote', 0));
     w(`experience-phitron-${t}.svg`, role(t, 'phitron', 'AI and Machine Learning Learner', 'Phitron · Batch 2', 'Mar 2026 – Present', 3.5));
     w(`experience-youtube-${t}.svg`, channel(t)); w(`experience-youtube-mobile-${t}.svg`, channel(t, 1));
