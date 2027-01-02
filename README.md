@@ -214,7 +214,7 @@ A [daily workflow](https://github.com/istiaque-ahmed-2026/istiaque-ahmed-2026/ac
 
 ## Contact
 
-<a href="mailto:istiaquearohit11@gmail.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/contact-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/contact-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-dark.svg"><img src="assets/v5/contact-light.svg" alt="Have a unique idea or an opportunity? Tell me about it. If it’s a good fit, I’d love to work on it with you." width="100%"></picture></a>
+<a href="mailto:istiaquearohit11@gmail.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v5/contact-idea-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/v5/contact-idea-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-idea-dark.svg"><img src="assets/v5/contact-idea-light.svg" alt="Have a unique idea or an opportunity? Tell me about it. If it’s a good fit, I’d love to work on it with you." width="100%"></picture></a>
 
 <p align="center">
 <a href="mailto:istiaquearohit11@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/contact-email-dark.svg"><img src="assets/v5/contact-email-light.svg" alt="Email: istiaquearohit11@gmail.com" width="410"></picture></a>
