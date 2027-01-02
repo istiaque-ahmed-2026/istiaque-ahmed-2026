@@ -28,8 +28,8 @@ For my ULAB capstone, I’m comparing environmental problems in Bangladesh based
 
 <!-- videos:start -->
 <p align="center">
+<a href="https://www.youtube.com/watch?v=oiChe1CSmE4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/video-oiChe1CSmE4-dark.svg"><img src="assets/v5/video-oiChe1CSmE4-light.svg" alt="২০২৬ সালে AI কতটা এগিয়ে গেল? | The AI Revolution of 2026" width="410"></picture></a>
 <a href="https://www.youtube.com/watch?v=iI_XV8cjZWE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/video-iI_XV8cjZWE-dark.svg"><img src="assets/v5/video-iI_XV8cjZWE-light.svg" alt="Thesis-এর Research Topic কীভাবে নির্বাচন করবেন? | Research Topic Selection Bangla" width="410"></picture></a>
-<a href="https://www.youtube.com/watch?v=9YLEXw_wRtk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v5/video-9YLEXw_wRtk-dark.svg"><img src="assets/v5/video-9YLEXw_wRtk-light.svg" alt="Give Me 11 minutes, I&#x27;ll Give You 10,000 hours of Claude Knowledge" width="410"></picture></a>
 </p>
 <!-- videos:end -->
 
