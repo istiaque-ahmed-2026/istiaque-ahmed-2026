@@ -1,5 +1,6 @@
 """Show the two newest Zero Days Code videos in README.md. Shorts and live streams are skipped."""
 import base64
+import json
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -13,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / 'README.md'
 CARDS = ROOT / 'assets/v5'
 CHANNEL = 'UChwWRD1sNtxCV0RG2gePamg'
+DATA = CARDS / 'videos.json'  # The portfolio website reads this file.
 START, END = '<!-- videos:start -->', '<!-- videos:end -->'
 NS = {'a': 'http://www.w3.org/2005/Atom', 'yt': 'http://www.youtube.com/xml/schemas/2015'}
 THEMES = {
@@ -71,6 +73,8 @@ def main():
     before, rest = text.split(START)
     after = rest.split(END)[1]
     README.write_text(f'{before}{START}\n<p align="center">\n' + '\n'.join(lines) + f'\n</p>\n{END}{after}', encoding='utf-8')
+    data = [{'id': video, 'title': ' '.join(title.split()), 'published': published} for published, video, title in videos]
+    DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print('Showing', ', '.join(video for _, video, _ in videos))
 
 

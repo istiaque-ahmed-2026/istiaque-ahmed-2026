@@ -40,7 +40,7 @@ jobs:
         run: python3 scripts/videos.py
       - name: Save changed graphics
         run: |
-          git add assets/analytics.svg assets/matrix.svg assets/v5/activity-*.svg README.md certifications assets/v5/certificates
+          git add assets/analytics.svg assets/matrix.svg assets/v5/activity-*.svg README.md certifications assets/v5/certificates assets/v5/videos.json
           git add -A -- 'assets/v5/video-*.svg'
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"

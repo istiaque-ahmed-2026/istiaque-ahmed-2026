@@ -16,7 +16,7 @@ Projects and Research are listed newest first, each with the month it was finish
 
 ## Videos
 
-`scripts/videos.py` runs in the daily workflow and shows the two newest videos from the Zero Days Code feed. It skips Shorts and any title containing "live". If YouTube cannot be reached, the current videos stay. Do not edit between the `videos` markers in the README.
+`scripts/videos.py` runs in the daily workflow and shows the two newest videos from the Zero Days Code feed. It skips Shorts and any title containing "live". If YouTube cannot be reached, the current videos stay. It also writes `assets/v5/videos.json`, which the portfolio website reads to show the same two videos. Do not edit between the `videos` markers in the README.
 
 ## Certificates
 
